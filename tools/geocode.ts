@@ -23,72 +23,158 @@ const DELAY_MS = 1100;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Normalize a raw GEDCOM place into cleaner query candidates, most-specific first. */
-function candidates(raw: string): string[] {
-	let s = raw
+/** Clean a raw GEDCOM place into comma segments, most-specific first. */
+function segments(raw: string): string[] {
+	const s = raw
+		// Ancestry users park baptism notes and "now part of" remarks in the place field.
+		.replace(/\((gedoopt|gedp|bapt|nu |now )[^)]*\)/gi, '')
+		.replace(/^\s*(buried in [^,]*,|of\s+)/i, '')
+		// "Epe (Gelderland)" -> "Epe, Gelderland"; "(D)" -> Germany.
+		.replace(/\(D\)/g, ', Germany')
+		.replace(/\s*\(([^)]+)\)/g, ', $1')
+		.replace(/\bUtr\b\.?/g, ', Utrecht')
+		.replace(/\bPruisen\b/gi, 'Germany')
 		.replace(/\bThe Netherlands\b/gi, 'Netherlands')
 		.replace(/\bNederland\b/gi, 'Netherlands')
 		.replace(/\bPays-Bas\b/gi, 'Netherlands')
+		.replace(/\bAllemagne\b/gi, 'Germany')
+		.replace(/\bDeutschland\b/gi, 'Germany')
 		.replace(/\bUnited States of America\b/gi, 'USA')
 		.replace(/\bFrysl[aâ]n\b/gi, 'Friesland')
-		.replace(/\s*\|\s*/g, ', ')
-		.replace(/\s+/g, ' ')
-		.replace(/\s*,\s*/g, ', ')
-		.replace(/(,\s*)+,/g, ', ')
-		.replace(/^,\s*|,\s*$/g, '')
-		.trim();
-
+		.replace(/\b(Municipality|gemeente|gem\.?)\b/gi, '')
+		.replace(/\s*[|/]\s*/g, ', ')
+		.replace(/\s+/g, ' ');
 	const segs = s.split(',').map((x) => x.trim()).filter(Boolean);
-	// Dedupe consecutive duplicate segments (e.g. "Fremont, Fremont, Dodge").
-	const dedup: string[] = [];
-	for (const seg of segs) {
-		if (dedup[dedup.length - 1]?.toLowerCase() !== seg.toLowerCase()) dedup.push(seg);
-	}
-
+	// Dedupe repeated segments (e.g. "Fremont, Fremont, Dodge", "Friesland, Friesland").
 	const out: string[] = [];
-	// Try full, then progressively drop the leading (most specific) segment.
-	for (let i = 0; i < dedup.length; i++) {
-		const candidate = dedup.slice(i).join(', ');
-		if (candidate.split(',').length >= 1) out.push(candidate);
-		if (dedup.length - i <= 2) break; // don't drop down to just a country if avoidable
+	for (const seg of segs) {
+		if (!out.some((o) => o.toLowerCase() === seg.toLowerCase())) out.push(seg);
 	}
-	// Always include the cleaned full string first.
-	return [...new Set([dedup.join(', '), ...out])].filter(Boolean);
+	return out;
 }
 
-async function geocodeOne(raw: string): Promise<GeoPoint | null> {
-	for (const q of candidates(raw)) {
-		const url = `${NOMINATIM}?format=jsonv2&limit=1&q=${encodeURIComponent(q)}`;
-		try {
-			const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
-			if (!res.ok) {
-				await sleep(DELAY_MS);
-				continue;
-			}
-			const data = (await res.json()) as Array<{
-				lat: string;
-				lon: string;
-				display_name: string;
-			}>;
-			await sleep(DELAY_MS);
-			if (data.length) {
-				const hit = data[0];
-				const display = hit.display_name;
-				const country = display.split(',').pop()?.trim();
-				return {
-					place: raw,
-					lat: Number(hit.lat),
-					lng: Number(hit.lon),
-					displayName: display,
-					country,
-					source: 'nominatim',
-				};
-			}
-		} catch {
-			await sleep(DELAY_MS);
-		}
+/** Names that are a whole country/state/province — geocoded as regions, never as villages. */
+const REGION = /^(nebraska|iowa\??|illinois|indiana|missouri|kansas|michigan|ohio|minnesota|wisconsin|california|texas|germany|netherlands|holland|prussia|preussen|usa|united states|america|friesland|gelderland|zuid[- ]holland|noord[- ]holland|south holland|north holland|hessen|hesse|niedersachsen|lower saxony|saxony|kingdom of hannover|schlesien|posen)$/i;
+
+function countryCode(segs: string[]): string | undefined {
+	const s = segs.join(', ').toLowerCase();
+	if (/\b(usa|united states|iowa|nebraska|missouri|kansas|illinois|indiana|wisconsin|michigan|texas|ia|mo|tx)\b/.test(s)) return 'us';
+	if (/(netherlands|holland|friesland|gelderland|utrecht|groningen)/.test(s)) return 'nl';
+	if (/(posen|schlesien)/.test(s)) return undefined; // historically German, now Polish
+	if (/(germany|hannover|hanover|niedersachsen|lower saxony|hessen|hesse|braunschweig|prussia|lippe)/.test(s)) return 'de';
+	return undefined;
+}
+
+const fold = (s: string): string =>
+	s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+
+/** Loose "is this the same place name" test: shared 5-letter prefix after folding accents. */
+function sameName(wanted: string, got: string): boolean {
+	const a = fold(wanted);
+	const b = fold(got);
+	if (!a || !b) return false;
+	const n = Math.min(5, a.length, b.length);
+	return a.slice(0, n) === b.slice(0, n) || a.includes(b) || b.includes(a);
+}
+
+interface Hit {
+	lat: string;
+	lon: string;
+	name?: string;
+	display_name: string;
+	category?: string;
+}
+
+async function query(q: string, opts: { settlement?: boolean; cc?: string }): Promise<Hit | null> {
+	const params = new URLSearchParams({ format: 'jsonv2', limit: '1', 'accept-language': 'en', q });
+	if (opts.settlement) params.set('featureType', 'settlement');
+	if (opts.cc) params.set('countrycodes', opts.cc);
+	try {
+		const res = await fetch(`${NOMINATIM}?${params}`, { headers: { 'User-Agent': USER_AGENT } });
+		await sleep(DELAY_MS);
+		if (!res.ok) return null;
+		const data = (await res.json()) as Hit[];
+		// Only real places: never a shop, depot or office that happens to share the name.
+		const hit = data[0];
+		return hit && (!hit.category || hit.category === 'place' || hit.category === 'boundary') ? hit : null;
+	} catch {
+		await sleep(DELAY_MS);
+		return null;
 	}
-	return null;
+}
+
+/** Canonical English country names, so "Nederland"/"Netherlands" never count as two countries. */
+const COUNTRY_ALIASES: Record<string, string> = {
+	nederland: 'Netherlands',
+	deutschland: 'Germany',
+	polska: 'Poland',
+	usa: 'United States',
+	'united states of america': 'United States',
+};
+function normalizeCountry(name?: string): string | undefined {
+	if (!name) return name;
+	return COUNTRY_ALIASES[name.trim().toLowerCase()] ?? name.trim();
+}
+
+/** Place strings that say "we don't know" — never worth a geocoder request. */
+const UNKNOWN_PLACE = /^(unknown|onbekend|unbekannt)(,.*)?$/i;
+
+function toPoint(raw: string, hit: Hit, source: string): GeoPoint {
+	return {
+		place: raw,
+		lat: Number(hit.lat),
+		lng: Number(hit.lon),
+		displayName: hit.display_name,
+		country: normalizeCountry(hit.display_name.split(',').pop()),
+		source,
+	};
+}
+
+/**
+ * Geocode one raw place. The free-text geocoder happily returns a shop, a county or a
+ * province centroid when it can't find the village, so we (1) ask for settlements only,
+ * (2) insist the result's name matches the village we asked for, and only then
+ * (3) fall back to the enclosing town/county — marked `nominatim-approx` so it is
+ * visibly a coarse position rather than a silent wrong one.
+ */
+async function geocodeOne(raw: string): Promise<GeoPoint | null> {
+	if (UNKNOWN_PLACE.test(raw.trim())) return null;
+	const segs = segments(raw);
+	if (!segs.length) return null;
+	const cc = countryCode(segs);
+	const head = segs[0];
+
+	// A bare region ("Iowa", "Friesland, Netherlands"): take the region itself.
+	if (segs.every((x) => REGION.test(x))) {
+		const hit = await query(segs.join(', '), { cc });
+		return hit ? toPoint(raw, hit, 'nominatim') : null;
+	}
+
+	const last = segs[segs.length - 1];
+	const tries = [
+		segs.join(', '),
+		segs.length > 3 ? [head, ...segs.slice(-2)].join(', ') : '',
+		segs.length > 2 ? `${head}, ${last}` : '',
+		cc && segs.length > 1 ? head : '',
+	].filter(Boolean);
+	let firstSettlement: Hit | null = null;
+	for (const [i, q] of [...new Set(tries)].entries()) {
+		const hit = await query(q, { settlement: true, cc });
+		if (!hit) continue;
+		if (sameName(head, hit.name ?? hit.display_name.split(',')[0])) return toPoint(raw, hit, 'nominatim');
+		if (i === 0) firstSettlement = hit;
+	}
+	// The full string resolved to a settlement under another spelling (Rijperkerk -> Ryptsjerk).
+	if (firstSettlement && segs.length <= 2) return toPoint(raw, firstSettlement, 'nominatim');
+
+	// Fall back to the enclosing place(s): coarse, and labelled as such.
+	for (let i = 1; i < segs.length; i++) {
+		const rest = segs.slice(i);
+		if (rest.every((x) => REGION.test(x)) && firstSettlement) break;
+		const hit = await query(rest.join(', '), { cc });
+		if (hit) return toPoint(raw, hit, 'nominatim-approx');
+	}
+	return firstSettlement ? toPoint(raw, firstSettlement, 'nominatim-approx') : null;
 }
 
 /** Apply manual coordinate corrections / exclusions from place-overrides.json. */
@@ -112,7 +198,7 @@ function applyOverrides(cache: PlacesData): void {
 			lat: val.lat,
 			lng: val.lng,
 			displayName: val.displayName,
-			country: val.country ?? val.displayName?.split(',').pop()?.trim(),
+			country: normalizeCountry(val.country ?? val.displayName?.split(',').pop()),
 			source: 'override',
 		};
 		applied++;
@@ -126,7 +212,9 @@ async function main(): Promise<void> {
 		? (JSON.parse(readFileSync(PLACES_PATH, 'utf8')) as PlacesData)
 		: { generatedAt: new Date().toISOString(), places: {} };
 
-	const todo = tree.places.filter((p) => !(p in cache.places));
+	// `--refresh` re-geocodes everything the geocoder (not a manual override) produced.
+	const refresh = process.argv.includes('--refresh');
+	const todo = tree.places.filter((p) => !(p in cache.places) || (refresh && cache.places[p].source !== 'override'));
 	console.log(`${tree.places.length} unique places; ${todo.length} need geocoding.`);
 
 	let resolved = 0;
@@ -144,14 +232,16 @@ async function main(): Promise<void> {
 		}
 		// Persist incrementally so a crash doesn't lose progress.
 		if (i % 10 === 0) {
-			cache.generatedAt = new Date().toISOString();
 			mkdirSync(dirname(PLACES_PATH), { recursive: true });
 			writeFileSync(PLACES_PATH, JSON.stringify(cache, null, 2));
 		}
 	}
 
-	cache.generatedAt = new Date().toISOString();
 	applyOverrides(cache);
+	// Older cache entries were stored in the geocoder's local language; canonicalize them.
+	for (const pt of Object.values(cache.places)) pt.country = normalizeCountry(pt.country);
+	// Only bump the timestamp when something was actually added, to keep diffs quiet.
+	if (resolved) cache.generatedAt = new Date().toISOString();
 	mkdirSync(dirname(PLACES_PATH), { recursive: true });
 	writeFileSync(PLACES_PATH, JSON.stringify(cache, null, 2));
 	console.log(`Done. Resolved ${resolved}, missed ${failed}. Total cached: ${Object.keys(cache.places).length}.`);

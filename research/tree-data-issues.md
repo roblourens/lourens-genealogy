@@ -1,0 +1,916 @@
+# Tree data issues to fix on Ancestry
+
+The GEDCOM export is the canonical source for this site and is never edited here. During the December 2026 fact-check of the research layer, the items below turned out to disagree with what the tree says. Nothing in this file has been changed in the tree: each item is something to check and, if you agree, correct on Ancestry before the next export. Where there is a conflict, the biography on the site already describes it.
+
+Severity: **high** = a wrong person or a wrong parent link (everyone above that link may not be an ancestor); **medium** = a wrong date, place or name; **low** = spelling, precision, or a lead worth checking.
+
+Some sources could not be opened during the check (Find a Grave, Ancestry, FamilySearch, and some pages of the German local family books). Items that rest on one of those say "as reported" and should be confirmed by hand before the tree is changed.
+
+## 1. Conflicts found by checking records
+
+125 items.
+
+### High (24)
+
+- ***Sierck Siercks van Harinxma** — notable-connections review, `I272780757799`
+  - Tree says: Born 1465 IJlst, died 1513 Loënga; listed as father of Sierck Siercksz Donia, born 1515.
+  - Records say: A man who died in 1513 cannot have a son born in 1515. Van der Aa places the origin of the Donia branch of the Harinxmas earlier in the 15th century (a Sierk van Donia of Donia State was captured in 1462), so this person looks like a conflation.
+  - Suggested fix: Check this man's dates and identity against the Stamboek van den Frieschen adel; correct the death date or detach him as father of Sierck Siercksz Donia.
+  - Source: <https://www.dbnl.org/tekst/aa__001biog05_01/aa__001biog05_01_0563.php>
+- **Sierck Siercksz Donia** — notable-connections review, `I272780757791`
+  - Tree says: Born 1515 at Donia State, Oosterend; died 19 Dec 1569; father = Sierck Siercks van Harinxma (d. 1513).
+  - Records say: Van der Aa: the Sierk van Donia who died in 1569 (grietman of Hennaarderadeel 1550) was the son of another Sierk van Donia of Donia-Stins, Oosterend, grietman in 1522 and married to Indyck van Kampen, i.e. alive in 1522.
+  - Suggested fix: Replace the father link with Sierk van Donia (grietman 1522, m. Indyck van Kampen) if a source confirms, or at least remove the 1465–1513 Harinxma as father.
+  - Source: <https://www.dbnl.org/tekst/aa__001biog05_01/aa__001biog05_01_0564.php>
+- **Aart Evertzen Aartszen** — Lourens, `I272780755517`
+  - Tree says: Aart Evertzen Aartszen, b. 29 May 1801 Garderen, d. 29 Oct 1866 Hoenderloo, parents Evert Aartszen & Grietje Gijsberts van de Heuvel; husband of Jacoba Hartman
+  - Records say: Jacoba Hartman's husband was Aart/Aalt Aartsen b. Otterlo c.1798–1803, son of Elbart Aartsen & Aaltje Jansen, widower of Jannetje Teunissen, m. Veenendaal 29 Mar 1832, d. Veenendaal (Gld) 5 May 1862 aged 59. The Garderen-born Aart married Jannigje Veldhuijsen at Ede 25 Apr 1835 and d. Hoenderloo 28 Oct 1866 (record says 28, tree 29) — a different man.
+  - Suggested fix: Rename to Aart Aartsen; replace birth/death with Otterlo c.1798–1803 / Veenendaal 5 May 1862; detach parents Evert & Grietje and attach Elbart Aartsen & Aaltje Jansen. Other sources: https://www.openarchieven.nl/gld:3C7A95B2-8262-421E-956F-DABE806333D8 and https://www.openarchieven.nl/gld:E5A79FD9-9517-49C0-8CDA-673223C62AE8
+  - Source: <https://www.openarchieven.nl/hua:EF125519-AE7B-41E8-80B7-DBCD042A2648>
+- **Evert Aartszen** — Lourens, `I272780758630`
+  - Tree says: Father of Gerritje Aartsen's father (direct ancestor)
+  - Records say: Father of a different Aart Aartsen (b. Garderen, m. Jannigje Veldhuijsen 1835). Not a documented Lourens ancestor; nor are his tree ancestors Aart Hendriks (I272780761990) and Weijmpje Geisberts (I272780761992).
+  - Suggested fix: Detach Evert and everything above him from the direct line.
+  - Source: <https://www.openarchieven.nl/hua:EF125519-AE7B-41E8-80B7-DBCD042A2648>
+- **Grietje Gijsberts van de Heuvel** — Lourens, `I272780758641`
+  - Tree says: Mother of Gerritje Aartsen's father (direct ancestor)
+  - Records say: Mother of the other Aart Aartsen (b. Garderen). Not a documented Lourens ancestor; nor are her tree parents Gijsbert Franksz van den Heuvel (I272780762024) and Evertje Jansdr Brink (I272780762027).
+  - Suggested fix: Detach Grietje and everything above her from the direct line.
+  - Source: <https://www.openarchieven.nl/hua:EF125519-AE7B-41E8-80B7-DBCD042A2648>
+- **Hendrik Wisselo** — Lourens, `I272780759632`
+  - Tree says: b. "about 1725", "gedoopt 06-09-1741"; father of Dirk Hendriksz Wesselo (I272780759611, b. 1745)
+  - Records say: Infant baptised 6 Sep 1741 (parents' banns 31 Jul 1739) cannot be father of a man born c.1745 whose daughter was born c.1766; "about 1725" is also impossible for parents married 1739.
+  - Suggested fix: Detach Hendrik (and his ancestors) from Dirk Wesselo until a real link is found.
+  - Source: <https://www.openarchieven.nl/saa:53fc3e39-745a-474c-8402-3ba0f565f628>
+- **Elisabeth Geel** — Lourens, `I272780759627`
+  - Tree says: b. "ABT 1725", "gedoopt 05-09-1742"; mother of Dirk Hendriksz Wesselo b. 1745
+  - Records say: Elizabeth, daughter of Barend Geel & Katrina de Wilde, was baptised 5 Sep 1742 (Nieuwe Kerk) — cannot be mother of a child born c.1745.
+  - Suggested fix: Detach from Dirk Wesselo; fix birth year.
+  - Source: <https://www.openarchieven.nl/saa:a0870e9b-e16d-7409-0c86-ce4ccc0c9728>
+- **Johanna (Anna) Kempers** — Lourens, `I272780759655`
+  - Tree says: Direct ancestor
+  - Records say: Real Amsterdam person, but ancestor status depends on the impossible Hendrik (bapt. 1741) → Dirk (b. 1745) link.
+  - Suggested fix: Detach with her husband's line.
+  - Source: <https://www.openarchieven.nl/saa:53fc3e39-745a-474c-8402-3ba0f565f628>
+- **Barent Geel** — Lourens, `I272780759685`
+  - Tree says: Direct ancestor
+  - Records say: Ancestor status depends on daughter Elisabeth (bapt. 1742) being mother of Dirk (b. 1745) — impossible.
+  - Suggested fix: Detach with Elisabeth Geel.
+  - Source: <https://www.openarchieven.nl/saa:a0870e9b-e16d-7409-0c86-ce4ccc0c9728>
+- **Catrina de Wilde** — Lourens, `I272780759680`
+  - Tree says: Direct ancestor (and her tree parents I272780759948, I272780759951)
+  - Records say: Same as Barent Geel: depends on the impossible Elisabeth Geel → Dirk link.
+  - Suggested fix: Detach with Elisabeth Geel.
+  - Source: <https://www.openarchieven.nl/saa:a0870e9b-e16d-7409-0c86-ce4ccc0c9728>
+- **Jan Wisloo** — Lourens, `I272780762187`
+  - Tree says: Direct ancestor
+  - Records say: Parent of Hendrick (bapt. 1702); ancestor status depends on the impossible Hendrik (1741) → Dirk (1745) link.
+  - Suggested fix: Detach with the Amsterdam Wesloo line.
+  - Source: <https://www.openarchieven.nl/saa:99aaf5c9-623a-40c9-8a5c-476a0c020622>
+- **Beatrix (Beatris) Claas Bremmers** — Lourens, `I272780762190`
+  - Tree says: Direct ancestor (and her tree parent I272780762195)
+  - Records say: Same as Jan Wisloo. 1701 banns spell her "Beatrix Claesz Bremmers".
+  - Suggested fix: Detach with the Amsterdam Wesloo line.
+  - Source: <https://www.openarchieven.nl/saa:99aaf5c9-623a-40c9-8a5c-476a0c020622>
+- **Petrus Hendriksen Stomphorst** — Roorda, `I272780761636`
+  - Tree says: Father of Hendrika Stomphorst is "Petrus Hendriksen Stomphorst", b. 17 Feb 1790 Voorthuizen, d. 28 Jan 1835 "Jefferson, TX"
+  - Records say: Hendrika's father was Hendrik Stomphorst (b. c.1790 Putten, m. Trijntje Willemsen at Nijkerk 20 Dec 1812, still alive 1853). Petrus/Peter was his brother (m. Hendrikje Cousijn 10 Dec 1829; d. Veen, Nijkerk, 28 Jan 1835 aged 32). "Jefferson, TX" is impossible.
+  - Suggested fix: Rename/replace this person as Hendrik Stomphorst (b. c.1790 Putten); remove the 1835 death and the Texas place (they belong to brother Petrus: https://www.openarchieven.nl/gld:185DE250-D080-400B-A845-ACFB89C02952). The Voorthuizen 17 Feb 1790 birth is unverified.
+  - Source: <https://www.openarchieven.nl/gld:8CA54408-EB28-454C-9F05-9DBBB749ACD9>
+- **Hendrika Stomphorst** — Roorda, `I272780759464`
+  - Tree says: Parents Petrus Hendriksen Stomphorst and Tryntje Klomp
+  - Records say: Birth (1827) and marriage (1853) records: parents Hendrik Stomphorst and Trijntje Willems
+  - Suggested fix: Fix the father (see I272780761636).
+  - Source: <https://www.openarchieven.nl/gld:9C9A0B4A-7E24-4539-AC21-C46333E7F98E>
+- **Apollonia N Cage** — Stuenkel, `I272780764714`
+  - Tree says: Surname Cage, b. 1606, parents Anthony Cage / Elisabeth Dale
+  - Records say: BVFF: 'Apollonia' with no surname, b. about 1618, no parents; the Cage parents look like an English family grafted on
+  - Suggested fix: Detach the Cage/Dale parents and the Cage surname unless a source is found.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I17808/Apollonia>
+- **Gertrude Geiselmann** — Stuenkel, `I272780764890`
+  - Tree says: Parents John Hartel (7 Apr 1585 – 25 Jul 1698, a 113-year lifespan) and Susanna M Langholff (1585–1614); death place Flörsheim
+  - Records say: GEDBAS: parents Peter Geiselmann and Margaretha N.; died 5 May 1661 at Wicker
+  - Suggested fix: Detach Hartel/Langholff parents (different surname, impossible lifespan); death place Wicker.
+  - Source: <https://gedbas.genealogy.net/person/show/1275662520>
+- **Heinrich Ludewig Frerking** — Stuenkel, `I272780765747`
+  - Tree says: Death 9 Feb 1793, Hannover
+  - Records say: Frerking site: d. 20 Oct 1830 (no place). 9 Feb 1793 is the tree's death date for father-in-law Heinrich Ludewig Julius Sprengel (I272780765774); 20 Oct 1830 mirrors grandfather Henning's 20 Oct 1730
+  - Suggested fix: Death date probably copied from the father-in-law; death place unsupported. Verify in Niedernstöcken/Esperke registers.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I500028&tree=tree1>
+- **Heinrich Dietrich "Henry" Stuenkel (husband of Sophia Louise Elizabeth Scharnhorst)** — Stuenkel, `I272780754421`
+  - Tree says: Heinrich Dietrich 'Henry' Stuenkel, b. 13 May 1808, d. 5 Dec 1876
+  - Records say: Heinrich F. Stuenkel, b. 14 Feb 1820 Metel, Hannover; d. 14 Jun 1880 Concordia, Lafayette Co., Missouri; buried Saint Pauls Lutheran Cemetery (Find a Grave 23357723). The 1808–1876 Heinrich Dietrich is an older brother who married Rebecka Pauling 1 Jan 1844 (Zoar Methodist Cemetery).
+  - Suggested fix: Rename this person to Heinrich F. Stuenkel and correct birth/death dates. Not a duplicate of I272780754467 — do not merge them. Parents (Johann Ludwig Stuenkel / Mahler) stay the same.
+  - Source: <https://www.wikitree.com/wiki/Stuenkel-51>
+- **Heinrich Dietrich "Henry" Stuenkel (husband of Sophie Charlotte Frerking)** — Stuenkel, `I272780754467`
+  - Tree says: Heinrich Dietrich 'Henry' Stuenkel, b. 13 May 1808, d. 5 Dec 1876
+  - Records say: Friedrich Heinrich Konrad 'Fritz' Stuenkel, b. 26 Apr 1818 Metel, Hannover; d. 19 Apr 1874 Concordia, Lafayette Co., Missouri; buried Saint Pauls Lutheran Cemetery (Find a Grave 35135650); m. Sophie Charlotte Frerking 1846.
+  - Suggested fix: Rename this person to Friedrich Heinrich Konrad 'Fritz' Stuenkel and correct dates. Not a duplicate of I272780754421 — two different brothers.
+  - Source: <https://www.wikitree.com/wiki/Stuenkel-32>
+- **Dietrich Louis August Stuenkel** — Stuenkel, `I272780754322`
+  - Tree says: Father: Heinrich Dietrich 'Henry' Stuenkel (1808–1876)
+  - Records say: Father: Heinrich F. Stuenkel (1820–1880), wife Louise Scharnhorst (Frerking Family History entry 53; WikiTree Stuenkel-52/51).
+  - Suggested fix: Resolved by renaming/correcting I272780754421; no relinking needed if that person is fixed in place.
+  - Source: <https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/16>
+- **Maria Dorothea Christine Stuenkel** — Stuenkel, `I272780754337`
+  - Tree says: Father: Heinrich Dietrich 'Henry' Stuenkel (1808–1876)
+  - Records say: Father: Friedrich Heinrich Konrad 'Fritz' Stuenkel (26 Apr 1818 – 19 Apr 1874). She and her husband August were first cousins.
+  - Suggested fix: Resolved by renaming/correcting I272780754467.
+  - Source: <https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/6>
+- **Sophia Louise Elizabeth Scharnhorst** — Stuenkel, `I272780754448`
+  - Tree says: Spouse: Heinrich Dietrich Stuenkel (1808–1876)
+  - Records say: Spouse: Heinrich F. Stuenkel (1820–1880).
+  - Suggested fix: Resolved by correcting I272780754421.
+  - Source: <https://www.wikitree.com/wiki/Stuenkel-51>
+- **Sophie Charlotte Frerking** — Stuenkel, `I272780754477`
+  - Tree says: Spouse: Heinrich Dietrich 'Henry' Stuenkel (1808–1876)
+  - Records say: Spouse: Friedrich Heinrich Konrad 'Fritz' Stuenkel (1818–1874), married 1846 at Concordia.
+  - Suggested fix: Resolved by correcting I272780754467.
+  - Source: <https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/6>
+- **Dorothee Marie "Doretha" Sprengel** — Stuenkel, `I272780754558`
+  - Tree says: Born 13 Apr 1792; died 07 Jul 1868
+  - Records say: Born 9 Apr 1792, baptised 13 Apr 1792; died 7 Aug 1868 (WikiTree Sprengel-14, Find a Grave 34625151 as quoted there, frerking.net).
+  - Suggested fix: Change birth to 9 Apr 1792 (add baptism 13 Apr) and death to 7 Aug 1868.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I500043&tree=tree1>
+
+### Medium (42)
+
+- **Johann Adolph Harnisch** — Brueggemann, `I272780754264`
+  - Tree says: Death place St Louis, Missouri; birth 1826, 'Sachsem, Saxony, Germany'
+  - Records say: St. Louis death record says he died in Dolton, Illinois (also a Chicago death certificate); buried Concordia Cemetery, St. Louis; born 7 Nov 1826 in Dresden
+  - Suggested fix: Change death place to Dolton, Cook County, Illinois (burial St. Louis); set birth to 7 Nov 1826, Dresden, Saxony; fix typo 'Sachsem'.
+  - Source: <https://lutheranmuseum.com/2026/05/28/adolph-harnisch-an-original-stephanite/>
+- **Gottfried Daniel Harnisch** — Brueggemann, `I272780754522`
+  - Tree says: Birth place 'Prussia'; death place 'Iowa?'; wife 'Johanna Friederike Koch'
+  - Records say: Only source places family in Dresden (Kingdom of Saxony) and in St. Louis in 1850 and 1860; article author could not determine the wife's maiden name
+  - Suggested fix: Birthplace should probably be Saxony/Dresden; treat 'Iowa?' death and maiden name 'Koch' as unsourced until a record is found.
+  - Source: <https://lutheranmuseum.com/2026/05/28/adolph-harnisch-an-original-stephanite/>
+- **Johann Heinrich Christian Hagemann** — Brueggemann, `I272780754308`
+  - Tree says: Birth place 'Hohenassel, Burgdorf, Region Hannover, Lower Saxony, Germany'
+  - Records say: Hohenassel is in the municipality of Burgdorf, Landkreis Wolfenbüttel (historically Duchy of Brunswick), not the town of Burgdorf in Region Hannover
+  - Suggested fix: Change place to Hohenassel, Burgdorf, Landkreis Wolfenbüttel, Lower Saxony. Check other Hohenassel people for the same autocomplete error.
+  - Source: <https://www.meyersgaz.org/place/10815003>
+- **Ilse Dorothee Vornkahl** — Brueggemann, `I272780756040`
+  - Tree says: Birth place 'Berel, Burgdorf, Region Hannover, Lower Saxony'
+  - Records say: Berel is in Burgdorf, Landkreis Wolfenbüttel (Duchy of Brunswick historically)
+  - Suggested fix: Change to Berel, Burgdorf, Landkreis Wolfenbüttel, Lower Saxony; same fix for all Berel entries.
+  - Source: <https://www.meyersgaz.org/place/10137025>
+- **Wilda Brueggemann** — Brueggemann, `I272780691115`
+  - Tree says: Name 'Wilda'; birth abt 1913, Nebraska
+  - Records say: Pierce County obituary index: Hilda (Brueggemann) Bowers, born 11 Dec 1912, died 27 Oct 2004, buried Grand Junction, Colorado; sister's obituary also names 'Hilda' - 'Wilda' is a 1930 census mis-transcription
+  - Suggested fix: Rename to Hilda; add exact birth and death dates.
+  - Source: <https://www.usgenwebsites.org/NEPierce/documents/obituary/Obituaries-2004.htm>
+- **Albertus Lourens** — notable-connections review, `I272780692340`
+  - Tree says: Born 8 November 1873 at 'Ede, Gelderland, the Netherlands'.
+  - Records say: Civil birth record (Gelders Archief, BS Geboorte Ede, akte of 10-11-1873): born 08-11-1873 at Veenendaal, i.e. Gelders Veenendaal, registered in the municipality of Ede; parents Peter Lourens and Gerritje Aartsen.
+  - Suggested fix: Change birthplace to 'Gelders Veenendaal (municipality of Ede), Gelderland' and attach the birth record.
+  - Source: <https://www.openarchieven.nl/gld:73F18AFD-6B9A-475E-B590-69125C701B08>
+- **Rinse Johan Roorda** — notable-connections review, `I272780757103`
+  - Tree says: Born 1600, no birthplace; only a mother (Dorothea Van Wytsma) recorded, no father.
+  - Records say: Nothing in the tree documents where his Roorda surname comes from; the Roorda noble-family connection depends on it.
+  - Suggested fix: Look for his baptism/marriage or a father in Frisian sources (Tresoar / AlleFriezen) before relying on any Roorda State link.
+  - Source: <http://www.stinseninfriesland.nl/RoordaStateGenum.htm>
+- **Margaret Katherine Dorothea "Mary" Mahler** — notable-connections review, `I272780755805`
+  - Tree says: Born 13 Sep 1784 at 'Basse Kingdom of Hannover'; father 'Philipp Mahler \ Muller' (I272780761565), born 1724 Haßloch (Palatinate), died 1812 Kelberg (Eifel).
+  - Records say: The Kingdom of Hanover dates only from 1814; in 1784 Basse was in the Electorate of Brunswick-Lüneburg (Hanover). A father born in the Palatinate who died in the Eifel sits oddly with a birth at Basse, and the tree itself is unsure whether the surname is Mahler or Müller.
+  - Suggested fix: Fix the place to 'Basse, Neustadt am Rübenberge, Electorate of Hanover'; verify the father link against the Basse church book and remove it if unsupported.
+- **Jacoba Hartman** — Lourens, `I272780755528`
+  - Tree says: No birth or death; only one parent recorded (Maria Blonk, b. 1780, d. abt 1807)
+  - Records say: b. Amsterdam c.1803, daughter of Jacobus Hartman & Maria Blonk; m. Veenendaal 29 Mar 1832; d. Ede 17 Sep 1878 aged 75. (Maria Blonk "b. 1780" would be very young for a c.1803 birth of a 29-year-old bride in 1832 — worth rechecking.)
+  - Suggested fix: Add birth, marriage, death and father Jacobus Hartman.
+  - Source: <https://www.openarchieven.nl/gld:F832F22C-3D57-432D-B9C0-7ADD1C8CD980>
+- **Aartje Snetselaar** — Lourens, `I272780692368`
+  - Tree says: Birthplace "Veenendaal, Gelders Eda, the, Netherlands"
+  - Records say: Civil birth record: born Lunteren (Ede register) 5 Feb 1879.
+  - Suggested fix: Change birthplace to Lunteren, Ede, Gelderland, Netherlands.
+  - Source: <https://www.openarchieven.nl/gld:705CF7FE-7339-4418-8390-C5ABE2AA85EF>
+- **Jannetje Jacobsen** — Lourens, `I272780753199`
+  - Tree says: Death 28 Feb 1897
+  - Records say: Death record: 21 Feb 1897, Ede (registered 22 Feb), age 39.
+  - Suggested fix: Change death date to 21 Feb 1897.
+  - Source: <https://www.openarchieven.nl/gld:33C1ABDA-A653-44F7-9D76-B7FCE8ACE3B9>
+- **Cornelia Hendrikse** — Lourens, `I272780758664`
+  - Tree says: Birthplace Barneveld (abt 1795)
+  - Records say: 1819 marriage record: born Veenendaal, age 24. Barneveld is the birthplace of Cornelis Moria's second wife, Cornelia Stevensen.
+  - Suggested fix: Change birthplace to Veenendaal.
+  - Source: <https://www.openarchieven.nl/gld:E0975520-BF9D-4153-A741-8469B23C0D05>
+- **Hendrick Wesloo (Wisselo)** — Lourens, `I272780759650`
+  - Tree says: "gedoopt 03-01-1702"; direct ancestor
+  - Records say: Baptised 1 March 1702, Zuiderkerk (tree date is in month-day order). Ancestor status depends on the impossible Hendrik (1741) → Dirk (1745) link.
+  - Suggested fix: Correct baptism to 1 Mar 1702; treat as unproven ancestor.
+  - Source: <https://www.openarchieven.nl/saa:99aaf5c9-623a-40c9-8a5c-476a0c020622>
+- **Tryntje Klomp** — Roorda, `I272780761634`
+  - Tree says: Named "Tryntje Klomp", husband Petrus Hendriksen Stomphorst
+  - Records say: Records call her Trijntje Willems / Willemsen (1812, 1827, 1853) and "Trijntje Willemsen Klomp" (1832); husband Hendrik Stomphorst
+  - Suggested fix: Add the alternate name Trijntje Willems(en) Klomp; husband should be Hendrik, not Petrus. Do not merge with I272780761639, a different Trijntje Willems.
+  - Source: <https://www.openarchieven.nl/gld:97F11465-441C-4F16-A6CE-8D2DB24B05D7>
+- **Hendrik de Wild** — Roorda, `I272780755153`
+  - Tree says: Born 30 Nov 1856, Moordrecht, Zuid-Holland
+  - Records say: Civil birth record: Hendrik de Wilde born 29 Nov 1856 at Nijkerkerveen (Nijkerk, Gelderland), registered 1 Dec 1856
+  - Suggested fix: Change birthplace to Nijkerkerveen, Nijkerk, Gelderland and date to 29 Nov 1856. Also the death "place" field holds a burial note ("Buried in Graceland Cemetery, Pella").
+  - Source: <https://www.openarchieven.nl/gld:51EED9D9-88D3-4C46-BA4D-5413EDFB5ABB>
+- **Hinke Izaak Roorda** — Roorda, `I272780756335`
+  - Tree says: Mother "Janke Ruurts"; husband Albert Egberts Vanden Akker
+  - Records say: 1837 death record: mother Jitske Ruurds (Hinke also had a daughter Jitske). Husband indexed as "Albert Jacobs (Roorda)" in 1837 records but "Albert Egberts" in a 1791 baptism
+  - Suggested fix: Evidence favours Jitske Ruurds as mother; review the husband's patronymic.
+  - Source: <https://www.openarchieven.nl/frl:af025026-b087-e002-94d5-8d6c4db8f9b4>
+- **Sierck Siercksz Donia** — Roorda, `I272780757791`
+  - Tree says: Born 1515; father Sierck Siercks van Harinxma died 1513; daughter Doedt
+  - Records say: Stinsen in Friesland has the father active as grietman in 1515, 1517, 1522 and travelling in 1523 (widow selling rents 1541); names this Sierck's wives Sjouck Douma van Oenema and His van Marshorne and heir-daughter Ansck; Doedt not mentioned
+  - Suggested fix: Father cannot have died in 1513 if the son was born 1515: review the father's death date and the daughter Doedt link.
+  - Source: <http://stinseninfriesland.nl/DoniaStateHydaard.htm>
+- **(Ehefrau) Sprengel** — Stuenkel, `I272780818115`
+  - Tree says: Name '(Ehefrau) Sprengel'; death 24 Nov 1685, Brase
+  - Records say: NLF OFB: '(Mädchen) N.N.' (maiden name unknown), b. c.1617, d. 3 Oct 1685 Brase, bur. Mandelsloh
+  - Suggested fix: Rename to unknown maiden name; check Mandelsloh burial register for 3 Oct vs 24 Nov 1685.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442672&lang=de>
+- **Johann Stünckel** — Stuenkel, `I272780818218 / I272780822469`
+  - Tree says: Two identical person records; b. 1652; mother Liesabeth Rosep; child Franz Lüdeke Stünkel b. 1672 Basse
+  - Records say: NLF OFB Johann Wilhelm Stünkel b. 1651 Suttorf, d. 29 Feb 1708; m. 9 Jul 1678 Catrina Elisabeth Rodewald; child Johann Heinrich b. 1688; no Franz Lüdeke in NLF Stünkel list (and 1672 is before the 1678 marriage)
+  - Suggested fix: Merge the two records; the parent link Johann -> Franz Lüdeke (b. 1672) is not confirmed by the OFB and needs a church-book check.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I83639&lang=de>
+- **Hans Stünkel** — Stuenkel, `I272780818238 / I272780822497`
+  - Tree says: Two identical person records; spouse Liesabeth Rosep
+  - Records say: NLF OFB: spouse recorded only as 'Catharina Stünkel' (b. est. 1628, maiden name unknown)
+  - Suggested fix: Merge the duplicates; wife's forename (Liesabeth vs Catharina) unresolved.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I83643&lang=de>
+- **Margaretha Westenberger** — Stuenkel, `I272780764728`
+  - Tree says: Birthplace 'Marxheim, Donau-Ries, Bayern'
+  - Records say: BVFF says only 'Marxheim'; in a Weilbach family almost certainly Marxheim by Hofheim am Taunus (fact-checker, medium confidence, not re-verified)
+  - Suggested fix: Change place to Marxheim (Hofheim am Taunus), Hessen after checking.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7561/Margarethe-WESTENBERGER>
+- **Philipp Hart I** — Stuenkel, `I272780764783`
+  - Tree says: Parents 'Georgius Hardt' (b. 1506) and 'Anna Margaretha Krämer' (b. 1495)
+  - Records say: BVFF: parents Georg Hart (b. 1490) and Anna Haber (b. 1495); whole BVFF chain is round estimated years
+  - Suggested fix: Parentage conflicts between two compiled trees; neither sourced.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7381/Philipp-HART>
+- **Ayla Adelheid** — Stuenkel, `I272780764918`
+  - Tree says: Death 1609, Flörsheim
+  - Records say: GEDBAS: died after 1610 at Wicker (a child Christina was born 1610)
+  - Suggested fix: Change death to 'after 1610', Wicker.
+  - Source: <https://gedbas.genealogy.net/person/show/1275670476>
+- **Cles Breckheimer I** — Stuenkel, `I272780765536`
+  - Tree says: Lone parent '* Anna Haber'
+  - Records say: GEDBAS lists no parents for him
+  - Suggested fix: Parent link unsupported; review.
+  - Source: <https://gedbas.genealogy.net/person/show/1275626530>
+- **Catherine Marie Timme (Stuenkel)** — Stuenkel, `I272780766106 / I272780765705`
+  - Tree says: Two identical person records; death 30 Mar 1759 Metel
+  - Records say: WikiTree Timmer-356: d. 30 Mar 1754 Metel (same day/place, different year); m. 17 Jan 1732 Metel; father Hanß Timmer
+  - Suggested fix: Merge duplicates; check death year 1754 vs 1759 in the Basse church book.
+  - Source: <https://www.wikitree.com/wiki/Timmer-356>
+- **Hans Sprengel** — Stuenkel, `I272780766328`
+  - Tree says: b. 13 Jun 1681; mother Margaretha Elisabeth Rothermund
+  - Records say: Second NLF record: b. 13 Jun 1678 Brase (age 68 at death 8 Mar 1747); mother '(Mädchen) Clausing'
+  - Suggested fix: Check birth year and mother in the Mandelsloh register; the mother link may be wrong.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442669&lang=de>
+- **Anna Ilsabe Margarethe Gloien** — Stuenkel, `I272780766339`
+  - Tree says: Birth 10 Jan 1669; death 30 Sep 1733
+  - Records say: NLF OFB: baptised 8 Oct 1668 (so birth cannot be Jan 1669); 30 Sep 1733 is the burial
+  - Suggested fix: Correct birth to before 8 Oct 1668; mark 30 Sep 1733 as burial.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442587&lang=de>
+- **Johann Gloyn** — Stuenkel, `I272780766287 / I272780766395`
+  - Tree says: Two records for the same man: one with only a son Luedeke Gleue (b. 16 Feb 1673), one with wife Anna Blomen
+  - Records say: NLF OFB lists a single child (daughter Anna Ilsabe Margarethe); no Lüdeke in NLF Gloie/Gloje/Gleue lists
+  - Suggested fix: Probable duplicate; the Luedeke Gleue parent link is unconfirmed. Death 11 Apr 1696 vs burial 16 Apr 1696 is compatible.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442869&lang=de>
+- **Jürgen Georg Hans Sprengel** — Stuenkel, `I272780766423 / I272780766052`
+  - Tree says: Two identical person records; wife Margaretha Elisabeth Rothermund as mother of Hans
+  - Records say: NLF OFB: two partner entries, '(Mädchen) Clausing' (mother of Hans b. 1678 and four others) and Margareta Rotermund (only with Dietrich 1670), possibly one marriage recorded twice
+  - Suggested fix: Merge duplicates; review which wife is the mother of Hans.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I204121&lang=de>
+- **Johannes Peter Muller** — Stuenkel, `I272780765582`
+  - Tree says: b. 18 Sept 1600; d. 10 Aug 1659; child Johann Nicol Muller b. 6 Jul 1636, d. 9 Nov 1694
+  - Records say: Geneal-Forum: b. about 1600; d. 20 Aug 1659; father Georg Müller; son Johann Heinrich baptised 6 Jul 1636, buried 9 Nov 1694; mother of that son is second wife Apollonia Dieffenbach
+  - Suggested fix: Exact birth date unsourced; son's dates are baptism/burial and his name differs; check Flörsheim parish register.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16950&tree=haraldthomas72>
+- **Franz Diedrich Stuenkel and Marie Magdalene Nollke** — Stuenkel, `I272780765687 / I272780765805 and I272780765681 / I272780765809`
+  - Tree says: Each appears twice with identical vitals (and separately duplicated parents/child IDs)
+  - Records say: Same couple; Ancestry lead spells the son Johann Friedrick Ludwig, tree has Johann Frederick Ludwig
+  - Suggested fix: Merge the duplicate couple (and their duplicated relatives).
+  - Source: <https://www.ancestry.com/genealogy/records/johann-friedrick-ludwig-stuenkel-24-1ssp2r7>
+- **Anna Dorothea Amalie Raven** — Stuenkel, `I272780765777`
+  - Tree says: b. 5 Jan 1745; daughter Anna Margareta Raben (I272780755912) b. 10 Nov 1766 Niedernstöcken
+  - Records say: Mandelsloh OFB (as reported, page not re-opened): bapt. 19 Feb 1745; married 1 Sep 1769, i.e. after the daughter's stated birth
+  - Suggested fix: Check daughter's birth year against the OFB child entry; check mother's birth date.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I6896&lang=de>
+- **Margaret Elizabeth Dierking** — Stuenkel, `I272780765800`
+  - Tree says: Death 16 Mar 1758, Esperke
+  - Records say: Identical to the tree's death date for Anna Maria Dierking (I272780765751); Frerking site gives her no dates
+  - Suggested fix: Possible conflation of two Dierking women; review.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I21&tree=tree1>
+- **Mettan Schroder Trauttmann** — Stuenkel, `I272780765822`
+  - Tree says: b. 1663, d. 1750
+  - Records say: Would be 47-48 at the 1711 birth of son Johann Diedrich; Frerking site gives no dates
+  - Suggested fix: Birth year implausible and unsourced.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I23&tree=tree1>
+- **Jürgen Heinrich Raven** — Stuenkel, `I272780766026`
+  - Tree says: b. 8 Mar 1718, d. 13 Nov 1778
+  - Records say: Mandelsloh OFB (as reported): b. 7 Dec 1714 Dinstorf, d. 19 Jan 1789 Brase
+  - Suggested fix: Both dates differ by years; match rests on spouse and marriage only.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I1427&lang=de>
+- **Margaretha Elisabeth Rothermund** — Stuenkel, `I272780766051 / I272780766065`
+  - Tree says: Two identical person records (spouse also duplicated as I272780766070)
+  - Records say: Ancestry lead uses different given names (Catharina Margarethe); NLF calls Jürgen Sprengel's wife Margareta Rotermund
+  - Suggested fix: Merge duplicates; given names unresolved.
+  - Source: <https://www.ancestry.com/genealogy/records/catharina-margarethe-rotermund-rothermundt-24-hrft6p>
+- **Dietrich Louis August Stuenkel** — Stuenkel, `I272780754322`
+  - Tree says: Birth 29 Nov 1856
+  - Records say: Gravestone transcription and WikiTree: 1857; Frerking Family History: 29 Nov 1859. A different August Stuenkel b. 1856 was a son of Fritz Stuenkel and Charlotte Frerking (his wife's brother).
+  - Suggested fix: Check the gravestone/census; mark birth year as uncertain (1856/1857/1859).
+  - Source: <http://genealogytrails.com/kan/washington/zionlutherancemeterymz.html>
+- **Sophia Louise Elizabeth Scharnhorst** — Stuenkel, `I272780754448`
+  - Tree says: Birthplace Schwaigern, Heilbronn, Baden-Württemberg
+  - Records say: WikiTree says only 'Germany' (b. 1827); her father was from Empede, Hannover, about 400 km away. Looks like a bad place auto-match.
+  - Suggested fix: Remove or mark the Schwaigern birthplace as unverified.
+  - Source: <https://www.wikitree.com/wiki/Scharnhorst-117>
+- **Johann Frederick Ludwig Stuenkel** — Stuenkel, `I272780754564`
+  - Tree says: Appears twice with identical dates and parents: I272780754564 (no spouse, father of I272780754467) and I272780761555 (husband of Margaret Mahler, father of I272780754421)
+  - Records say: One man: Johann Ludwig Stuenkel, 5 Mar 1776 – 18 Apr 1853, Metel; both sons were his.
+  - Suggested fix: Merge I272780754564 and I272780761555 so both sons share one father and one mother (Mahler).
+  - Source: <https://www.wikitree.com/wiki/Stuenkel-50>
+- **Margaret Katherine Dorothea "Mary" Mahler** — Stuenkel, `I272780755805`
+  - Tree says: Born 1784 at Basse
+  - Records say: Public trees (RootsWeb snippet, Ancestry index) say 13 Sep 1783 at Brase — a different village (Mandelsloh parish), ~10 km from Basse (next to Metel).
+  - Suggested fix: Check the Mandelsloh and Basse church books for her baptism; mark place/date as uncertain meanwhile.
+  - Source: <https://de.wikipedia.org/wiki/Esperke>
+- **Margaret Katherine Dorothea "Mary" Mahler** — Stuenkel, `I272780755805`
+  - Tree says: Father: 'Philipp Mahler \ Muller' (I272780761565), b. 1724 Haßloch (Pfalz), d. 1812 Kelberg (Eifel), son of the Catholic Müllers of Flörsheim; mother Dorothea Margarethe von Gilten b. 1759 Amedorf
+  - Records say: No source connects a Flörsheim Müller to a Hanoverian Lutheran Mahler; the parish source knows only a Philipp Müller baptised at Flörsheim 20 Oct 1724 with no later life. Looks like a Müller/Mahler conflation from an online tree (father 35 years older than mother, child at 60, three unrelated regions).
+  - Suggested fix: Treat her parentage as unproven; detach I272780761565 from the Flörsheim Müller parents (I272780763503 and wife) unless her baptism entry names him. Fact-checker confidence: medium.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72>
+- **Johannes Petrus Müller** — Stuenkel, `I272780763503`
+  - Tree says: Ancestor of the Stuenkel line via son 'Philipp Mahler \ Muller'; wife recorded as Anna Margaretha Mimici
+  - Records say: Real Flörsheim man (bapt. 19 Apr 1700, d. 28 Oct 1763, m. 29 Jun 1722) but probably not an ancestor; wife's surname is Minicus in the register transcription.
+  - Suggested fix: If the Mahler link is cut, this whole Flörsheim line (I272780763503, I272780764006, I272780763982, I272780763996, I272780763988, I272780764019 and their spouses) drops out of the ancestry. Correct 'Mimici' to 'Minicus' if kept.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72>
+
+### Low (59)
+
+- **Heinrich Georg Vornkahl** — Brueggemann, `I272780761476`
+  - Tree says: Place 'Berel, Burgdorf, Region Hannover'; birth 7 Jun 1683
+  - Records say: Berel is in Landkreis Wolfenbüttel; his son Henning Andreas (I272780761455) has the same day/month, 7 June 1717, which may be a copy error in one of them
+  - Suggested fix: Fix place; check the 7 June dates against the Berel church book or the GEDBAS profile (https://www.gedbas.genealogy.net/person/show/1116299527) in a browser.
+  - Source: <https://www.meyersgaz.org/place/10137025>
+- **Henning Andreas Vornkahl** — Brueggemann, `I272780761455`
+  - Tree says: Birth 7 June 1717
+  - Records say: Same day/month as father Heinrich Georg's 7 Jun 1683 birth - possible copy error
+  - Suggested fix: Verify one of the two 7 June dates against a primary record.
+  - Source: <https://www.meyersgaz.org/place/10137025>
+- **Philip Anton Weyel Rev** — Brueggemann, `I272780754292`
+  - Tree says: Birth place 'Herborn, Hesse-Nassau'
+  - Records say: In 1812 Herborn was in the Grand Duchy of Berg; Duchy of Nassau 1816-1866; Prussian Hessen-Nassau only from 1867
+  - Suggested fix: Optional: use 'Herborn, Duchy of Nassau' or modern 'Herborn, Lahn-Dill-Kreis, Hesse'.
+  - Source: <https://de.wikipedia.org/wiki/Herborn>
+- **Carol W Brueggemann** — Brueggemann, `I272780691117`
+  - Tree says: Name 'Carol W' (from 1930 census)
+  - Records say: Sister Lydia's obituary names the brother as Carl
+  - Suggested fix: Rename to Carl W. Link to Pastor Carl W. Brueggemann of Gresham NE / El Paso IL is unproven - do not merge without a confirming record.
+  - Source: <https://www.duganchapel.com/obituary/lydia-stuenkel>
+- **Anton Wilhelm Brueggemann** — Brueggemann, `I272780690866`
+  - Tree says: (Find a Grave memorial 42869473 reportedly cites) 1920 census, McCook Ward 1, Red Willow County, with widowed mother
+  - Records say: Daughter's obituary puts the family in Osmond, Pierce County, Jan 1919 to 1921; McCook entry looks like a different William Brueggemann
+  - Suggested fix: If a 1920 McCook census record is attached to him on Ancestry, check the image; expected location is Osmond, Pierce County. Also beware unrelated Rev. August Brueggemann of Tilden.
+  - Source: <https://www.duganchapel.com/obituary/lydia-stuenkel>
+- **Lydia Sophie Emelia Noack** — Brueggemann, `I272780690838`
+  - Tree says: Marriage 28 Jan 1912, Arlington Heights (if recorded)
+  - Records say: Only source is an unreadable user-contributed Find a Grave memorial; consistent with first child born 11 Dec 1912
+  - Suggested fix: Look for a Cook County marriage record to source the date.
+  - Source: <https://www.findagrave.com/memorial/42869473/anton_wilhelm-brueggemann>
+- **Frederich Wilhelm Brueggemann** — Brueggemann, `I272780753980`
+  - Tree says: Pastor; 24 Nov 1846 - 17 May 1892
+  - Records say: Dates match Find a Grave only; 'Pastor' title, Concordia Cemetery (Forest Park) burial and church body are unconfirmed by any accessible source
+  - Suggested fix: Seek an independent source (death record, synod roster) for his ministry and burial.
+  - Source: <https://www.findagrave.com/memorial/218822269/friedrich_wilhelm-brueggemann>
+- **Dorothea Van Wytsma** — notable-connections review, `I272780757747`
+  - Tree says: Born about 1570 at Birdaard, died 1633.
+  - Records say: Stinsen in Friesland names a 'Dorothe Wytsma' as owner of Wytsma state and sathe at Birdaard in 1640, seven years after the tree's death year; either the death year is wrong or this is a different Dorothe.
+  - Suggested fix: Look for a source for the 1633 death; leave as is if none contradicts it, but note the 1640 mention.
+  - Source: <http://www.stinseninfriesland.nl/WytsmaStateBirdaard.htm>
+- **Dorothea Lieuwesdr van Albada** — notable-connections review, `I272780757931`
+  - Tree says: Born 1522, died 26 February 1552; no birth or death place.
+  - Records say: No place is recorded for her at all; she is located only through her husband at Birdaard, about 30 km from the Albada seat at Goënga/Sneek.
+  - Suggested fix: Add places and a source for her parentage (father Lieuwe van Albada) if they can be found.
+  - Source: <http://www.stinseninfriesland.nl/AlbadastinsGoenga.htm>
+- **Sophia Louise Elizabeth Scharnhorst** — notable-connections review, `I272780754448`
+  - Tree says: Born 1827 at 'Schwaigern, Heilbronn, Baden-Württemberg, Germany'; father Ludwig Scharnhorst of Empede, Hannover.
+  - Records say: Schwaigern is about 400 km from Empede; this looks like a mistaken place (probably an auto-completed place name).
+  - Suggested fix: Check her baptism in the Neustadt am Rübenberge area parishes and correct the birthplace.
+- **Anna Elisabeth Marie Ilsabein Sprengel** — notable-connections review, `I272780755926`
+  - Tree says: Surname Sprengel; parents Johann Hoppenstedt and Katarina Dorothea Rusten.
+  - Records say: She is a Sprengel by marriage only; her birth surname per her own parents is Hoppenstedt.
+  - Suggested fix: Record her under her birth surname Hoppenstedt.
+- **(Ehefrau) Sprengel** — notable-connections review, `I272780766072`
+  - Tree says: Unnamed wife, died 24 Nov 1685 at Brase; a second identical record exists as I272780818115.
+  - Records say: Same person entered twice; also a wife, not a Sprengel by birth.
+  - Suggested fix: Merge I272780766072 and I272780818115.
+- **Carsten Sprengel** — notable-connections review, `I272780766079`
+  - Tree says: Born 1617, died 14 Jun 1703 at Brase, Keuken Hof; identical record I272780818142.
+  - Records say: Same person entered twice (the site image is keyed to I272780818142 only).
+  - Suggested fix: Merge I272780766079 and I272780818142.
+- **Jürgen Georg Hans Sprengel** — notable-connections review, `I272780766052`
+  - Tree says: Born 1638 Brase, died 13 May 1720 Brase; identical records I272780766070 and I272780766423.
+  - Records say: Same person entered three times.
+  - Suggested fix: Merge I272780766052, I272780766070 and I272780766423.
+- **Gottfried Daniel Harnisch** — notable-connections review, `I272780754522`
+  - Tree says: Born 1791 in 'Prussia'; died 2 Dec 1878 'Iowa?'.
+  - Records say: Places too vague to test any connection; the death place is itself marked uncertain.
+  - Suggested fix: Find a specific birthplace (emigration or church records) and confirm the death place.
+- **Willemijntje Jansz Fokker** — notable-connections review, `I272780761854`
+  - Tree says: Born about 1746, no birthplace or parents; died 25 Aug 1827 at Laagnieuwkoop.
+  - Records say: Nothing ties her to a place of origin; a separate person, Neeltje Janse Fokkert (I272780761844, b. Kamerik 1756, d. Laagnieuwkoop 1821), may be a relative with a variant spelling, but the tree does not link them.
+  - Suggested fix: Look for her baptism around Kamerik/Laagnieuwkoop and check whether she and Neeltje Janse Fokkert are sisters.
+- **Gerritje Aartsen** — Lourens, `I272780753298`
+  - Tree says: Birth "1836", Veenendaal, Gelders Eda
+  - Records say: Birth registered Veenendaal (Utrecht) 7 Feb 1836 as "Gerritje Jansen", father "Aart Jansen", mother Jacoba Hartman; marriage record says born Stichtsch Veenendaal.
+  - Suggested fix: Add exact birth date; place is Stichts (Utrecht) Veenendaal.
+  - Source: <https://www.openarchieven.nl/hua:AF4086DA-7821-44D5-BA13-2AD939818B43>
+- **Gertrude Margaret Van Dusseldorf** — Lourens, `I272780691885`
+  - Tree says: Birthplace Leighton, Mahaska, Iowa
+  - Records say: Her obituary says born in Prairie City; no independent record found to settle it.
+  - Suggested fix: Doubtful rather than proven wrong; check a birth/census record.
+  - Source: <https://iagenweb.org/boards/jasper/obituaries/index.cgi?read=592202>
+- **Gertrude Margaret Van Dusseldorf** — Lourens, `I272780691885`
+  - Tree says: Surname "Van Dusseldorf" (also father Gysbert G. Van Dusseldorf, I272780753370; mother is spelled Van Dusseldorp)
+  - Records say: Both her obituary and Ben's spell it "Van Dusseldorp".
+  - Suggested fix: Correct spelling to Van Dusseldorp for her and her father.
+  - Source: <https://iagenweb.org/boards/jasper/obituaries/index.cgi?read=592202>
+- **Adriana van Beijnum** — Lourens, `I272780753012`
+  - Tree says: Mother: Jacoba Dropsu (I272780753154)
+  - Records say: Her 1847 death record names parents Derk van Beijnum and Jacoba Jansen (could be patronymic vs surname).
+  - Suggested fix: Review the mother's identity/surname.
+  - Source: <https://www.openarchieven.nl/gld:73C6002C-480C-4970-8F2E-BDC2822BEEED>
+- **Cornelius MORIA=MORA** — Lourens, `I272780758662`
+  - Tree says: (parents, if any are attached above him)
+  - Records say: 1819 marriage remark "bruidegom vondeling": he was a foundling, b. Amsterdam c.1794; parents unknown in all three records.
+  - Suggested fix: Note foundling status; no parents should be attached.
+  - Source: <https://www.openarchieven.nl/gld:E0975520-BF9D-4153-A741-8469B23C0D05>
+- **Liesje "Lijsje" Dirks Wisselo** — Lourens, `I272780759593`
+  - Tree says: Mother Gerrigje Jans Van Der Peerk (I272780759603); born 9 Feb 1766
+  - Records say: 1833 death record: mother "Gerritje Dirks"; age 65 (implies b. c.1767–68).
+  - Suggested fix: Check mother's patronymic and the baptism date against the Garderen church book.
+  - Source: <https://www.openarchieven.nl/gld:ED7093AF-052E-4B98-9810-3A316E69AE49>
+- **Hendrik Hendriksen Stomphorst Sr** — Roorda, `I272780761647`
+  - Tree says: Born 11 May 1760, Harskamp
+  - Records say: Death record 17 Dec 1829 (Veen, Nijkerk) gives age 79, born Harskamp, i.e. born c.1750
+  - Suggested fix: Check the birth year; the death record implies c.1750 rather than 1760.
+  - Source: <https://www.openarchieven.nl/gld:76A89B8B-14D7-420D-B64A-AB9F3118A5B7>
+- **Trijntje Willems** — Roorda, `I272780761639`
+  - Tree says: Wife of Hendrik Aartsen de Wild, bapt. 24 Oct 1779
+  - Records say: Correctly attached; but a second, different Trijntje Willems (wife of Hendrik Stomphorst = Tryntje Klomp I272780761634) appears in the same 1853 marriage record
+  - Suggested fix: No change needed to this person; beware Ancestry hints that confuse the two same-named women.
+  - Source: <https://www.openarchieven.nl/gld:CF08A966-46E7-4A5B-9660-1057A579D89A>
+- **Froukje Wijgers Vander Lune** — Roorda, `I272780756195`
+  - Tree says: Death 14 Apr 1877
+  - Records say: IAGenWeb "Greetings from America" ch. 9 says 14 April 1879 (no primary record found)
+  - Suggested fix: Unresolved; check gravestone or Pella death/church record.
+  - Source: <https://iagenweb.org/marion/community/immigration/Groeten_English/GroetenTrans_9.php>
+- **Epke Alberts Roorda** — Roorda, `I272780756185`
+  - Tree says: Death 20 Dec 1884
+  - Records say: IAGenWeb family history says 19 December 1884
+  - Suggested fix: One-day discrepancy; check primary record.
+  - Source: <https://iagenweb.org/marion/community/immigration/Groeten_English/GroetenTrans_9.php>
+- **Wyger Pieters Van Der Lune** — Roorda, `I272780756344`
+  - Tree says: Birth "1770, Kollum"
+  - Records say: Registres civiques 1811-12 give exact birth date 2 Oct 1770 (place not stated; resident of Hallum). Death record names a second wife, Akke Hendriks Buma
+  - Suggested fix: Add the exact birth date; Kollum birthplace is unconfirmed; consider adding the second marriage.
+  - Source: <https://www.openarchieven.nl/frl:3c8aef22-ef78-40cd-98a5-82737fa542d5>
+- **Wilhemina Hackert** — Roorda, `I272780753642`
+  - Tree says: Birth 30 Jun 1912
+  - Records say: Oakwood Cemetery calculated birth date 29 Jun 1912
+  - Suggested fix: One-day discrepancy from a calculated date; probably leave unless a birth record says otherwise.
+  - Source: <https://iagenweb.org/marion/otherRecords/cemeteryRecords/OakwoodCemetery/db/Oakwood2021-10-10bmod.php>
+- **Jan van Maren** — Roorda, `I272780756243`
+  - Tree says: Birth 30 Oct 1809
+  - Records say: Oakwood calculated date 20 Oct 1809; but the 1835 Vuren marriage record gives 30-10-1809, supporting the tree
+  - Suggested fix: Tree value is supported by the marriage record; no change needed.
+  - Source: <https://www.openarchieven.nl/gld:6FADA002-6952-44DC-A4FA-D492E03C4795>
+- **Areke "Adriana" van der Linden** — Roorda, `I272780756253`
+  - Tree says: Birth 1 Oct 1805
+  - Records say: Oakwood calculated date 20 Apr 1805 (from a rounded "78y 0m 0d"); the 1835 Vuren marriage record gives 01-10-1805, supporting the tree
+  - Suggested fix: Tree value is supported; no change needed.
+  - Source: <https://www.openarchieven.nl/gld:6FADA002-6952-44DC-A4FA-D492E03C4795>
+- **Klaas Hendrik de Fockert Hackert** — Roorda, `I272780755066`
+  - Tree says: Birth 20 Dec 1841
+  - Records say: Tree is RIGHT per the Herwijnen civil record; the PCMD family register says 1840
+  - Suggested fix: No tree change; do not "correct" to the register's 1840.
+  - Source: <https://www.openarchieven.nl/gld:1288F771-AD69-47A7-A5F4-10079E6B591F>
+- **Cornelia (Hakkert) Hackert** — Roorda, `I272780755090`
+  - Tree says: Birth 15 Sep 1845
+  - Records say: Tree is RIGHT per the Herwijnen civil record; the PCMD family register says 15 Oct 1845
+  - Suggested fix: No tree change; do not "correct" to the register's October.
+  - Source: <https://www.openarchieven.nl/gld:1BDDEAA5-6936-4BB8-B8CA-9F224BBFE1B1>
+- **Adriana Jane jansd vanMAREN** — Roorda, `I272780755053`
+  - Tree says: Born 23 Sep 1849 Pella; parents Jan van Maren and Areke van der Linden
+  - Records say: Tree is consistent with the records; the IAGenWeb family history garbles parents as "Maren and Antje van der Linden ... possibly in Friesland"
+  - Suggested fix: No tree change; ignore the IAGenWeb parentage.
+  - Source: <https://iagenweb.org/marion/community/immigration/Groeten_English/GroetenTrans_9.php>
+- **Joyce Kathryn Roorda** — Roorda, `I272780690692`
+  - Tree says: One child listed (b. 1960)
+  - Records say: The research text (from her obituary, which could not be re-opened) spoke of two sons
+  - Suggested fix: Owner to confirm from the obituary whether a second son is missing from the tree.
+  - Source: <https://hamiltonsfuneralhome.com/obituaries/52990>
+- **Govertje "Grace" Den Burger** — Roorda, `I272780753843`
+  - Tree says: Birth 23 Dec 1834
+  - Records say: 1847 Maasstroom list (WikiTree transcription, unseen) reportedly gives age 11; she would have been 12
+  - Suggested fix: Minor; probably list rounding. No change unless a baptism record disagrees.
+  - Source: <https://www.iagenweb.org/marion/community/immigration/Maasstroom.php>
+- **Jan or John den Burger** — Roorda, `I272780753875`
+  - Tree says: Birth 13 Aug 1792
+  - Records say: 1847 Maasstroom list reportedly gives age 55; he would have been 54
+  - Suggested fix: Minor; probably list rounding.
+  - Source: <https://www.iagenweb.org/marion/community/immigration/Maasstroom.php>
+- **Carsten Sprengel** — Stuenkel, `I272780818142`
+  - Tree says: Death 14 Jun 1703
+  - Records say: NLF OFB: d. 14 May 1703 Brase
+  - Suggested fix: Check Mandelsloh church book; likely month slip.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442671&lang=de>
+- **Nicolai Hart** — Stuenkel, `I272780764717`
+  - Tree says: Birth/death place Weilbach
+  - Records say: BVFF: born 1605 and died 15 Aug 1694 at Flörsheim
+  - Suggested fix: Compiled tree only; consider Flörsheim.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I17822/Nicolai-HART>
+- **Georg Hart/Hardt** — Stuenkel, `I272780764732`
+  - Tree says: b. 1560; d. Nov 1636 Flörsheim
+  - Records say: BVFF: b. 1559 Weilbach, no death recorded; parents Philipp Hart (b. 1539) and Anna Maria Haufner
+  - Suggested fix: Death date is unsourced here.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7517/Georg-HART>
+- **Maria Elisabetha Stein** — Stuenkel, `I272780764776`
+  - Tree says: Forename Maria Elisabetha
+  - Records say: BVFF: Elisabeth Stein, b. 1512 Weilbach
+  - Suggested fix: Name variant only.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7711/Elisabeth-STEIN>
+- **Jakob Breckheimer** — Stuenkel, `I272780765447`
+  - Tree says: Birth and death at Flörsheim
+  - Records say: GEDBAS: born 1574 and died after 1614 at Wicker
+  - Suggested fix: Place Wicker rather than Flörsheim.
+  - Source: <https://gedbas.genealogy.net/person/show/1275669232>
+- **Theis Cles Breckheimer** — Stuenkel, `I272780765508`
+  - Tree says: b. 1540
+  - Records say: GEDBAS: b. about 1544 Wicker, d. before 1623
+  - Suggested fix: Approximate dates only.
+  - Source: <https://gedbas.genealogy.net/person/show/1275662854>
+- **Anna N** — Stuenkel, `I272780765531`
+  - Tree says: Exact death year (1566)
+  - Records say: GEDBAS: died after 1566
+  - Suggested fix: Use 'after 1566'.
+  - Source: <https://gedbas.genealogy.net/person/show/1275626541>
+- **Anne Marie Margarethe Gleue/Gloie** — Stuenkel, `I272780766112`
+  - Tree says: b. 28 Mar 1696, Rodewald
+  - Records say: NLF OFB: b. est. 1696 in Esperke; m. 26 Oct 1719 Niedernstöcken
+  - Suggested fix: Birthplace conflict (OFB value is an estimate).
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I161953&lang=de>
+- **Juergen Hermann Dierking** — Stuenkel, `I272780766115`
+  - Tree says: Second name Hermann
+  - Records say: NLF OFB: Jürgen Lüdeke Dierking; no Jürgen Hermann in NLF Dierking list
+  - Suggested fix: Check name in Niedernstöcken marriage entry 26 Oct 1719.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I161952&lang=de>
+- **Johann Feddeler** — Stuenkel, `I272780766341`
+  - Tree says: b. 1652; death 6 Jan 1734
+  - Records say: NLF OFB: b./bapt. 1651; 6 Jan 1734 is the burial
+  - Suggested fix: Minor; burial date used as death date.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442586&lang=de>
+- **Claus Feddeler** — Stuenkel, `I272780766411`
+  - Tree says: Death 11 Nov 1677
+  - Records say: NLF OFB: 11 Nov 1677 is the burial
+  - Suggested fix: Burial date used as death date.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442865&lang=de>
+- **Heinrich Wilhelm Raben** — Stuenkel, `I272780765781`
+  - Tree says: b. 23 May 1740
+  - Records say: Mandelsloh OFB (as reported): b. Oct 1741, Lutter
+  - Suggested fix: Check baptism entry.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I6896&lang=de>
+- **Johann Diedrich Frerking** — Stuenkel, `I272780765811`
+  - Tree says: b. 4 Mar 1711, Hannover
+  - Records say: Frerking site: b. 4 May 1711, Esperke
+  - Suggested fix: Check church record.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I20&tree=tree1>
+- **Magdalena Elisabeth Voges** — Stuenkel, `I272780766034`
+  - Tree says: Death 28 Mar 1745
+  - Records say: Mandelsloh OFB (as reported): 28 Mar 1745 is the burial; stated age 63 conflicts with 20 Oct 1686 birth (58)
+  - Suggested fix: Mark as burial; re-read the OFB age to confirm the birth identification.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I968&lang=de>
+- **Diederich Sprengel** — Stuenkel, `I272780766037`
+  - Tree says: Death place Neustadt am Rübenberge
+  - Records say: Mandelsloh OFB (as reported): died in Brase (Mandelsloh parish; today part of Neustadt a. Rbge.)
+  - Suggested fix: Refine place to Brase.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I958&lang=de>
+- **Johann Nicol Muller** — Stuenkel, `I272780764019`
+  - Tree says: Given name 'Johann Nicol'; 6 Jul 1636 and 9 Nov 1694 as birth/death
+  - Records say: Flörsheim register transcription names the father of Johannes Caspar Müller as Johann Heinrich Müller; 6 Jul 1636 is his baptism and 9 Nov 1694 his burial; wife Margarethe Müller m. 17 Feb 1670.
+  - Suggested fix: Rename to Johann Heinrich Müller and relabel dates as baptism/burial (only matters if the Flörsheim line is kept).
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16949&tree=haraldthomas72>
+- **Johann Caspar Müller** — Stuenkel, `I272780764006`
+  - Tree says: 3 Aug 1673 (shown as birth in the research; check tree)
+  - Records say: 3 Aug 1673 is the baptism date; death 15 Jan 1729; Zöllner, Roman Catholic.
+  - Suggested fix: If the tree lists 3 Aug 1673 as birth, relabel as baptism.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16940&tree=haraldthomas72>
+- **Anna Maria Breckheimer** — Stuenkel, `I272780763982`
+  - Tree says: Birth date per tree/WikiTree 25 Feb 1677 (check tree)
+  - Records say: Geneal-Tree register transcription records only a baptism on 28 Feb 1677; nine named children (WikiTree says thirteen).
+  - Suggested fix: Add baptism 28 Feb 1677; treat 25 Feb birth as WikiTree-only.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I12530&tree=haraldthomas72>
+- **Christian Georg Breckheimer** — Stuenkel, `I272780763996`
+  - Tree says: Birthplace Flörsheim
+  - Records say: Geneal-Tree: born 1635 at Wicker; died 22 Jul 1696 Flörsheim.
+  - Suggested fix: Change birthplace to Wicker (only matters if the Flörsheim line is kept).
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I928&tree=haraldthomas72>
+- **J. Catrina Gerdrut Degener** — Stuenkel, `I272780763904`
+  - Tree says: Birthplace Ammendorf, Halle, Sachsen-Anhalt
+  - Records say: Husband, death and children are all at Amedorf near Neustadt am Rübenberge; 'Ammendorf' looks like an automatic place-match of 'Amedorf'. Not confirmed by any readable source.
+  - Suggested fix: Mark birthplace unverified (probably Amedorf area); check the Mandelsloh OFB.
+  - Source: <https://de.wikipedia.org/wiki/Amedorf>
+- **Heinrich Emil Gabbert Sr** — Stuenkel, `I272780754347`
+  - Tree says: Death 23 Jul 1917
+  - Records say: Zion Lutheran Church Cemetery transcription: 20 Apr 1849 – 21 Jul 1917.
+  - Suggested fix: Check the gravestone/Find A Grave 113812084 and correct to 21 July 1917 if confirmed.
+  - Source: <http://genealogytrails.com/kan/washington/zionlutherancemeteryal.html>
+- **Caroline Schmidt** — Stuenkel, `I272780754400`
+  - Tree says: Birth: December 1848 (month only)
+  - Records say: Cemetery transcription and Find A Grave: 11 Dec 1848 – 26 Jan 1925.
+  - Suggested fix: Add the full birth date 11 Dec 1848.
+  - Source: <http://genealogytrails.com/kan/washington/zionlutherancemeteryal.html>
+- **Johann Heinrich Sprengel** — Stuenkel, `I272780755897`
+  - Tree says: Birth year 1765
+  - Records say: WikiTree Sprengel-24: born 11 Dec 1754 (frerking.net shows a truncated year; its day/month, death 17 Nov 1826 and marriage 25 Nov 1785 agree with the tree, so only the year is in doubt).
+  - Suggested fix: Check the Esperke church book; mark birth year uncertain (1754 vs 1765).
+  - Source: <https://www.wikitree.com/wiki/Sprengel-14>
+
+## 1b. From re-checking the gaps report (Stuenkel line, 1600s–1700s)
+
+50 items. Some repeat items above from a second source. A few record that the tree is right and the outside source is wrong; those need no change.
+
+- **Jürgen Heinrich Raven** (high), `I272780766026`
+  - Tree says: Birth 8 Mar 1718
+  - Records say: OFB Mandelsloh: b. 7 Dec 1714 Dinstorf; 8 Mar 1718 is a same-named younger brother (d. 18 Jul 1720)
+  - Suggested fix: Change birth to 7 Dec 1714 (Dinstorf) after checking the church book.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I1427&lang=de>
+- **Jürgen Heinrich Raven** (high), `I272780766026`
+  - Tree says: Death 13 Nov 1778
+  - Records say: OFB: d. 19 Jan 1789 Brase, KB Mandelsloh 1786-1829 p.375 img 196, aged 75
+  - Suggested fix: Verify in KB Mandelsloh and correct.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I1427&lang=de>
+- **Heinrich Wilhelm Raben** (high), `I272780765781`
+  - Tree says: Father 'Heinrich Wilhelm Raben ♥' b. 1722 (I272780766047) — 18 at son's birth
+  - Records say: OFB: father Johann Jürgen Rabe b. 6 Dec 1713 Lutter
+  - Suggested fix: Re-examine the father link.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I7021&lang=de>
+- **Heinrich Ludewig Frerking** (high), `I272780765747`
+  - Tree says: Death 9 Feb 1793
+  - Records say: Identical to the death date of his father-in-law Heinrich Ludewig Julius Sprengel (I272780765774); frerking.net says 20 Oct 1830 (itself suspect: mirrors grandfather's 20 Oct 1730)
+  - Suggested fix: Likely copied from the father-in-law; find his real death in the Esperke/Niedernstöcken church book.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I500028&tree=tree1>
+- **Franz Lüdeke Stünkel** (high), `I272780766548 / I272780765719`
+  - Tree says: Son of Johann Stünckel, b. 15 Mar 1672 at Basse
+  - Records say: Born 6 years before Johann's 1678 marriage (Johann ~20), in another village; absent from all NLF Stünkel entries
+  - Suggested fix: Verify the Franz Lüdeke → Johann parent link.
+  - Source: <https://www.online-ofb.de/namelist.php?ofb=NLF&nachname=St%C3%BCnkel&lang=de>
+- **Jürgen Georg Hans Sprengel** (medium), `I272780766423 / I272780766052`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication); child Hans on one, Diederich on the other
+  - Suggested fix: Merge the two records on Ancestry.
+- **Johann Gloyn** (medium), `I272780766287 / I272780766395`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication); spouse Anna Blomen + daughter on …395, Luedeke Gleue on …287. NLF page supports …395 directly, …287 only by inference
+  - Suggested fix: Merge the two records on Ancestry.
+- **Franz Diedrich Stuenkel (b. 1735)** (medium), `I272780765687 / I272780765805`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Marie Magdalene Nollke** (medium), `I272780765681 / I272780765809`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Johann Frederick Ludwig Stuenkel** (medium), `I272780754564 / I272780761555`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication); Mahler spouse attached only to …761555
+  - Suggested fix: Merge the two records on Ancestry.
+- **Franz Dietrich Stuenkel (b. 1705)** (medium), `I272780765698 / I272780766109`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Catherine Marie Timme (Stuenkel)** (medium), `I272780765705 / I272780766106`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Margaretha Elisabeth Rothermund** (medium), `I272780766051 / I272780766065`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Hans Stünkel** (medium), `I272780818238 / I272780822497`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Johann Stünckel** (medium), `I272780818218 / I272780822469`
+  - Tree says: Two records with identical name and dates
+  - Records say: Same person recorded twice (pedigree duplication)
+  - Suggested fix: Merge the two records on Ancestry.
+- **Jürgen Heinrich Raven** (medium), `I272780766026`
+  - Tree says: No parents, one child, no marriage date
+  - Records say: OFB: parents Hinrich Rabe (1667–1755) and Anna Cathrina Rofe (1674–1753); m. 7 Nov 1742; six further children
+  - Suggested fix: Add after review.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I1427&lang=de>
+- **Anna Dorothea Amalie Raven** (medium), `I272780765777`
+  - Tree says: Birth 5 Jan 1745
+  - Records say: OFB: b. Feb 1745, bapt. 19 Feb 1745 Mandelsloh (Brase)
+  - Suggested fix: Parish-based OFB is the better evidence; correct after checking.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I6896&lang=de>
+- **Heinrich Wilhelm Raben** (medium), `I272780765781`
+  - Tree says: Birth 23 May 1740
+  - Records say: OFB: b. Oct 1741 Lutter, bapt. 4 Oct 1741
+  - Suggested fix: Verify and correct.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I7021&lang=de>
+- **Anna Ilsabe Margarethe Gloien** (medium), `I272780766339`
+  - Tree says: Birth 10 Jan 1669; death 30 Sep 1733
+  - Records say: NLF: bapt. 8 Oct 1668 Niedernstöcken (birth after baptism is impossible); 30 Sep 1733 is the burial
+  - Suggested fix: Check the Niedernstöcken baptism; move 30 Sep 1733 to burial.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442587&lang=de>
+- **Apollonia N Cage** (medium), `I272780764714`
+  - Tree says: Birth 1606 Weilbach; parents Anthony Cage / Elisabeth Dale
+  - Records say: BVFF: b. c.1618, no surname or parents; fact-checker: parents look like a mis-merged English family
+  - Suggested fix: Scrutinise the Cage/Dale parent link.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I17808/Apollonia>
+- **Gertrude Geiselmann** (medium), `I272780764890`
+  - Tree says: Parents John Hartel (I272780765562) and Susanna M Langholff; death place Flörsheim
+  - Records say: GEDBAS: parents Peter Geiselmann and Margaretha N.; death at Wicker
+  - Suggested fix: Parent link looks like the weaker side; verify in Flörsheim/Wicker church books.
+  - Source: <https://gedbas.genealogy.net/person/show/1275662520>
+- **John Hartel** (medium), `I272780765562`
+  - Tree says: Lived 7 Apr 1585 – 25 Jul 1698 (113 years)
+  - Records say: Implausible lifespan
+  - Suggested fix: Check dates and whether he belongs in this family.
+  - Source: <https://gedbas.genealogy.net/person/show/1275662520>
+- **Margaret Elizabeth Dierking** (medium), `I272780765800`
+  - Tree says: Death 16 Mar 1758
+  - Records say: Identical to death date of Anna Maria Dierking (Sprengel) (I272780765751)
+  - Suggested fix: One of the two is probably a copy error; verify.
+- **Margaretha Westenberger Lutzeier Faust** (medium), `I272780764728`
+  - Tree says: Born Marxheim, Donau-Ries, Bayern
+  - Records say: BVFF: plain 'Marxheim' in a Weilbach/Hofheim family → Marxheim (Hofheim am Taunus), Hessen
+  - Suggested fix: Change the place to Marxheim, Main-Taunus-Kreis, Hessen.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7561/Margarethe-WESTENBERGER>
+- **Mettan Schroder Trauttmann** (medium), `I272780765822`
+  - Tree says: b. 1663, mother of Johann Diedrich Frerking (b. 1711)
+  - Records say: ~48 at the birth; name looks like a mangled double surname; frerking.net has no dates for her
+  - Suggested fix: Treat the mother link and dates as weak.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I23&tree=tree1>
+- **Johann Nicol Muller** (medium), `I272780764019`
+  - Tree says: Given name 'Johann Nicol'
+  - Records say: Geneal-Forum: 'Johann Heinrich', bapt. 6 Jul 1636, bur. 9 Nov 1694 (same dates)
+  - Suggested fix: Name conflict; do not add a second child.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16950&tree=haraldthomas72>
+- *** Anna Haber** (medium), `I272780765550`
+  - Tree says: b. 1495 Weilbach, attached as mother of Cles Breckheimer I
+  - Records say: BVFF: Anna Haber b. 1495 Weilbach is mother of Philipp Hart I (tree gives him Anna Margaretha Krämer)
+  - Suggested fix: One of the two attachments is probably wrong.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7381/Philipp-HART>
+- **Catherine Marie Timme (Stuenkel)** (medium), `I272780765705 / I272780766106`
+  - Tree says: Death 30 Mar 1759; no marriage date; one child
+  - Records say: WikiTree (Basse church books): d. 30 Mar 1754; m. 17 Jan 1732 Metel; additional son Diderich Henrich (1732–1813); father Hanß Timmer
+  - Suggested fix: Check the Basse church book for 1754 vs 1759.
+  - Source: <https://www.wikitree.com/wiki/Timmer-356>
+- **Margaretha Elisabeth Rothermund** (medium), `I272780766051 / I272780766065`
+  - Tree says: Sole wife of Jürgen Sprengel and mother of his children
+  - Records say: NLF: two wives (N. Clausing m. c.1669; Margareta Rotermund m. before 1673); children assigned to Clausing
+  - Suggested fix: Which wife is the mother is unresolved; verify.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I204121&lang=de>
+- **Anna Margareta Raben** (low), `I272780755912`
+  - Tree says: Born 10 Nov 1766 at Niedernstöcken
+  - Records say: OFB: born Mandelsloh (Brase), bapt. 12 Nov 1766, 'Unehelich' (3 years before parents' 1769 marriage)
+  - Suggested fix: Correct birthplace; add baptism.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I8628&lang=de>
+- **Johann Feddeler** (low), `I272780766341`
+  - Tree says: Birth 1652; death 6 Jan 1734
+  - Records say: NLF: b. 1651 (back-calculated); 6 Jan 1734 is the burial date
+  - Suggested fix: Record 6 Jan 1734 as burial; death '1734'.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442586&lang=de>
+- **Claus Feddeler** (low), `I272780766411`
+  - Tree says: Death 11 Nov 1677
+  - Records say: NLF: 11 Nov 1677 is the burial; death only '1677'
+  - Suggested fix: Record as burial.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442865&lang=de>
+- **Magdalena Elisabeth Voges** (low), `I272780766034`
+  - Tree says: Death 28 Mar 1745
+  - Records say: OFB: death Mar 1745, burial 28 Mar 1745
+  - Suggested fix: Record as burial.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I968&lang=de>
+- **Hans Sprengel** (low), `I272780766328`
+  - Tree says: Birth 13 Jun 1681
+  - Records say: Tree agrees with Mandelsloh OFB and NLF I485279; only NLF I204121 says 13 Jun 1678
+  - Suggested fix: No change — tree is right; do not copy 1678.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I204121&lang=de>
+- **Carsten Sprengel** (low), `I272780818142`
+  - Tree says: Death 14 Jun 1703
+  - Records say: Mandelsloh OFB (church-book entry) confirms 14 Jun 1703; NLF's 14 May 1703 is a slip
+  - Suggested fix: No change — keep the tree's date; attach the OFB as source.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I861&lang=de>
+- **(Ehefrau) Sprengel** (low), `I272780818115`
+  - Tree says: Death 24 Nov 1685
+  - Records say: Mandelsloh OFB confirms 24 Nov 1685; NLF's 3 Oct 1685 unsupported
+  - Suggested fix: No change — keep the tree's date.
+  - Source: <https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I949&lang=de>
+- **Theis Cles Breckheimer** (low), `I272780765508`
+  - Tree says: Birth 1540, Flörsheim
+  - Records say: GEDBAS (single tree, hidden sources): about 1544, Wicker
+  - Suggested fix: Lead only; verify.
+  - Source: <https://gedbas.genealogy.net/person/show/1275662854>
+- **Nicolai Hart** (low), `I272780764717`
+  - Tree says: Birth and death at Weilbach
+  - Records say: BVFF: both at Flörsheim
+  - Suggested fix: Lead only; verify.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I17822/Nicolai-HART>
+- **Ayla Adelheid** (low), `I272780764918`
+  - Tree says: Death 1609 at Flörsheim
+  - Records say: GEDBAS: death after 1610 at Wicker; child Christina b. 1610
+  - Suggested fix: If the 1610 child is right, 1609 cannot be.
+  - Source: <https://gedbas.genealogy.net/person/show/1275670476>
+- **Jakob Breckheimer** (low), `I272780765447`
+  - Tree says: Birth and death at Flörsheim, d. 1614
+  - Records say: GEDBAS: Wicker; death after 1614
+  - Suggested fix: Lead only.
+  - Source: <https://gedbas.genealogy.net/person/show/1275669232>
+- **Johann Diedrich Frerking** (low), `I272780765811`
+  - Tree says: Birth 4 Mar 1711 at 'Hannover, Stadt Hannover'
+  - Records say: frerking.net: 4 May 1711 at Esperke; Hannover city looks like a place-autocomplete artefact
+  - Suggested fix: Birthplace probably Esperke; date needs the church book.
+  - Source: <https://www.frerking.net/geneology/getperson.php?personID=I20&tree=tree1>
+- **Georg Hart\Hardt** (low), `I272780764732`
+  - Tree says: Birth 1560
+  - Records say: BVFF: 1559
+  - Suggested fix: Lead only.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7517/Georg-HART>
+- **Johannes Peter Muller** (low), `I272780765582`
+  - Tree says: Birth 18 Sept 1600; death 10 Aug 1659; one child, no spouse dates
+  - Records say: Geneal-Forum: b. 'um 1600'; d. 20 Aug 1659 (source cited); two wives with marriage dates; five more children
+  - Suggested fix: Verify death date in the Flörsheim register; add spouses/children after review; do not import 'Anna Geertruij Schaaff'.
+  - Source: <https://www.geneal-forum.com/tng/getperson.php?personID=I16950&tree=haraldthomas72>
+- **Hans Stünkel** (low), `I272780818238 / I272780822497`
+  - Tree says: Spouse Liesabeth Rosep
+  - Records say: NLF: wife 'Catharina' (married surname only, b. est. 1628)
+  - Suggested fix: Given-name conflict; verify.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I83643&lang=de>
+- **Johann Stünckel** (low), `I272780818218 / I272780822469`
+  - Tree says: Birth 1652; no spouse
+  - Records say: NLF: Johann Wilhelm, b. 1651 Suttorf; m. 9 Jul 1678 Catrina Elisabeth Rodewald
+  - Suggested fix: Lead; verify.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I83639&lang=de>
+- **Anne Marie Margarethe Gleue \ Gloie** (low), `I272780766112`
+  - Tree says: Born Rodewald
+  - Records say: NLF candidate: Esperke
+  - Suggested fix: Lead only.
+  - Source: <https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I161953&lang=de>
+- **Philipp Hart I** (low), `I272780764783`
+  - Tree says: Parents Georgius Hardt / Anna Margaretha Krämer
+  - Records say: BVFF: Georg Hart (b. 1490) / Anna Haber (b. 1495)
+  - Suggested fix: Lead only; verify.
+  - Source: <https://datenpool.bvff.de/tree/Baumann.ged/individual/I7381/Philipp-HART>
+- **—** (low), `(whole tree)`
+  - Tree says: No MARR records in the GEDCOM
+  - Records say: Every marriage finding in the report is absent from the tree
+  - Suggested fix: Add marriage facts as they are verified.
+- **Gottfried Daniel Harnisch** (low), `I272780754522`
+  - Tree says: Death place 'Iowa?'; son's birthplace 'Sachsem, Saxony, Germany'
+  - Records say: Uncertain/garbled place strings
+  - Suggested fix: Clean up the place strings.
+- **Schmidt (birthplace 'Germany')** (low), `(places.json)`
+  - Tree says: Map anchor 'Wonsosch, Germersheim, Rhineland-Palatinate, Germany'
+  - Records say: Wonsosch is normally Wąsosz (Posen/Silesia); geocode looks wrong
+  - Suggested fix: Site data, not Ancestry: review places.json.
+
+## 2. Problems found by scanning the tree itself
+
+### People entered more than once
+
+Same name and birth year under different Ancestry ids. Each copy is counted separately in the statistics and drawn separately in the tree. Most are one couple reached through two lines and entered twice; merge them on Ancestry.
+
+- Hans Stünkel (b. 1609) ×2: `I272780818238`, `I272780822497`
+- Carsten Sprengel (b. 1617) ×2: `I272780766079`, `I272780818142`
+- Liesabeth Rosep (b. 1629) ×2: `I272780818235`, `I272780822504`
+- Jürgen Georg  Hans Sprengel ♥ (b. 1638) ×3: `I272780766052`, `I272780766070`, `I272780766423`
+- Margaretha Elisabeth Rothermund (b. 1640) ×3: `I272780766051`, `I272780766065`, `I272780766418`
+- Johann Gloyn ° (b. 1641) ×2: `I272780766287`, `I272780766395`
+- Johann Stünckel (b. 1652) ×2: `I272780818218`, `I272780822469`
+- Ilsebeth Ilse Margaretha Langreder (b. 1656) ×2: `I272780766553`, `I272780822427`
+- Franz Lüdeke Stünkel (b. 1672) ×2: `I272780765719`, `I272780766548`
+- Ilse Margarethe Hackmeister (b. 1675) ×2: `I272780765710`, `I272780766454`
+- Franz Dietrich Stuenkel (b. 1705) ×2: `I272780765698`, `I272780766109`
+- Catherine Marie Timme ♥ (Stuenkel) (b. 1710) ×2: `I272780765705`, `I272780766106`
+- Franz Diedrich Stuenkel (b. 1735) ×2: `I272780765687`, `I272780765805`
+- Marie Magdalene Nollke (b. 1745) ×2: `I272780765681`, `I272780765809`
+- Johann Frederick Ludwig Stuenkel (b. 1776) ×2: `I272780754564`, `I272780761555`
+- Heinrich Dietrich "Henry" Stuenkel (b. 1808) ×2: `I272780754421`, `I272780754467`
+
+### Impossible or doubtful lifespans
+
+- Justinus Jan Joost Willemstijn — 1745–1849 (104 years). `I272780756624`
+- Geesje Hendricx — 1636–1747 (111 years). `I272780761911`
+- * Anna Haber — 1495–1598 (103 years). `I272780765550`
+- John Hartel — 1585–1698 (113 years). `I272780765562`
+
+Justinus Willemstijn (1745–1849) probably has someone else's death record attached: the 23 Jan 1849 death at Vuren on Open Archives is of *Adriaantje* Willemstijn, daughter of Jan. The site no longer shows an age at death above 110.
+
+### Parent and child dates that cannot both be right
+
+- Claes Gosses Sipma (b. 1638): mother Trijntie Reyners was born 1585 (aged 53). `I272780757011`
+- Sierck Siercksz Donia (b. 1515): father *Sierck Siercks van Harinxma died 1513. `I272780757791`
+- Cornelis Willems Or Cornelissen (b. 1545): mother Hendrina van Eeke died 1535. `I272780761944`

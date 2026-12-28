@@ -1,7 +1,7 @@
 [
   {
     "personId": "I272780766106",
-    "bio": "A WikiTree profile for a likely candidate, Catharina Maria Timmer, says she was born in 1710, was the daughter of Hanß Timmer, and died in 1754. Treat this as a candidate rather than proof for Catherine Marie Timme, because the death year differs from the GEDCOM's 1759 death date.",
+    "bio": "WikiTree profile Timmer-356 (Catharina Maria Timmer) is the same woman as Catherine Marie Timme: it gives the identical birth (15 Sep 1710, Luttmersen), the same husband (Frantz Diderich Stünkel, 15 Jan 1705 – 12 May 1778) and a marriage on 17 Jan 1732 at Metel, and names her father as Hanß Timmer. It dates her death 30 Mar 1754 at Metel, the same day and place as the GEDCOM but five years earlier than the GEDCOM's 1759, so the death year should be checked in the Basse church book.",
     "records": [
       "WikiTree profile Timmer-356; cites Basse Protestant parish baptism, marriage, and death books as the underlying records but does not display images."
     ],
@@ -14,7 +14,7 @@
   },
   {
     "personId": "I272780766112",
-    "bio": "A possible Online-OFB NLF match is Anna Maria Margareta Gloje, estimated born 1696 in Esperke and paired with Jürgen Lüdeke Dierking. This is not yet proven as the same woman as Anne Marie Margarethe Gleue/Gloie because the given names, spouse's middle name, and birthplace differ from the GEDCOM.",
+    "bio": "A possible Online-OFB NLF match is Anna Maria Margareta Gloje, estimated born 1696 in Esperke and paired with Jürgen Lüdeke Dierking. This is not yet proven as the same woman as Anne Marie Margarethe Gleue/Gloie because the husband's second name (Lüdeke vs Hermann) and the birthplace (Esperke, estimated, vs Rodewald) differ from the GEDCOM; the names otherwise agree, and the 26 Oct 1719 marriage fits the GEDCOM's first child, born Aug 1720.",
     "records": [
       "Possible Online-OFB NLF family report I161953: estimated birth 1696 in Esperke; marriage 26 Oct 1719 in KB Niederstöcken; child Heinrich Jürgen Dierking."
     ],
@@ -73,25 +73,30 @@
   {
     "personId": "I272780766328",
     "occupations": [
-      "Inhucker - wegen Einheirat"
+      "Meier (Hof Jüttmann, Esperke Nr. 7)"
     ],
-    "bio": "The Online-OFB NLF family report for Hans Sprengel records his birth on 13 Jun 1681 in Brase and death in 1747. It describes him as an \"Inhucker\" because of marriage into the Feddeler property, and it gives his marriage to Catharina Dorothea Feddeler on 6 Mar 1714/15 in Esperke.",
+    "bio": "The Online-OFB NLF family report for Hans Sprengel records his birth on 13 Jun 1681 in Brase and death in 1747. It describes him as an \"Inhucker\" because of marriage into the Feddeler property, and it gives his marriage to Catharina Dorothea Feddeler on 6 Mar 1714/15 in Esperke. A second NLF record for him (I442669) confirms the death on 8 Mar 1747 in Esperke but dates the birth 13 Jun 1678 (age 68 at death), where the GEDCOM has 13 Jun 1681, and names his mother as a Clausing rather than the GEDCOM's Rothermund; both points need checking in the Mandelsloh register. That record gives his occupation as Meier, by marriage to the heiress of Hof Jüttmann, Esperke Nr. 7.",
     "funFacts": [
       "The report places his birth at Keunkenhof Nr. 1 and links the marriage household to Gütemannshof Nr. 7."
     ],
     "records": [
-      "Online-OFB NLF family report I485279, sourced to NLF-Bibliothek N 0368, Schenkung Frank Rieckenberg."
+      "Online-OFB NLF family report I485279, sourced to NLF-Bibliothek N 0368, Schenkung Frank Rieckenberg.",
+      "Second Online-OFB NLF family report I442669 for Hans Sprengel: birth 13 Jun 1678 in Brase, death 8 Mar 1747 in Esperke, father Jürgen Sprengel, mother (Mädchen) Clausing."
     ],
     "citations": [
       {
         "label": "Hans SPRENGEL, Familiendatenbank NLF",
         "url": "https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I485279&lang=de"
+      },
+      {
+        "label": "Hans SPRENGEL (second record, born 1678), Familiendatenbank NLF",
+        "url": "https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I442669&lang=de"
       }
     ]
   },
   {
     "personId": "I272780766339",
-    "bio": "The Online-OFB NLF report for Anna Ilsabe Margarethe Gloie records birth in 1668 in Esperke and death in 1733 in Esperke. It gives her marriage to Johann Feddeler on 10 Nov 1689 in Niedernstöcken and names Johann Gloie and Anna Blomen as her parents.",
+    "bio": "The Online-OFB NLF report for Anna Ilsabe Margarethe Gloie records birth in 1668 in Esperke and death in 1733 in Esperke. It gives her marriage to Johann Feddeler on 10 Nov 1689 in Niedernstöcken and names Johann Gloie and Anna Blomen as her parents. The report gives her baptism as 8 Oct 1668 (Niedernstöcken, St. Gorgonius), earlier than the GEDCOM's 10 Jan 1669 birth date, and treats 30 Sep 1733 as the burial rather than the death date.",
     "records": [
       "Online-OFB NLF family report I442587; includes burial 30 Sep 1733 in Niedernstöcken and child Ilse Magdalena Feddeler."
     ],
@@ -142,7 +147,7 @@
     "occupations": [
       "Colon (Hof Esperke Nr. 1)"
     ],
-    "bio": "The Online-OFB NLF report for Johann Gloie is a strong match by name, dates, and Esperke location: born 1641, died 1696 in Esperke. It identifies him as a Lutheran Colon on Hof Esperke Nr. 1 and gives an about-1665 marriage to Anna Blomen.",
+    "bio": "The Online-OFB NLF report for Johann Gloie (born 1641, died 1696 in Esperke) matches this record's name and dates and is the same report used for the tree's other record of him, the one with wife Anna Blomen. It identifies him as a Lutheran Colon on Hof Esperke Nr. 1 and gives an about-1665 marriage to Anna Blomen. It lists only a daughter, Anna Ilsabe Margarethe, so it does not confirm this record's link to Luedeke Gleue.",
     "records": [
       "Online-OFB NLF family report I442869; includes burial 16 Apr 1696 in Niedernstöcken and daughter Anna Ilsabe Margarethe Gloie."
     ],
@@ -209,17 +214,21 @@
     "occupations": [
       "Vollmeier in Brase, Keuncken-Hof Nr. 1"
     ],
-    "bio": "The Online-OFB NLF report for Jürgen Sprengel records birth in 1638 in Brase and death on 13 May 1720 in Brase. It identifies him as a Lutheran Vollmeier on Keuncken-Hof Nr. 1 and gives two partner entries: an unnamed Clausing woman and Margareta Rotermund, so the spouse data should be reviewed against the GEDCOM's Margaretha Elisabeth Rothermund.",
+    "bio": "The Online-OFB NLF report for Jürgen Sprengel records birth in 1638 in Brase and death on 13 May 1720 in Brase. It identifies him as a Lutheran Vollmeier on Keuncken-Hof Nr. 1 and gives two partner entries: an unnamed Clausing woman and Margareta Rotermund, so the spouse data should be reviewed against the GEDCOM's Margaretha Elisabeth Rothermund. The Mandelsloh OFB has its own report for him, which reportedly gives the same 1638 birth year and 13 May 1720 death.",
     "funFacts": [
       "The report says he was baptized and buried through Mandelsloh St. Osdag and was 82 years old at death."
     ],
     "records": [
-      "Online-OFB NLF family report I204121; includes father Carsten Sprengel and a sibling/child group for the Brase Sprengel family."
+      "Online-OFB NLF family report I204121; includes parents Carsten Sprengel and (Mädchen) N.N. and five children (Dietrich 1670, Hans 1678, Jürgen c.1679, Margaretha Elisabeth c.1682, Ilse Marie 1691) listed under the Clausing wife, among them Hans, this tree's linked son, with birth 13 Jun 1678, while Margareta Rotermund is listed only with Dietrich."
     ],
     "citations": [
       {
         "label": "Jürgen SPRENGEL, Familiendatenbank NLF",
         "url": "https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I204121&lang=de"
+      },
+      {
+        "label": "OFB Mandelsloh: Jürgen Sprengel",
+        "url": "https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I815&lang=de"
       }
     ]
   }

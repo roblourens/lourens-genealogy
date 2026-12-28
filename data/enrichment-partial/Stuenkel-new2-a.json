@@ -84,7 +84,7 @@
   },
   {
     "personId": "I272780764890",
-    "bio": "GEDBAS has a candidate Gertrud GEISELMANN entry from the Duchmann-Flettner-Seufert database, reporting birth in 1606 at Wicker bei Flörsheim am Main and death on 5 May 1661 at Wicker. It adds parents Peter GEISELMANN and Margaretha N. and a 1628 marriage to Philipp BRECKHEIMER; because GEDBAS notes that source references are not displayed, this should be treated as a lead for checking the underlying Flörsheim/Wicker material.",
+    "bio": "GEDBAS has a candidate Gertrud GEISELMANN entry from the Duchmann-Flettner-Seufert database, reporting birth in 1606 at Wicker bei Flörsheim am Main and death on 5 May 1661 at Wicker. It names her parents as Peter GEISELMANN and Margaretha N., which conflicts with the GEDCOM's parents (John Hartel and Susanna M Langholff, whose surnames and whose 1585–1698 lifespan for the father do not fit), places her death in Wicker rather than the GEDCOM's Flörsheim, and gives a 1628 marriage to Philipp BRECKHEIMER (an alternate 1636 date is also listed). Because GEDBAS notes that source references are not displayed, this should be treated as a lead for checking the underlying Flörsheim/Wicker material.",
     "records": [
       "GEDBAS individual page for Gertrud GEISELMANN in database 60689."
     ],

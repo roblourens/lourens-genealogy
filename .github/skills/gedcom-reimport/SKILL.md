@@ -69,7 +69,7 @@ cd ~/Downloads && for z in "Lourens Family Tree"*.zip; do
 done
 # Extract the newest-looking one and compare INDI (people) counts to the repo
 unzip -o -q "Lourens Family Tree (N).zip" -d ./_ged_check
-NEW="./_ged_check/Lourens Family Tree.ged"; REPO="/Users/roblou/code/geneaology/Lourens Family Tree.ged"
+NEW="./_ged_check/Lourens Family Tree.ged"; REPO="./Lourens Family Tree.ged"
 echo "NEW  $(grep -c '^0 @I' "$NEW") people / $(wc -c < "$NEW") bytes"
 echo "REPO $(grep -c '^0 @I' "$REPO") people / $(wc -c < "$REPO") bytes"
 diff <(grep -oE '^0 @I[0-9]+@' "$REPO"|sort) <(grep -oE '^0 @I[0-9]+@' "$NEW"|sort) | grep -c '^>'  # new people
@@ -267,3 +267,23 @@ Use the co-author trailer: `Co-authored-by: Copilot <223556219+Copilot@users.nor
   context images only.
 - **Connections**: be honest about confidence — most are `plausible`/`speculative`. Validate every
   `relatedPersonIds` against the tree, or the card silently references a missing person.
+
+## Lessons from the December 2026 fact-check
+
+A full re-check of every biography found the same few mistakes again and again. Avoid them:
+
+- **Open the record, not the search result.** Several entries described a same-named person
+  (a brother, a grandfather, a different Aart Aartsen). Before writing, confirm the record's
+  parents, spouse and age match the tree person.
+- **Cite the page a reader can open.** For Open Archives use
+  `https://www.openarchieven.nl/<archive>:<GUID>`, never the `/json` or API form.
+- **Say so when a source disagrees with the tree.** Give both values and name the source; do
+  not silently pick one. Log the conflict in `research/tree-data-issues.md`.
+- **Do not write up what you could not open.** Find a Grave, Ancestry and FamilySearch block
+  automated readers; attribute such facts ("according to the Find a Grave memorial") or leave
+  them out.
+- **No process notes in reader-facing text** ("this pass", "roster", "GEDCOM person").
+- **Never name living relatives** in a biography or in a web search.
+- **Dutch occupations:** `zonder beroep` = no occupation; `glazenmaker` = glazier.
+- After geocoding, look at every `nominatim-approx` entry in `data/places.json` and add an
+  override in `data/place-overrides.json` for any that landed on the wrong place.

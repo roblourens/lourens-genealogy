@@ -1,9 +1,9 @@
 [
   {
     "personId": "I272780765582",
-    "bio": "A candidate online tree profile for Johannes/Johann Müller of Flörsheim reports a man born about 1600 and dying in Flörsheim in August 1659, but the dates vary across indexed trees, so this should be treated as a lead rather than proof (Ancestry Müller profiles; Geneal-Forum lead). The same search result reports possible parents Peter Georg Muller and Anna Geertruij Schaaff and possible spouses Apollonia Dieffenbach and Jakobina Treutel; these relationships are not yet proven against parish images.",
+    "bio": "A candidate online tree profile for Johannes/Johann Müller of Flörsheim reports a man born about 1600 and dying in Flörsheim in August 1659, but the dates vary across indexed trees, so this should be treated as a lead rather than proof (Ancestry Müller profiles; Geneal-Forum lead). Geneal-Forum gives no exact birth date (the family tree currently records 18 Sept 1600) and names his father as Georg Müller (born about 1570), with no mother; an Ancestry tree gives the parents as Peter Georg Muller and Anna Geertruij Schaaff, which is unconfirmed. Geneal-Forum lists two marriages (Jakobina Treutel on 4 Feb 1625, who died 4 Dec 1625, and Apollonia Dieffenbach on 16 Nov 1626) and six children by Apollonia, including a son baptised 6 Jul 1636 and buried 9 Nov 1694, the same dates as this tree's Johann Nicol Muller, though the forum calls him Johann Heinrich. These relationships are not yet proven against parish images.",
     "funFacts": [
-      "The indexed lead shows significant name/date variation, including one possible record with death 20 Aug 1659 rather than the GEDCOM's 10 Aug 1659, so original Flörsheim parish records are needed before merging."
+      "The indexed lead shows significant name/date variation, including the Geneal-Forum entry with death 20 Aug 1659 rather than the GEDCOM's 10 Aug 1659, so original Flörsheim parish records are needed before merging."
     ],
     "records": [
       "Candidate Johannes/Johann Müller profile(s) for Flörsheim, Main-Taunus-Kreis, Hessen, with possible parents, spouses, and children; treated as unproven tree data."
@@ -25,7 +25,7 @@
   },
   {
     "personId": "I272780765681",
-    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. Because this is an Ancestry tree/profile lead rather than a parish image, treat it as a pointer for follow-up in Neustadt/Metel church books.",
+    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. Because this is an Ancestry tree/profile lead rather than a parish image, treat it as a pointer for follow-up in the parish registers covering Metel.",
     "records": [
       "Ancestry profile lead for Johann Friedrick Ludwig Stuenkel, naming parents Franz Diedrich Stuenkel and Marie Magdalene Nollke."
     ],
@@ -38,7 +38,7 @@
   },
   {
     "personId": "I272780765687",
-    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. This is useful as a compiled-tree lead, but needs confirmation in Metel/Neustadt parish records before being treated as proof.",
+    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. Because this is an Ancestry tree/profile lead rather than a parish image, treat it as a pointer for follow-up in the parish registers covering Metel.",
     "records": [
       "Ancestry profile lead for Johann Friedrick Ludwig Stuenkel, naming parents Franz Diedrich Stuenkel and Marie Magdalene Nollke."
     ],
@@ -64,9 +64,9 @@
   },
   {
     "personId": "I272780765705",
-    "bio": "A WikiTree profile lead names Catherine Marie Timme as Catharina Maria Timmer, born about 1710 in Luttmersen and married to Franz Dietrich Stuenkel. The same lead gives a 1754 death in Metel, which conflicts with the GEDCOM's 1759 death, so this should be verified before changing the tree.",
+    "bio": "WikiTree profile Timmer-356 (Catharina Maria Timmer) is the same woman as Catherine Marie Timme: it gives the identical birth (15 Sep 1710, Luttmersen), the same husband (Frantz Diderich Stünkel, 15 Jan 1705 – 12 May 1778) and a marriage on 17 Jan 1732 at Metel, and names her father as Hanß Timmer. It dates her death 30 Mar 1754 at Metel, the same day and place as the GEDCOM but five years earlier than the GEDCOM's 1759, so the death year should be checked in the Basse church book.",
     "records": [
-      "WikiTree profile lead for Catharina Maria Timmer/Timme with alternate surname spelling and a conflicting death year."
+      "WikiTree profile Timmer-356 for Catharina Maria Timmer/Timme, with alternate surname spelling and a conflicting death year; cites the Basse Protestant parish church books as the underlying records but does not display images."
     ],
     "citations": [
       {
@@ -103,7 +103,7 @@
   },
   {
     "personId": "I272780765742",
-    "bio": "Frerking Family History lists Marie Elisabeth Sprengel as born 3 Feb 1756 in Esperke and married to Johann Heinrich Ludewig Frerking on 29 Apr 1785. Its source note is a MyHeritage person discovery, so the marriage date is a useful lead but should still be verified in Esperke church records.",
+    "bio": "Frerking Family History lists Marie Elisabeth Sprengel as born 3 Feb 1756 in Esperke and married to Johann Heinrich Ludewig Frerking on 29 Apr 1785. Its only source note is another user's family web site (\"erika leeons family Web Site\", added via a Person Discovery, apparently on MyHeritage), so the marriage date is a useful lead but should still be verified in the parish registers covering Esperke.",
     "records": [
       "Frerking Family History person page for Marie Elisabeth Sprengel.",
       "Frerking/Marie Elisabeth Sprengel family group sheet, marriage 29 Apr 1785 and child Johann Dietrich Frerking."
@@ -121,7 +121,7 @@
   },
   {
     "personId": "I272780765747",
-    "bio": "Frerking Family History lists Johann Heinrich Ludewig Frerking as born 26 Sep 1757 in Esperke and married to Marie Elisabeth Sprengel on 29 Apr 1785. The page gives his death as 20 Oct 1830, which conflicts with the GEDCOM's 9 Feb 1793 death, so this is a high-priority discrepancy to resolve against original records.",
+    "bio": "Frerking Family History lists Johann Heinrich Ludewig Frerking as born 26 Sep 1757 in Esperke and married to Marie Elisabeth Sprengel on 29 Apr 1785. The page gives his death as 20 Oct 1830, which conflicts with the GEDCOM's 9 Feb 1793 death, so this is a high-priority discrepancy to resolve against original records. Both dates are suspect: 9 Feb 1793 is also this tree's death date for his father-in-law Heinrich Ludewig Julius Sprengel, and 20 Oct 1830 mirrors the Frerking site's 20 Oct 1730 for his grandfather Henning Frerking.",
     "records": [
       "Frerking Family History person page for Johann Heinrich Ludewig Frerking.",
       "Frerking/Sprengel family group sheet showing marriage date and child Johann Dietrich Frerking."
@@ -139,7 +139,7 @@
   },
   {
     "personId": "I272780765777",
-    "bio": "A likely Mandelsloh OFB candidate appears as Anna Amalia Dorothea Rabe/Rave, born in Feb 1745 in Mandelsloh (Brase) and baptized 19 Feb 1745. The candidate married Heinrich Wilhelm Rabe on 1 Sep 1769 and is listed with children including Anna Margretha Rabe; because the GEDCOM gives a 5 Jan 1745 birth and later death, this should be treated as a strong but still unresolved candidate match.",
+    "bio": "A likely Mandelsloh OFB candidate appears as Anna Amalia Dorothea Rabe/Rave, born in Feb 1745 in Mandelsloh (Brase) and baptized 19 Feb 1745. According to the OFB report, the candidate married Heinrich Wilhelm Rabe on 1 Sep 1769 and is listed with children including Anna Margretha Rabe; because the GEDCOM gives a 5 Jan 1745 birth and later death, this should be treated as a strong but still unresolved candidate match. Note that the GEDCOM dates daughter Anna Margareta's birth to 10 Nov 1766, before this 1769 marriage, so her birth date should be checked against the OFB child entry.",
     "records": [
       "OFB Mandelsloh family report for Anna Amalia Dorothea Rabe/Rave, including baptism, spouse, marriage date, children, and parents."
     ],
@@ -152,7 +152,7 @@
   },
   {
     "personId": "I272780765781",
-    "bio": "The likely OFB Mandelsloh candidate for this family is Heinrich Wilhelm Rabe, husband of Anna Amalia Dorothea Rabe/Rave, born in Oct 1741 in Mandelsloh (Lutter). Because this birth month/year conflicts with the GEDCOM's 23 May 1740 date, use it as a candidate lead until original parish records are checked.",
+    "bio": "The likely OFB Mandelsloh candidate for this family is Heinrich Wilhelm Rabe, husband of Anna Amalia Dorothea Rabe/Rave, whom the OFB report gives as born in Oct 1741 in Mandelsloh (Lutter). Because this birth month/year conflicts with the GEDCOM's 23 May 1740 date, use it as a candidate lead until original parish records are checked.",
     "records": [
       "OFB Mandelsloh family report for spouse Anna Amalia Dorothea Rabe, naming Heinrich Wilhelm Rabe, his birth place/month, marriage date, and children."
     ],
@@ -178,7 +178,7 @@
   },
   {
     "personId": "I272780765805",
-    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. This duplicate GEDCOM person should be checked against the same Ancestry lead and then against Metel parish records.",
+    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. Because this is an Ancestry tree/profile lead rather than a parish image, treat it as a pointer for follow-up in the parish registers covering Metel.",
     "records": [
       "Ancestry profile lead for Johann Friedrick Ludwig Stuenkel, naming parents Franz Diedrich Stuenkel and Marie Magdalene Nollke."
     ],
@@ -191,7 +191,7 @@
   },
   {
     "personId": "I272780765809",
-    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. This duplicate GEDCOM person should be checked against the same Ancestry lead and then against Metel parish records.",
+    "bio": "A Stuenkel family-tree lead identifies Franz Diedrich Stuenkel and Marie Magdalene Nollke as parents of Johann Friedrick Ludwig Stuenkel of Metel. Because this is an Ancestry tree/profile lead rather than a parish image, treat it as a pointer for follow-up in the parish registers covering Metel.",
     "records": [
       "Ancestry profile lead for Johann Friedrick Ludwig Stuenkel, naming parents Franz Diedrich Stuenkel and Marie Magdalene Nollke."
     ],
@@ -295,7 +295,7 @@
     "personId": "I272780766034",
     "bio": "The Mandelsloh local family database records Magdalena Elisabeth as VOIGT (VOGES), born 20 Oct 1686 in Mandelsloh (Dinstorf), died in Mar 1745 in Mandelsloh (Brase), and buried 28 Mar 1745. It names her spouse Johan (Joachim?) Diterich Sprengel, marriage date 3 Dec 1704, and parents Cordt Voigt (Voges) and Dorothee Margrethe Hoyer (Hoier).",
     "funFacts": [
-      "The OFB note gives her age at death as 63 years and identifies her as a wife."
+      "The OFB note identifies her as a wife and, as read, gives her age at death as 63 years, which does not fit the 20 Oct 1686 birth date (that would make her 58), so either the age or the birth identification needs rechecking."
     ],
     "records": [
       "OFB Mandelsloh family report for Magdalena Elisabeth Voigt (Voges), with church-book source references for marriage and death."
@@ -344,7 +344,7 @@
     "occupations": [
       "Einwohner und Meiermann von Brase"
     ],
-    "bio": "The Mandelsloh OFB records a likely match as Jürgen Sprengel, born 1638 and died 13 May 1720 in Mandelsloh (Brase). It lists his occupation as Einwohner und Meiermann von Brase and names children including Johan (Joachim?) Diterich Sprengel, but it does not name the spouse shown in the GEDCOM.",
+    "bio": "The Mandelsloh OFB records a likely match as Jürgen Sprengel, born 1638 and died 13 May 1720 in Mandelsloh (Brase). It lists his occupation as Einwohner und Meiermann von Brase and names children including Johan (Joachim?) Diterich Sprengel, but it does not name the spouse shown in the GEDCOM. The separate NLF family database report for him (Vollmeier in Brase, Keuncken-Hof Nr. 1) gives the same 1638 birth and 13 May 1720 death and lists two partner entries, an unnamed Clausing woman and Margareta Rotermund.",
     "funFacts": [
       "The OFB records his burial on 15 May 1720 and gives his age at death as 82 years."
     ],
@@ -355,6 +355,10 @@
       {
         "label": "OFB Mandelsloh: Jürgen Sprengel",
         "url": "https://ofb.genealogy.net/famreport.php?ofb=mandelsloh&ID=I815&lang=de"
+      },
+      {
+        "label": "Jürgen SPRENGEL, Familiendatenbank NLF",
+        "url": "https://www.online-ofb.de/famreport.php?ofb=NLF&ID=I204121&lang=de"
       }
     ]
   },

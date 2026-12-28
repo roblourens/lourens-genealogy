@@ -95,9 +95,9 @@
       "displayName": "Pella, Marion County, Iowa, USA"
     },
     "Rijperkerk, Hardegarijp, Tietjerksteradiel (Friesland)": {
-      "lat": 53.2092,
-      "lng": 5.9417,
-      "displayName": "Ryptsjerk (Rijperkerk), Tytsjerksteradiel, Friesland, Netherlands"
+      "lat": 53.222,
+      "lng": 5.9,
+      "displayName": "Ryptsjerk, Tytsjerksteradiel, Friesland, Netherlands"
     },
     "Schoonrewoerd, Zuid Holland": {
       "lat": 51.9381,
@@ -160,6 +160,174 @@
       "lng": 5.7455106,
       "displayName": "Ede, Gelderland, Nederland (GEDCOM typo: Eda)",
       "country": "Netherlands"
-    }
+    },
+    "Davis Township, Lafayette County, Missouri, USA": {
+      "lat": 39.072,
+      "lng": -93.717,
+      "displayName": "Davis Township (Higginsville), Lafayette County, Missouri, United States"
+    },
+    "Freedom Township, Lafayette County, Missouri, USA": {
+      "lat": 38.983,
+      "lng": -93.568,
+      "displayName": "Freedom Township (Concordia), Lafayette County, Missouri, United States"
+    },
+    "Marion Cty, IA": {
+      "lat": 41.334,
+      "lng": -93.099,
+      "displayName": "Marion County, Iowa, United States"
+    },
+    "Dämmerwald (D)": {
+      "lat": 51.718,
+      "lng": 6.798,
+      "displayName": "Dämmerwald, Schermbeck, Kreis Wesel, North Rhine-Westphalia, Germany"
+    },
+    "Frankfurt, Will County, Illinois": {
+      "lat": 41.496,
+      "lng": -87.849,
+      "displayName": "Frankfort, Will County, Illinois, United States"
+    },
+    "Williow Springs, Cook County, Illinois": {
+      "lat": 41.741,
+      "lng": -87.86,
+      "displayName": "Willow Springs, Cook County, Illinois, United States"
+    },
+    "Blija, Ferwerderadiel, Friesland, Netherlands": {
+      "lat": 53.352,
+      "lng": 5.868,
+      "displayName": "Blije, Noardeast-Fryslân, Friesland, Netherlands"
+    },
+    "Blija, Ferwerderadiel, Fryslân | Friesland, Pays-Bas": {
+      "lat": 53.352,
+      "lng": 5.868,
+      "displayName": "Blije, Noardeast-Fryslân, Friesland, Netherlands"
+    },
+    "Birdaard, Ferwerderadeel, Friesland, Nederland": {
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands"
+    },
+    "Birdaard, Ferwerderadiel, Friesland, Nederland": {
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands"
+    },
+    "Birdaard, Ferwerderadiel, Friesland, Netherlands": {
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands"
+    },
+    "Dantumawouda, Dantumadeel, Friesland, Netherlands": {
+      "lat": 53.29,
+      "lng": 5.998,
+      "displayName": "Damwâld (Dantumawoude), Dantumadiel, Friesland, Netherlands"
+    },
+    "Dantumawoude, Friesland, Netherlands": {
+      "lat": 53.29,
+      "lng": 5.998,
+      "displayName": "Damwâld (Dantumawoude), Dantumadiel, Friesland, Netherlands"
+    },
+    "Rinsumageest, Dantumadeel, Friesland, Netherlands": {
+      "lat": 53.297,
+      "lng": 5.944,
+      "displayName": "Rinsumageast, Dantumadiel, Friesland, Netherlands"
+    },
+    "Rinsumageest, Friesland, Netherlands": {
+      "lat": 53.297,
+      "lng": 5.944,
+      "displayName": "Rinsumageast, Dantumadiel, Friesland, Netherlands"
+    },
+    "Karge, Karge, Bomst, Posen, Germany": {
+      "lat": 52.072,
+      "lng": 15.865,
+      "displayName": "Kargowa (Karge / Unruhstadt), Lubusz, Poland"
+    },
+    "Laagnieuwkoop, Utrecht, Netherlands": {
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands"
+    },
+    "Laagnieuwkoop, Breukelen, Utrecht, Netherlands": {
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands"
+    },
+    "Laagnieuwkoop, Utrecht, Pays-Bas": {
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands"
+    },
+    "Laagnieuwkoop Utr": {
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands"
+    },
+    "Olderbrock, Gelderland, Netherlands": {
+      "lat": 52.445,
+      "lng": 5.9,
+      "displayName": "Oldebroek, Gelderland, Netherlands"
+    },
+    "Rijperkerk, Tytsjerksteradiel, Friesland, Netherlands": {
+      "lat": 53.222,
+      "lng": 5.9,
+      "displayName": "Ryptsjerk, Tytsjerksteradiel, Friesland, Netherlands"
+    },
+    "Suawoude, Tytsjerksteradiel, Friesland, Netherlands": {
+      "lat": 53.181,
+      "lng": 5.937,
+      "displayName": "Suwâld, Tytsjerksteradiel, Friesland, Netherlands"
+    },
+    "Oosterend, Donia State, Littenseradiel, Fryslân | Friesland, Netherlands": {
+      "lat": 53.107,
+      "lng": 5.607,
+      "displayName": "Easterein (Oosterend), Súdwest-Fryslân, Friesland, Netherlands"
+    },
+    "Oosterend, Littenseradiel, Fryslân | Friesland, Netherlands": {
+      "lat": 53.107,
+      "lng": 5.607,
+      "displayName": "Easterein (Oosterend), Súdwest-Fryslân, Friesland, Netherlands"
+    },
+    "Niederstöcken, Kreis, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland": {
+      "lat": 52.645,
+      "lng": 9.574,
+      "displayName": "Niedernstöcken, Neustadt am Rübenberge, Lower Saxony, Germany"
+    },
+    "Niederstöcken, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany": {
+      "lat": 52.645,
+      "lng": 9.574,
+      "displayName": "Niedernstöcken, Neustadt am Rübenberge, Lower Saxony, Germany"
+    },
+    "Weilbach jetzt OT von Flörsheim am Main, Main-Taunus-Kreis, Hessen, Allemagne": {
+      "lat": 50.045,
+      "lng": 8.431,
+      "displayName": "Weilbach, Flörsheim am Main, Hesse, Germany"
+    },
+    "Hannover, Stadt Hannover, Niedersachsen, Germany": {
+      "lat": 52.374,
+      "lng": 9.738,
+      "displayName": "Hanover, Lower Saxony, Germany"
+    },
+    "St. Louis, MO, Missouri, USA": {
+      "lat": 38.627,
+      "lng": -90.199,
+      "displayName": "St. Louis, Missouri, United States"
+    },
+    "Hessen-Darmstadt, Elmshausen, Bergstraße, Hesse, Germany": {
+      "lat": 49.717,
+      "lng": 8.668,
+      "displayName": "Elmshausen, Lautertal, Kreis Bergstraße, Hesse, Germany"
+    },
+    "Brase, Keuken Hof": {
+      "lat": 52.59,
+      "lng": 9.51,
+      "displayName": "Brase, Neustadt am Rübenberge, Lower Saxony, Germany"
+    },
+    "Achteveld (Nu Leusden)": {
+      "lat": 52.136,
+      "lng": 5.497,
+      "displayName": "Achterveld, Leusden, Utrecht, Netherlands"
+    },
+    "De Geer": null,
+    "Wonsosch, Germersheim, Rhineland-Palatinate, Germany": null,
+    "Heerlijkheid Ryks/Rijks in t Cleefs": null
   }
 }

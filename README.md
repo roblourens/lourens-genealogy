@@ -1,8 +1,8 @@
 # The Lourens Family Tree
 
 An interactive, research-enriched visualization of the Lourens, Roorda, Stuenkel, and
-Brueggemann family lines — four immigrant branches spanning twelve generations and four
-centuries, from the 1500s Netherlands and Germany into the American Midwest.
+Brueggemann family lines — four immigrant branches spanning sixteen generations and more
+than five centuries, from the 1400s Netherlands and Germany into the American Midwest.
 
 The site is built from a GEDCOM export (Ancestry.com) that is **canonical and never
 modified**. Web research is layered on top as a separate, additive enrichment keyed by
@@ -11,13 +11,16 @@ prior research.
 
 ## Views
 
-- **Tree** — a zoomable, pannable D3 pedigree of every ancestor back to the 1500s. Click
+- **Tree** — a zoomable, pannable D3 pedigree of every ancestor back to the 1400s. Click
   anyone to open their full story.
 - **Migration Map** — a Mapbox GL map drawing generational arcs from each parent's origin
   to their child's, colored by branch, with a timeline scrubber and per-line toggles.
   Watch the four lines cross from the Netherlands & Germany into Iowa and Nebraska.
+- **Timeline** — every life in the tree as a horizontal span, colored by family line.
 - **Statistics** — lifespans, births by half-century, country of origin, surname
   frequency, and superlatives, all computed live from the tree.
+- **History** — why and when each line crossed the Atlantic, tied to the documented
+  crossings in the research layer, with sources.
 - **Connections** — distinctive surnames weighed against famous namesakes, each labelled
   by how likely the link really is (documented / plausible / speculative). Honestly
   assessed, never invented.
@@ -65,6 +68,8 @@ Lourens Family Tree.ged                 # source (replace to update)
   ├─ npm run geocode ─►  data/places.json      place → {lat,lng,country} (cached, additive)
   └─ npm run merge   ─►  data/enrichment.json   research findings, keyed by person id
 
+  npm run geocode -- --refresh   # re-geocode every non-override place from scratch
+
   npm run data       # runs parse + geocode + merge in order
 
 data/connections.json     # famous-surname research (confidence-labelled)
@@ -74,7 +79,13 @@ data/enrichment-partial/  # per-branch research drops, merged into enrichment.js
 ```
 
 The site reads `data/*` (symlinked into `site/public/data`) and merges canonical facts
-with the enrichment layer at load time. Research facts are kept separate from GEDCOM facts
+with the enrichment layer at load time. Pipeline-only files (`enrichment-partial/`,
+`research-queue.json`, `sync-state.json`, `place-overrides.json`) are stripped from the
+production build, so they are never published.
+
+Geocoding asks Nominatim for settlements only and checks that the result's name matches the
+village in the GEDCOM place. When only the enclosing town or county can be found the point
+is stored with `source: "nominatim-approx"`; fix those by hand in `data/place-overrides.json`. Research facts are kept separate from GEDCOM facts
 and carry citations.
 
 ## Updating the tree (incremental re-import)
@@ -110,7 +121,9 @@ Shared data-model types live in `shared/types.ts`; tools run via `tsx`.
 
 ## Notes on data integrity
 
-- GEDCOM facts are canonical and untouched.
+- GEDCOM facts are canonical and untouched. Problems found *in* the GEDCOM while checking the
+  research (duplicate people, impossible lifespans, records attached to the wrong person) are
+  listed in `research/tree-data-issues.md` so they can be fixed on Ancestry.
 - Enrichment and famous-person connections are clearly separated, cited where possible,
   and labelled by confidence. Nothing genealogical is fabricated; unproven links are
   called out as such.

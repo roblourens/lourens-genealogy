@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-21T17:23:01.719Z",
+  "generatedAt": "2026-12-28T20:27:20.035Z",
   "rootId": "I272780690463",
   "counts": {
     "people": 465,
@@ -240,13 +240,13 @@
           ]
         },
         {
-          "type": "death",
-          "date": "15 Mar 2009",
-          "year": 2009,
+          "type": "residence",
           "place": "Fremont, Dodge, Nebraska, USA"
         },
         {
-          "type": "residence",
+          "type": "death",
+          "date": "15 Mar 2009",
+          "year": 2009,
           "place": "Fremont, Dodge, Nebraska, USA"
         }
       ],
@@ -374,14 +374,14 @@
           "place": "Pella, Marion, Iowa, USA"
         },
         {
+          "type": "residence",
+          "place": "Altoona, Polk, Iowa, USA"
+        },
+        {
           "type": "death",
           "date": "15 Sep 2020",
           "year": 2020,
           "place": "Des Moines, Iowa, USA"
-        },
-        {
-          "type": "residence",
-          "place": "Altoona, Polk, Iowa, USA"
         }
       ],
       "famc": "F10",
@@ -552,7 +552,7 @@
       "notes": [],
       "birthYear": 1891,
       "deathYear": 1959,
-      "ageAtDeath": 68,
+      "ageAtDeath": 67,
       "generation": 3,
       "directLine": true,
       "hash": "6cbf1e123b856cc2"
@@ -1265,7 +1265,7 @@
       "notes": [],
       "birthYear": 1914,
       "deathYear": 2016,
-      "ageAtDeath": 102,
+      "ageAtDeath": 101,
       "generation": 3,
       "directLine": true,
       "hash": "2d357b760ca26918"
@@ -1323,7 +1323,7 @@
       "notes": [],
       "birthYear": 1873,
       "deathYear": 1954,
-      "ageAtDeath": 81,
+      "ageAtDeath": 80,
       "generation": 4,
       "directLine": true,
       "hash": "fc4b1b81fe3bd064"
@@ -1970,7 +1970,7 @@
       "notes": [],
       "birthYear": 1857,
       "deathYear": 1897,
-      "ageAtDeath": 40,
+      "ageAtDeath": 39,
       "generation": 5,
       "directLine": true,
       "hash": "b30ec76e0daac207"
@@ -2028,7 +2028,7 @@
       "notes": [],
       "birthYear": 1822,
       "deathYear": 1883,
-      "ageAtDeath": 61,
+      "ageAtDeath": 60,
       "generation": 6,
       "directLine": true,
       "hash": "4e5fe1840e2483c8"
@@ -2442,7 +2442,7 @@
       "notes": [],
       "birthYear": 1885,
       "deathYear": 1975,
-      "ageAtDeath": 90,
+      "ageAtDeath": 89,
       "generation": 4,
       "directLine": true,
       "hash": "ed443e7166209e67"
@@ -2531,7 +2531,7 @@
       "notes": [],
       "birthYear": 1780,
       "deathYear": 1847,
-      "ageAtDeath": 67,
+      "ageAtDeath": 66,
       "generation": 7,
       "directLine": true,
       "hash": "1a87adac77be9471"
@@ -2827,7 +2827,7 @@
       "notes": [],
       "birthYear": 1910,
       "deathYear": 2003,
-      "ageAtDeath": 93,
+      "ageAtDeath": 92,
       "generation": 3,
       "directLine": true,
       "hash": "c7470cc5d9970816"
@@ -3061,7 +3061,7 @@
       "notes": [],
       "birthYear": 1874,
       "deathYear": 1949,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 4,
       "directLine": true,
       "hash": "f7edbda3e26e1eff"
@@ -3183,7 +3183,7 @@
       "notes": [],
       "birthYear": 1834,
       "deathYear": 1896,
-      "ageAtDeath": 62,
+      "ageAtDeath": 61,
       "generation": 5,
       "directLine": true,
       "hash": "8eb98a435fbe6785"
@@ -3247,7 +3247,7 @@
       "notes": [],
       "birthYear": 1831,
       "deathYear": 1906,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 5,
       "directLine": true,
       "hash": "ab6965d5f3c53adf"
@@ -3367,7 +3367,7 @@
       "notes": [],
       "birthYear": 1881,
       "deathYear": 1935,
-      "ageAtDeath": 54,
+      "ageAtDeath": 53,
       "generation": 3,
       "directLine": true,
       "hash": "cb2dde3afcddb06f"
@@ -3426,7 +3426,7 @@
       "notes": [],
       "birthYear": 1884,
       "deathYear": 1972,
-      "ageAtDeath": 88,
+      "ageAtDeath": 87,
       "generation": 3,
       "directLine": true,
       "hash": "76457dd9d0a26dd0"
@@ -3490,7 +3490,7 @@
       "notes": [],
       "birthYear": 1846,
       "deathYear": 1892,
-      "ageAtDeath": 46,
+      "ageAtDeath": 45,
       "generation": 4,
       "directLine": true,
       "hash": "d16c0334b350d3d6"
@@ -3554,7 +3554,7 @@
       "notes": [],
       "birthYear": 1852,
       "deathYear": 1937,
-      "ageAtDeath": 85,
+      "ageAtDeath": 84,
       "generation": 4,
       "directLine": true,
       "hash": "74817447f879e8fe"
@@ -3785,7 +3785,7 @@
       "notes": [],
       "birthYear": 1860,
       "deathYear": 1896,
-      "ageAtDeath": 36,
+      "ageAtDeath": 35,
       "generation": 4,
       "directLine": true,
       "hash": "a8cd6f2347117afb"
@@ -3955,7 +3955,7 @@
       "notes": [],
       "birthYear": 1817,
       "deathYear": 1901,
-      "ageAtDeath": 84,
+      "ageAtDeath": 83,
       "generation": 5,
       "directLine": true,
       "hash": "76c20a95d4743a01"
@@ -4016,7 +4016,7 @@
       "notes": [],
       "birthYear": 1812,
       "deathYear": 1896,
-      "ageAtDeath": 84,
+      "ageAtDeath": 83,
       "generation": 5,
       "directLine": true,
       "hash": "4e34c96fe1bad148"
@@ -4196,7 +4196,7 @@
       "notes": [],
       "birthYear": 1860,
       "deathYear": 1938,
-      "ageAtDeath": 78,
+      "ageAtDeath": 77,
       "generation": 4,
       "directLine": true,
       "hash": "cda8056d116c51e2"
@@ -4546,7 +4546,7 @@
       "notes": [],
       "birthYear": 1823,
       "deathYear": 1899,
-      "ageAtDeath": 76,
+      "ageAtDeath": 75,
       "generation": 5,
       "directLine": true,
       "hash": "c1d73975b0be220d"
@@ -4891,14 +4891,14 @@
       "residences": [],
       "events": [
         {
+          "type": "birth",
+          "place": "Braunschweig, Hohennassel, Germany"
+        },
+        {
           "type": "death",
           "date": "5 Aug 1883",
           "year": 1883,
           "place": "St Louis, Missouri"
-        },
-        {
-          "type": "birth",
-          "place": "Braunschweig, Hohennassel, Germany"
         }
       ],
       "fams": [
@@ -5556,7 +5556,7 @@
       "notes": [],
       "birthYear": 1841,
       "deathYear": 1922,
-      "ageAtDeath": 81,
+      "ageAtDeath": 80,
       "generation": 5,
       "directLine": true,
       "hash": "fc99ff764f8979bc"
@@ -5621,7 +5621,7 @@
       "notes": [],
       "birthYear": 1845,
       "deathYear": 1902,
-      "ageAtDeath": 57,
+      "ageAtDeath": 56,
       "generation": 5,
       "directLine": true,
       "hash": "968e6c08594c8404"
@@ -5685,7 +5685,7 @@
       "notes": [],
       "birthYear": 1856,
       "deathYear": 1913,
-      "ageAtDeath": 57,
+      "ageAtDeath": 56,
       "generation": 5,
       "directLine": true,
       "hash": "5c351e1a18401665"
@@ -5941,7 +5941,7 @@
       "notes": [],
       "birthYear": 1784,
       "deathYear": 1827,
-      "ageAtDeath": 43,
+      "ageAtDeath": 42,
       "generation": 6,
       "directLine": true,
       "hash": "8ed0ea32b9355cec"
@@ -6107,7 +6107,7 @@
       "notes": [],
       "birthYear": 1786,
       "deathYear": 1838,
-      "ageAtDeath": 52,
+      "ageAtDeath": 51,
       "generation": 6,
       "directLine": true,
       "hash": "ca29fb65dcf90ac6"
@@ -6223,7 +6223,7 @@
       "notes": [],
       "birthYear": 1766,
       "deathYear": 1831,
-      "ageAtDeath": 65,
+      "ageAtDeath": 64,
       "generation": 7,
       "directLine": true,
       "hash": "8c52b20c32fc43ea"
@@ -6513,7 +6513,7 @@
       "notes": [],
       "birthYear": 1781,
       "deathYear": 1848,
-      "ageAtDeath": 67,
+      "ageAtDeath": 66,
       "generation": 7,
       "directLine": true,
       "hash": "ea196a30e64eddc3"
@@ -6611,7 +6611,7 @@
       "notes": [],
       "birthYear": 1751,
       "deathYear": 1811,
-      "ageAtDeath": 60,
+      "ageAtDeath": 59,
       "generation": 8,
       "directLine": true,
       "hash": "491a6e73f92bf248"
@@ -6796,7 +6796,7 @@
       "notes": [],
       "birthYear": 1800,
       "deathYear": 1877,
-      "ageAtDeath": 77,
+      "ageAtDeath": 76,
       "generation": 6,
       "directLine": true,
       "hash": "f9c82e627567dad7"
@@ -6860,7 +6860,7 @@
       "notes": [],
       "birthYear": 1809,
       "deathYear": 1884,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 6,
       "directLine": true,
       "hash": "8a4d8c43e36ac2df"
@@ -6923,7 +6923,7 @@
       "notes": [],
       "birthYear": 1805,
       "deathYear": 1883,
-      "ageAtDeath": 78,
+      "ageAtDeath": 77,
       "generation": 6,
       "directLine": true,
       "hash": "8f4f40217105bcb4"
@@ -7267,7 +7267,7 @@
       "notes": [],
       "birthYear": 1781,
       "deathYear": 1849,
-      "ageAtDeath": 68,
+      "ageAtDeath": 67,
       "generation": 7,
       "directLine": true,
       "hash": "9a70ddc7f3478e1d"
@@ -7329,7 +7329,7 @@
       "notes": [],
       "birthYear": 1773,
       "deathYear": 1839,
-      "ageAtDeath": 66,
+      "ageAtDeath": 65,
       "generation": 7,
       "directLine": true,
       "hash": "d90f08757e73a2b6"
@@ -7758,7 +7758,7 @@
       "notes": [],
       "birthYear": 1745,
       "deathYear": 1849,
-      "ageAtDeath": 104,
+      "ageAtDeath": 103,
       "generation": 8,
       "directLine": true,
       "hash": "accdfc6972f2707b"
@@ -11533,7 +11533,7 @@
       "notes": [],
       "birthYear": 1826,
       "deathYear": 1880,
-      "ageAtDeath": 54,
+      "ageAtDeath": 53,
       "generation": 6,
       "directLine": true,
       "hash": "5b3843f1d93e25a3"
@@ -11649,7 +11649,7 @@
       "notes": [],
       "birthYear": 1800,
       "deathYear": 1875,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 6,
       "directLine": true,
       "hash": "168976e3af403bb2"
@@ -11707,7 +11707,7 @@
       "notes": [],
       "birthYear": 1799,
       "deathYear": 1874,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 6,
       "directLine": true,
       "hash": "63c012584b2236a4"
@@ -12583,14 +12583,14 @@
       "residences": [],
       "events": [
         {
+          "type": "birth",
+          "place": "Lage ?"
+        },
+        {
           "type": "death",
           "date": "BEF 5 JUN 1785",
           "year": 1785,
           "place": "Amsterdam, Noord Holland, Nederland"
-        },
-        {
-          "type": "birth",
-          "place": "Lage ?"
         }
       ],
       "fams": [
@@ -13936,7 +13936,7 @@
       "notes": [],
       "birthYear": 1717,
       "deathYear": 1785,
-      "ageAtDeath": 68,
+      "ageAtDeath": 67,
       "generation": 9,
       "directLine": true,
       "hash": "f4c72493bad9f5bf"
@@ -13994,7 +13994,7 @@
       "notes": [],
       "birthYear": 1682,
       "deathYear": 1753,
-      "ageAtDeath": 71,
+      "ageAtDeath": 70,
       "generation": 10,
       "directLine": true,
       "hash": "87c62647535ef9f9"
@@ -14052,7 +14052,7 @@
       "notes": [],
       "birthYear": 1683,
       "deathYear": 1753,
-      "ageAtDeath": 70,
+      "ageAtDeath": 69,
       "generation": 10,
       "directLine": true,
       "hash": "a790448971b761f8"
@@ -14386,7 +14386,7 @@
       "notes": [],
       "birthYear": 1759,
       "deathYear": 1843,
-      "ageAtDeath": 84,
+      "ageAtDeath": 83,
       "generation": 8,
       "directLine": true,
       "hash": "fdfaf831eb906606"
@@ -14765,7 +14765,7 @@
       "notes": [],
       "birthYear": 1788,
       "deathYear": 1863,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 7,
       "directLine": true,
       "hash": "564737849d5141a0"
@@ -14823,7 +14823,7 @@
       "notes": [],
       "birthYear": 1790,
       "deathYear": 1835,
-      "ageAtDeath": 45,
+      "ageAtDeath": 44,
       "generation": 7,
       "directLine": true,
       "hash": "532552deb02769dc"
@@ -15206,7 +15206,7 @@
       "notes": [],
       "birthYear": 1777,
       "deathYear": 1827,
-      "ageAtDeath": 50,
+      "ageAtDeath": 49,
       "generation": 7,
       "directLine": true,
       "hash": "8b119903cb009def"
@@ -15267,7 +15267,7 @@
       "notes": [],
       "birthYear": 1775,
       "deathYear": 1868,
-      "ageAtDeath": 93,
+      "ageAtDeath": 92,
       "generation": 7,
       "directLine": true,
       "hash": "aa1f225b9ff93394"
@@ -15549,7 +15549,7 @@
       "notes": [],
       "birthYear": 1768,
       "deathYear": 1805,
-      "ageAtDeath": 37,
+      "ageAtDeath": 36,
       "generation": 7,
       "directLine": true,
       "hash": "912aa167d837e483"
@@ -15665,7 +15665,7 @@
       "notes": [],
       "birthYear": 1739,
       "deathYear": 1801,
-      "ageAtDeath": 62,
+      "ageAtDeath": 61,
       "generation": 8,
       "directLine": true,
       "hash": "253579d4e7bc8d04"
@@ -16081,7 +16081,7 @@
       "notes": [],
       "birthYear": 1778,
       "deathYear": 1826,
-      "ageAtDeath": 48,
+      "ageAtDeath": 47,
       "generation": 7,
       "directLine": true,
       "hash": "3cc8daab58590465"
@@ -16139,7 +16139,7 @@
       "notes": [],
       "birthYear": 1770,
       "deathYear": 1848,
-      "ageAtDeath": 78,
+      "ageAtDeath": 77,
       "generation": 7,
       "directLine": true,
       "hash": "9b49aa7aa9320ce5"
@@ -16193,7 +16193,7 @@
       "notes": [],
       "birthYear": 1756,
       "deathYear": 1821,
-      "ageAtDeath": 65,
+      "ageAtDeath": 64,
       "generation": 7,
       "directLine": true,
       "hash": "53fa4d48780e6f77"
@@ -16247,7 +16247,7 @@
       "notes": [],
       "birthYear": 1758,
       "deathYear": 1842,
-      "ageAtDeath": 84,
+      "ageAtDeath": 83,
       "generation": 7,
       "directLine": true,
       "hash": "b4cba25944372768"
@@ -16403,7 +16403,7 @@
       "notes": [],
       "birthYear": 1636,
       "deathYear": 1747,
-      "ageAtDeath": 111,
+      "ageAtDeath": null,
       "generation": 13,
       "directLine": true,
       "hash": "e8f83638b595607e"
@@ -16815,7 +16815,7 @@
       "notes": [],
       "birthYear": 1702,
       "deathYear": 1772,
-      "ageAtDeath": 70,
+      "ageAtDeath": 69,
       "generation": 8,
       "directLine": true,
       "hash": "53eb0f299c666d6a"
@@ -17898,14 +17898,14 @@
       "residences": [],
       "events": [
         {
+          "type": "birth",
+          "place": "Niederstotzingen, Heidenheim, Baden-Württemberg, Germany"
+        },
+        {
           "type": "death",
           "date": "05 aug 1788",
           "year": 1788,
           "place": "Amedorf, Region Hannover, Lower Saxony, Germany"
-        },
-        {
-          "type": "birth",
-          "place": "Niederstotzingen, Heidenheim, Baden-Württemberg, Germany"
         }
       ],
       "fams": [
@@ -17984,7 +17984,7 @@
       "notes": [],
       "birthYear": 1688,
       "deathYear": 1746,
-      "ageAtDeath": 58,
+      "ageAtDeath": 57,
       "generation": 9,
       "directLine": true,
       "hash": "12bd0db3c176706b"
@@ -18042,7 +18042,7 @@
       "notes": [],
       "birthYear": 1681,
       "deathYear": 1758,
-      "ageAtDeath": 77,
+      "ageAtDeath": 76,
       "generation": 9,
       "directLine": true,
       "hash": "b3c8e61c379fa7f2"
@@ -18419,7 +18419,7 @@
       "notes": [],
       "birthYear": 1660,
       "deathYear": 1737,
-      "ageAtDeath": 77,
+      "ageAtDeath": 76,
       "generation": 9,
       "directLine": true,
       "hash": "6296edf62c5b955c"
@@ -18602,7 +18602,7 @@
       "notes": [],
       "birthYear": 1645,
       "deathYear": 1720,
-      "ageAtDeath": 75,
+      "ageAtDeath": 74,
       "generation": 10,
       "directLine": true,
       "hash": "6bc0e61f10357a90"
@@ -18730,7 +18730,7 @@
       "notes": [],
       "birthYear": 1673,
       "deathYear": 1729,
-      "ageAtDeath": 56,
+      "ageAtDeath": 55,
       "generation": 9,
       "directLine": true,
       "hash": "4f4eec821618e7be"
@@ -19151,7 +19151,7 @@
       "notes": [],
       "birthYear": 1575,
       "deathYear": 1633,
-      "ageAtDeath": 58,
+      "ageAtDeath": 57,
       "generation": 12,
       "directLine": true,
       "hash": "542a90268746cce2"
@@ -20819,7 +20819,7 @@
       "notes": [],
       "birthYear": 1585,
       "deathYear": 1698,
-      "ageAtDeath": 113,
+      "ageAtDeath": null,
       "generation": 12,
       "directLine": true,
       "hash": "53631a14e2cb2ad5"
@@ -20932,7 +20932,7 @@
       "notes": [],
       "birthYear": 1600,
       "deathYear": 1659,
-      "ageAtDeath": 59,
+      "ageAtDeath": 58,
       "generation": 11,
       "directLine": true,
       "hash": "788aad235d48bede"
@@ -20986,7 +20986,7 @@
       "notes": [],
       "birthYear": 1745,
       "deathYear": 1821,
-      "ageAtDeath": 76,
+      "ageAtDeath": 75,
       "generation": 7,
       "directLine": true,
       "hash": "15efa5693f01ba89"
@@ -21158,7 +21158,7 @@
       "notes": [],
       "birthYear": 1710,
       "deathYear": 1759,
-      "ageAtDeath": 49,
+      "ageAtDeath": 48,
       "generation": 8,
       "directLine": true,
       "hash": "b615b697a72237c7"
@@ -21216,7 +21216,7 @@
       "notes": [],
       "birthYear": 1675,
       "deathYear": 1740,
-      "ageAtDeath": 65,
+      "ageAtDeath": 64,
       "generation": 9,
       "directLine": true,
       "hash": "42cdf545541fff6d"
@@ -21273,7 +21273,7 @@
       "notes": [],
       "birthYear": 1672,
       "deathYear": 1745,
-      "ageAtDeath": 73,
+      "ageAtDeath": 72,
       "generation": 9,
       "directLine": true,
       "hash": "1c28c01e54535b2a"
@@ -21389,7 +21389,7 @@
       "notes": [],
       "birthYear": 1757,
       "deathYear": 1793,
-      "ageAtDeath": 36,
+      "ageAtDeath": 35,
       "generation": 7,
       "directLine": true,
       "hash": "3e71aa2bf2a59719"
@@ -21449,7 +21449,7 @@
       "notes": [],
       "birthYear": 1726,
       "deathYear": 1758,
-      "ageAtDeath": 32,
+      "ageAtDeath": 31,
       "generation": 8,
       "directLine": true,
       "hash": "37eb87714a2d25a5"
@@ -21622,7 +21622,7 @@
       "notes": [],
       "birthYear": 1740,
       "deathYear": 1835,
-      "ageAtDeath": 95,
+      "ageAtDeath": 94,
       "generation": 8,
       "directLine": true,
       "hash": "e6213e0da498a4c9"
@@ -21680,7 +21680,7 @@
       "notes": [],
       "birthYear": 1720,
       "deathYear": 1758,
-      "ageAtDeath": 38,
+      "ageAtDeath": 37,
       "generation": 8,
       "directLine": true,
       "hash": "d997c395c85faac4"
@@ -21788,7 +21788,7 @@
       "notes": [],
       "birthYear": 1745,
       "deathYear": 1821,
-      "ageAtDeath": 76,
+      "ageAtDeath": 75,
       "generation": 7,
       "directLine": true,
       "hash": "baf805f251de74f9"
@@ -22124,7 +22124,7 @@
       "notes": [],
       "birthYear": 1686,
       "deathYear": 1745,
-      "ageAtDeath": 59,
+      "ageAtDeath": 58,
       "generation": 10,
       "directLine": true,
       "hash": "fb21ec5e3370256b"
@@ -22836,7 +22836,7 @@
       "notes": [],
       "birthYear": 1710,
       "deathYear": 1759,
-      "ageAtDeath": 49,
+      "ageAtDeath": 48,
       "generation": 8,
       "directLine": true,
       "hash": "74f9689869205f3f"
@@ -23600,7 +23600,7 @@
       "notes": [],
       "birthYear": 1690,
       "deathYear": 1743,
-      "ageAtDeath": 53,
+      "ageAtDeath": 52,
       "generation": 9,
       "directLine": true,
       "hash": "4964ae794039b883"
@@ -23658,7 +23658,7 @@
       "notes": [],
       "birthYear": 1681,
       "deathYear": 1747,
-      "ageAtDeath": 66,
+      "ageAtDeath": 65,
       "generation": 9,
       "directLine": true,
       "hash": "7ba592f39d0cfd74"
@@ -23716,7 +23716,7 @@
       "notes": [],
       "birthYear": 1673,
       "deathYear": 1746,
-      "ageAtDeath": 73,
+      "ageAtDeath": 72,
       "generation": 10,
       "directLine": true,
       "hash": "dbbbb11784bf17f4"
@@ -23773,7 +23773,7 @@
       "notes": [],
       "birthYear": 1670,
       "deathYear": 1755,
-      "ageAtDeath": 85,
+      "ageAtDeath": 84,
       "generation": 10,
       "directLine": true,
       "hash": "c0ab44c32196b403"
@@ -24544,7 +24544,7 @@
       "notes": [],
       "birthYear": 1675,
       "deathYear": 1740,
-      "ageAtDeath": 65,
+      "ageAtDeath": 64,
       "generation": 9,
       "directLine": true,
       "hash": "d56fcce4c8f63a98"
@@ -24601,7 +24601,7 @@
       "notes": [],
       "birthYear": 1672,
       "deathYear": 1745,
-      "ageAtDeath": 73,
+      "ageAtDeath": 72,
       "generation": 9,
       "directLine": true,
       "hash": "682bec40fa495060"
@@ -24683,14 +24683,14 @@
       "residences": [],
       "events": [
         {
+          "type": "birth",
+          "place": "Metel, Hannover, Germany"
+        },
+        {
           "type": "death",
           "date": "18 Apr 1680",
           "year": 1680,
           "place": "Basse, Hannover, Germany"
-        },
-        {
-          "type": "birth",
-          "place": "Metel, Hannover, Germany"
         }
       ],
       "fams": [
@@ -25409,14 +25409,14 @@
       "residences": [],
       "events": [
         {
+          "type": "birth",
+          "place": "Metel, Hannover, Germany"
+        },
+        {
           "type": "death",
           "date": "18 Apr 1680",
           "year": 1680,
           "place": "Basse, Hannover, Germany"
-        },
-        {
-          "type": "birth",
-          "place": "Metel, Hannover, Germany"
         }
       ],
       "fams": [
