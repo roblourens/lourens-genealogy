@@ -63,7 +63,8 @@ function main(): void {
 
 	// People that should be (re)researched: new + changed + stale, minus removed.
 	const needResearch = [...new Set([...added, ...changed, ...stale])].filter((id) => id in currentHashes);
-	const nameOf = (id: string) => tree.people.find((p) => p.id === id)?.name ?? id;
+	const nameById = new Map(tree.people.map((p) => [p.id, p.name]));
+	const nameOf = (id: string) => nameById.get(id) ?? id;
 
 	const queue = {
 		generatedAt: new Date().toISOString(),

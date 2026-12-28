@@ -1,8 +1,7 @@
 import './styles/main.css';
 import { loadAppData, type AppData } from './data';
-import { lifespanLabel } from './util';
+import { escapeHtml, lifespanLabel } from './util';
 import { createTreeView } from './views/tree';
-import { createMapView } from './views/map';
 import { createTimelineView } from './views/timeline';
 import { createStatsView } from './views/stats';
 import { createConnectionsView } from './views/connections';
@@ -33,12 +32,12 @@ async function main(): Promise<void> {
 	try {
 		data = await loadAppData();
 	} catch (err) {
-		loading.innerHTML = `<p style="color:var(--branch-brueggemann)">Could not load family data.<br><small>${(err as Error).message}</small></p>`;
+		loading.innerHTML = `<p style="color:var(--branch-brueggemann)">Could not load family data.<br><small>${escapeHtml((err as Error).message)}</small></p>`;
 		return;
 	}
 
 	const views = new Map<ViewName, ViewController>();
-	let current: ViewName = 'tree';
+	let current: ViewName | null = null;
 
 	updateBrandSub(data);
 
@@ -46,32 +45,49 @@ async function main(): Promise<void> {
 		data,
 		openPerson: (id) => openPersonPanel(data, id, ctx),
 		focusInTree: (id) => {
-			ctx.showView('tree');
-			const tv = views.get('tree') as (ViewController & { focus?: (id: string) => void }) | undefined;
-			tv?.focus?.(id);
+			void switchView('tree').then(() => {
+				const tv = views.get('tree') as (ViewController & { focus?: (id: string) => void }) | undefined;
+				tv?.focus?.(id);
+			});
 		},
-		showView: (view) => switchView(view),
+		showView: (view) => void switchView(view),
 	};
 
 	// Lazily build each view the first time it is shown (map/tree are heavy).
-	const builders: Record<ViewName, () => ViewController> = {
+	// The map pulls in Mapbox GL (most of the bundle), so it is loaded only when opened.
+	const builders: Record<ViewName, () => ViewController | Promise<ViewController>> = {
 		tree: () => createTreeView(ctx),
-		map: () => createMapView(ctx),
+		map: () => import('./views/map').then((m) => m.createMapView(ctx)),
 		timeline: () => createTimelineView(ctx),
 		stats: () => createStatsView(ctx),
 		connections: () => createConnectionsView(ctx),
 		history: () => createHistoryView(ctx),
 	};
 
-	function switchView(view: ViewName): void {
+	async function switchView(view: ViewName): Promise<void> {
 		if (view === current && views.has(view)) return;
+		current = view;
+		for (const t of tabs.querySelectorAll('.tab')) {
+			const active = (t as HTMLElement).dataset.view === view;
+			t.classList.toggle('is-active', active);
+			t.setAttribute('aria-selected', String(active));
+		}
 		// Build on demand.
 		if (!views.has(view)) {
-			const vc = builders[view]();
+			let vc: ViewController;
+			try {
+				vc = await builders[view]();
+			} catch (err) {
+				const el = document.createElement('div');
+				el.innerHTML = `<p class="empty-note" style="padding:40px">This view could not be loaded. ${escapeHtml((err as Error).message)}</p>`;
+				vc = { el };
+			}
 			vc.el.classList.add('view');
 			vc.el.style.display = 'none';
 			viewRoot.appendChild(vc.el);
 			views.set(view, vc);
+			// The user may have clicked another tab while this one was loading.
+			if (current !== view) return;
 		}
 		for (const [name, vc] of views) {
 			const active = name === view;
@@ -79,22 +95,18 @@ async function main(): Promise<void> {
 			if (active) vc.show?.();
 			else vc.hide?.();
 		}
-		current = view;
-		for (const t of tabs.querySelectorAll('.tab')) {
-			t.classList.toggle('is-active', (t as HTMLElement).dataset.view === view);
-		}
 	}
 
 	tabs.addEventListener('click', (e) => {
 		const btn = (e.target as HTMLElement).closest('.tab') as HTMLElement | null;
-		if (btn?.dataset.view) switchView(btn.dataset.view as ViewName);
+		if (btn?.dataset.view) void switchView(btn.dataset.view as ViewName);
 	});
 
 	setupSearch(data, ctx);
 	setupThemePicker();
 	setupCollapsibleLegends();
 	loading.remove();
-	switchView('tree');
+	void switchView('tree');
 }
 
 /** On small screens the floating map/tree legends collapse to a tappable chip. */
@@ -154,7 +166,7 @@ function setupSearch(data: AppData, ctx: AppContext): void {
 		results.innerHTML = matches
 			.map(
 				(p) =>
-					`<div class="search-result" data-id="${p.id}"><span>${p.name}</span><span class="yr">${lifespanLabel(p)}</span></div>`,
+					`<div class="search-result" data-id="${p.id}"><span>${escapeHtml(p.name)}</span><span class="yr">${lifespanLabel(p)}</span></div>`,
 			)
 			.join('');
 	}
@@ -173,6 +185,19 @@ function setupSearch(data: AppData, ctx: AppContext): void {
 	});
 	document.addEventListener('click', (e) => {
 		if (!(e.target as HTMLElement).closest('.search')) results.hidden = true;
+	});
+	// Enter opens the top match; Escape dismisses the list.
+	input.addEventListener('keydown', (e) => {
+		if (e.key === 'Escape') {
+			results.hidden = true;
+		} else if (e.key === 'Enter') {
+			const firstHit = results.querySelector<HTMLElement>('.search-result[data-id]');
+			if (firstHit?.dataset.id) {
+				ctx.openPerson(firstHit.dataset.id);
+				results.hidden = true;
+				input.value = '';
+			}
+		}
 	});
 }
 

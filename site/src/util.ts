@@ -150,6 +150,63 @@ export function escapeHtml(s: string): string {
 		.replace(/&/g, '&amp;')
 		.replace(/</g, '&lt;')
 		.replace(/>/g, '&gt;')
-		.replace(/"/g, '&quot;');
+		.replace(/"/g, '&quot;')
+		.replace(/'/g, '&#39;');
+}
+
+// ---- Countries ----
+// The geocoder returns country names in the local language ("Nederland", "Deutschland"),
+// and GEDCOM place strings use every spelling imaginable. Everything that compares or
+// counts countries goes through these two helpers so the views always agree.
+
+const COUNTRY_ALIASES: Record<string, string> = {
+	nederland: 'Netherlands',
+	'the netherlands': 'Netherlands',
+	'pays-bas': 'Netherlands',
+	holland: 'Netherlands',
+	deutschland: 'Germany',
+	allemagne: 'Germany',
+	pruisen: 'Germany',
+	'pruisen (d)': 'Germany',
+	preussen: 'Germany',
+	preußen: 'Germany',
+	prussia: 'Germany',
+	'united states of america': 'United States',
+	usa: 'United States',
+	'u.s.a.': 'United States',
+	'verenigde staten van amerika': 'United States',
+	'états-unis': 'United States',
+	polska: 'Poland',
+};
+
+/** Canonical English country name for a geocoder/GEDCOM country string. */
+export function normalizeCountry(name: string): string {
+	const trimmed = name.trim();
+	return COUNTRY_ALIASES[trimmed.toLowerCase()] ?? trimmed;
+}
+
+/** Best-effort country from the last comma segment of a raw, un-geocoded place string. */
+function countryFromString(place: string): string | null {
+	const seg = place
+		.split(',')
+		.map((s) => s.trim())
+		.filter(Boolean)
+		.pop();
+	if (!seg) return null;
+	const s = seg.toLowerCase();
+	if (/\b(usa|united states|u\.s\.a?|america|iowa|nebraska|missouri|kansas|illinois|indiana|wisconsin)\b/.test(s)) return 'United States';
+	if (/(netherlands|nederland|pays-bas|holland|friesland|frysl|gelderland|utrecht|groningen|\butr\b)/.test(s)) return 'Netherlands';
+	if (/(germany|deutschland|allemagne|prussia|pruisen|preussen|preußen|hannover|hanover|braunschweig|hildesheim|saxony|niedersachsen|schlesien|lippe|baden|bavaria|rhineland|hessen|hesse)/.test(s)) return 'Germany';
+	if (/(poland|posen|polska)/.test(s)) return 'Poland';
+	// An unrecognised trailing segment ("Onbekend", a village name…) is not a country.
+	return null;
+}
+
+/** Country a raw place string lies in: the geocoded country when known, else a string guess. */
+export function countryOfPlace(data: AppData, place?: string | null): string | null {
+	if (!place) return null;
+	const geo = data.places[place];
+	if (geo?.country) return normalizeCountry(geo.country);
+	return countryFromString(place);
 }
 

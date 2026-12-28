@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-06-21T17:23:59.926Z",
+  "generatedAt": "2026-12-28T20:43:58.685Z",
   "places": {
     "Altoona, Polk, Iowa, USA": {
       "place": "Altoona, Polk, Iowa, USA",
       "lat": 41.6437308,
       "lng": -93.4696031,
-      "displayName": "Altoona, Polk County, Iowa, 50009, United States",
+      "displayName": "Altoona, Clay Township, Polk County, Iowa, 50009, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -21,96 +21,96 @@
       "place": "Barneveld",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld, Gelderland, Nederland": {
       "place": "Barneveld, Gelderland, Nederland",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld, Gelderland, The Netherlands": {
       "place": "Barneveld, Gelderland, The Netherlands",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld,Gelderland,,Netherlands": {
       "place": "Barneveld,Gelderland,,Netherlands",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Berel, Burgdorf, Region Hannover, Lower Saxony": {
       "place": "Berel, Burgdorf, Region Hannover, Lower Saxony",
-      "lat": 52.4438008,
-      "lng": 10.0078364,
-      "displayName": "Burgdorf, Region Hannover, Niedersachsen, 31303, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.1646173,
+      "lng": 10.2176555,
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Berel, Wolfenbuttel, Niedersachsen, Germany": {
       "place": "Berel, Wolfenbuttel, Niedersachsen, Germany",
       "lat": 52.1646173,
       "lng": 10.2176555,
-      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Blija, Ferwerderadiel, Friesland, Netherlands": {
       "place": "Blija, Ferwerderadiel, Friesland, Netherlands",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.352,
+      "lng": 5.868,
+      "displayName": "Blije, Noardeast-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Blija, Ferwerderadiel, Fryslân | Friesland, Pays-Bas": {
       "place": "Blija, Ferwerderadiel, Fryslân | Friesland, Pays-Bas",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.352,
+      "lng": 5.868,
+      "displayName": "Blije, Noardeast-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Bolsward, Friesland, Netherlands": {
       "place": "Bolsward, Friesland, Netherlands",
       "lat": 53.0620178,
       "lng": 5.5228964,
-      "displayName": "Bolsward, Súdwest-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Bolsward, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Buitenpost": {
       "place": "Buitenpost",
       "lat": 53.2540348,
       "lng": 6.1442343,
-      "displayName": "Buitenpost, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Buitenpost, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Buitenpost, Achtkarspelen, Friesland, Netherlands": {
       "place": "Buitenpost, Achtkarspelen, Friesland, Netherlands",
       "lat": 53.2540348,
       "lng": 6.1442343,
-      "displayName": "Buitenpost, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Buitenpost, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Buitenpost, Fryslân, Netherlands": {
       "place": "Buitenpost, Fryslân, Netherlands",
       "lat": 53.2540348,
       "lng": 6.1442343,
-      "displayName": "Buitenpost, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Buitenpost, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Buried in Graceland Cemetery, Pella, Marion Co., Iowa": {
@@ -123,17 +123,17 @@
     },
     "Burum, Kollumerland C.A., Friesland, Netherlands": {
       "place": "Burum, Kollumerland C.A., Friesland, Netherlands",
-      "lat": 53.260859,
-      "lng": 6.064934,
-      "displayName": "Kollumerland c.a., Foarwei, Kollumersweach, Noardeast-Fryslân, Fryslân, Nederland, 9298 JS, Nederland",
-      "country": "Nederland",
+      "lat": 53.2735824,
+      "lng": 6.2301467,
+      "displayName": "Burum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Camp, Camp, Polk, Iowa, USA": {
       "place": "Camp, Camp, Polk, Iowa, USA",
-      "lat": 41.7213167,
-      "lng": -93.7437642,
-      "displayName": "Camp Dodge, Johnston, Polk County, Iowa, United States",
+      "lat": 41.5443138,
+      "lng": -93.3858935,
+      "displayName": "Camp Township, Polk County, Iowa, 50237, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -171,43 +171,43 @@
     },
     "Dantumawouda, Dantumadeel, Friesland, Netherlands": {
       "place": "Dantumawouda, Dantumadeel, Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.29,
+      "lng": 5.998,
+      "displayName": "Damwâld (Dantumawoude), Dantumadiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Dantumawoude, Friesland, Netherlands": {
       "place": "Dantumawoude, Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.29,
+      "lng": 5.998,
+      "displayName": "Damwâld (Dantumawoude), Dantumadiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Davis Township, Lafayette County, Missouri, USA": {
       "place": "Davis Township, Lafayette County, Missouri, USA",
-      "lat": 39.0603689,
-      "lng": -93.8151868,
-      "displayName": "Lafayette County, Missouri, United States",
+      "lat": 39.072,
+      "lng": -93.717,
+      "displayName": "Davis Township (Higginsville), Lafayette County, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "De Horne, Buitenpost, Achtkarspelen (Friesland)": {
       "place": "De Horne, Buitenpost, Achtkarspelen (Friesland)",
       "lat": 53.2540348,
       "lng": 6.1442343,
-      "displayName": "Buitenpost, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "displayName": "Buitenpost, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
     },
     "De Horne, Buitenpost, Achtkarspelen, Friesland, Netherlands": {
       "place": "De Horne, Buitenpost, Achtkarspelen, Friesland, Netherlands",
       "lat": 53.2540348,
       "lng": 6.1442343,
-      "displayName": "Buitenpost, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "displayName": "Buitenpost, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
     },
     "Des Moines, Iowa, USA": {
       "place": "Des Moines, Iowa, USA",
@@ -235,11 +235,11 @@
     },
     "Dämmerwald (D)": {
       "place": "Dämmerwald (D)",
-      "lat": 51.7178848,
-      "lng": 6.797862,
-      "displayName": "Dämmerwald, Schermbeck, Kreis Wesel, Nordrhein-Westfalen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 51.718,
+      "lng": 6.798,
+      "displayName": "Dämmerwald, Schermbeck, Kreis Wesel, North Rhine-Westphalia, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Eda, Gelderland, Netherlands": {
       "place": "Eda, Gelderland, Netherlands",
@@ -253,73 +253,73 @@
       "place": "Ede, Gelderland, The Netherlands",
       "lat": 52.0716826,
       "lng": 5.7455106,
-      "displayName": "Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Ede, Gelderland, the Netherlands": {
       "place": "Ede, Gelderland, the Netherlands",
       "lat": 52.0716826,
       "lng": 5.7455106,
-      "displayName": "Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Empede, Hannover, Niedersachsen, Germany": {
       "place": "Empede, Hannover, Niedersachsen, Germany",
       "lat": 52.5362616,
       "lng": 9.4653495,
-      "displayName": "Empede, Mariensee, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Empede, Mariensee, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Hannover, Germany": {
       "place": "Esperke, Hannover, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Hannover, Niedersachsen, Germany": {
       "place": "Esperke, Hannover, Niedersachsen, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Lower Saxony, Germany": {
       "place": "Esperke, Lower Saxony, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Niedersachsen, Germany": {
       "place": "Esperke, Niedersachsen, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Frankfurt, Will County, Illinois": {
       "place": "Frankfurt, Will County, Illinois",
-      "lat": 41.4194058,
-      "lng": -87.9994754,
-      "displayName": "Will County, Illinois, United States",
+      "lat": 41.496,
+      "lng": -87.849,
+      "displayName": "Frankfort, Will County, Illinois, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "Freedom Township, Lafayette County, Missouri, USA": {
       "place": "Freedom Township, Lafayette County, Missouri, USA",
-      "lat": 39.0603689,
-      "lng": -93.8151868,
-      "displayName": "Lafayette County, Missouri, United States",
+      "lat": 38.983,
+      "lng": -93.568,
+      "displayName": "Freedom Township (Concordia), Lafayette County, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "Fremont, , NE": {
       "place": "Fremont, , NE",
@@ -357,96 +357,96 @@
       "place": "Friesland, Netherlands",
       "lat": 53.0923689,
       "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Garderen, Barneveld, Gelderland, Netherlands": {
       "place": "Garderen, Barneveld, Gelderland, Netherlands",
       "lat": 52.2331839,
       "lng": 5.714073,
-      "displayName": "Garderen, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Garderen, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Gelderland, Netherlands": {
       "place": "Gelderland, Netherlands",
       "lat": 52.1014041,
       "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Gellicum": {
       "place": "Gellicum",
       "lat": 51.8777048,
       "lng": 5.154988,
-      "displayName": "Gellicum, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Gellicum, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Gellicum, Geldermalsen, Gelderland, Netherlands": {
       "place": "Gellicum, Geldermalsen, Gelderland, Netherlands",
-      "lat": 51.8825577,
-      "lng": 5.2714789,
-      "displayName": "Geldermalsen, Genteldijk, Stationswijk, Geldermalsen, West Betuwe, Gelderland, Nederland, 4191 LD, Nederland",
-      "country": "Nederland",
+      "lat": 51.8777048,
+      "lng": 5.154988,
+      "displayName": "Gellicum, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Gerkesklooster": {
       "place": "Gerkesklooster",
       "lat": 53.2403934,
       "lng": 6.207652,
-      "displayName": "Gerkesklooster, Achtkarspelen, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Gerkesklooster, Achtkarspelen, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Germany": {
       "place": "Germany",
       "lat": 51.1638175,
       "lng": 10.4478313,
-      "displayName": "Deutschland",
-      "country": "Deutschland",
+      "displayName": "Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Hallum": {
       "place": "Hallum",
       "lat": 53.305006,
       "lng": 5.7854458,
-      "displayName": "Hallum, Noardeast-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Hallum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hallum, Ferwerderadiel, Friesland, Netherlands": {
       "place": "Hallum, Ferwerderadiel, Friesland, Netherlands",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
+      "lat": 53.305006,
+      "lng": 5.7854458,
+      "displayName": "Hallum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hallum, Ferwerderadiel, Fryslân | Friesland, Pays-Bas": {
       "place": "Hallum, Ferwerderadiel, Fryslân | Friesland, Pays-Bas",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
+      "lat": 53.305006,
+      "lng": 5.7854458,
+      "displayName": "Hallum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hallum, Fryslân | Friesland, Pays-Bas": {
       "place": "Hallum, Fryslân | Friesland, Pays-Bas",
       "lat": 53.305006,
       "lng": 5.7854458,
-      "displayName": "Hallum, Noardeast-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Hallum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hanover, Germany": {
       "place": "Hanover, Germany",
       "lat": 52.3744779,
       "lng": 9.7385532,
-      "displayName": "Hannover, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Hanover, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Harvey, Marion, Iowa, USA": {
@@ -459,34 +459,34 @@
     },
     "Herborn, Hesse-Nassau, Germany": {
       "place": "Herborn, Hesse-Nassau, Germany",
-      "lat": 50.682175,
-      "lng": 8.3001008,
-      "displayName": "Tagungshaus Schloss Herborn, 36, Nassaustraße, Kirchberg, Altstadt, Herborn, Lahn-Dill-Kreis, Hessen, 35745, Deutschland",
-      "country": "Deutschland",
+      "lat": 50.6819618,
+      "lng": 8.2852084,
+      "displayName": "Herborn, Lahn-Dill-Kreis, Hesse, 35745, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Herwijnen, Gelderland, Netherlands": {
       "place": "Herwijnen, Gelderland, Netherlands",
       "lat": 51.8267226,
       "lng": 5.1296799,
-      "displayName": "Herwijnen, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Herwijnen, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Herwijnen, Lingewaal, Gelderland, Netherlands": {
       "place": "Herwijnen, Lingewaal, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 51.8267226,
+      "lng": 5.1296799,
+      "displayName": "Herwijnen, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hoenderloo, Apeldoorn, Gelderland, Netherlands": {
       "place": "Hoenderloo, Apeldoorn, Gelderland, Netherlands",
       "lat": 52.1176966,
       "lng": 5.87625,
-      "displayName": "Hoenderloo, Apeldoorn, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Hoenderloo, Apeldoorn, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hohenassel, Braunschweig, Germany": {
@@ -539,17 +539,17 @@
     },
     "Holland": {
       "place": "Holland",
-      "lat": 52.2434979,
-      "lng": 5.6343227,
-      "displayName": "Nederland",
-      "country": "Nederland",
+      "lat": 52.2498783,
+      "lng": 5.5416179,
+      "displayName": "Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Indianapolis, Marion County, Indiana": {
       "place": "Indianapolis, Marion County, Indiana",
       "lat": 39.7683331,
       "lng": -86.1583502,
-      "displayName": "Indianapolis, Marion County, Indiana, United States",
+      "displayName": "Indianapolis, Center Township, Marion County, Indiana, 46282, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -557,7 +557,7 @@
       "place": "Indianapolis, Marion, Indiana, USA",
       "lat": 39.7683331,
       "lng": -86.1583502,
-      "displayName": "Indianapolis, Marion County, Indiana, United States",
+      "displayName": "Indianapolis, Center Township, Marion County, Indiana, 46282, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -571,35 +571,35 @@
     },
     "Karge, Karge, Bomst, Posen, Germany": {
       "place": "Karge, Karge, Bomst, Posen, Germany",
-      "lat": 50.6435158,
-      "lng": 11.6905074,
-      "displayName": "Posen, Knau, Neustadt an der Orla, Saale-Orla-Kreis, Thüringen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 52.072,
+      "lng": 15.865,
+      "displayName": "Kargowa (Karge / Unruhstadt), Lubusz, Poland",
+      "country": "Poland",
+      "source": "override"
     },
     "Kleinsachsenheim, Ludwigsburg, Baden-Württemberg, Germany": {
       "place": "Kleinsachsenheim, Ludwigsburg, Baden-Württemberg, Germany",
       "lat": 48.9700957,
       "lng": 9.0695757,
-      "displayName": "Kleinsachsenheim, Sachsenheim, Landkreis Ludwigsburg, Baden-Württemberg, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Kleinsachsenheim, Sachsenheim, Landkreis Ludwigsburg, Baden-Württemberg, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Kollum, Kollumerland C.A., Friesland, Netherlands": {
       "place": "Kollum, Kollumerland C.A., Friesland, Netherlands",
-      "lat": 53.260859,
-      "lng": 6.064934,
-      "displayName": "Kollumerland c.a., Foarwei, Kollumersweach, Noardeast-Fryslân, Fryslân, Nederland, 9298 JS, Nederland",
-      "country": "Nederland",
+      "lat": 53.279805,
+      "lng": 6.148734,
+      "displayName": "Kollum, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Laagnieuwkoop, Utrecht, Netherlands": {
       "place": "Laagnieuwkoop, Utrecht, Netherlands",
-      "lat": 52.0907006,
-      "lng": 5.1215634,
-      "displayName": "Utrecht, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Lafayette County, Missouri, USA": {
       "place": "Lafayette County, Missouri, USA",
@@ -612,7 +612,7 @@
     "Lake Prairie Township, Marion, Iowa, USA": {
       "place": "Lake Prairie Township, Marion, Iowa, USA",
       "lat": 41.404742,
-      "lng": -92.9287725,
+      "lng": -92.928502,
       "displayName": "Lake Prairie Township, Marion County, Iowa, 50219, United States",
       "country": "United States",
       "source": "nominatim"
@@ -620,7 +620,7 @@
     "Lake Prairie Twp., Marion, Iowa, USA": {
       "place": "Lake Prairie Twp., Marion, Iowa, USA",
       "lat": 41.404742,
-      "lng": -92.9287725,
+      "lng": -92.928502,
       "displayName": "Lake Prairie Township, Marion County, Iowa, 50219, United States",
       "country": "United States",
       "source": "nominatim"
@@ -628,7 +628,7 @@
     "Lake Prairie, Marion, Iowa, United States": {
       "place": "Lake Prairie, Marion, Iowa, United States",
       "lat": 41.404742,
-      "lng": -92.9287725,
+      "lng": -92.928502,
       "displayName": "Lake Prairie Township, Marion County, Iowa, 50219, United States",
       "country": "United States",
       "source": "nominatim"
@@ -645,16 +645,16 @@
       "place": "Lunteren, Ede, Gelderland, Netherlands",
       "lat": 52.0864617,
       "lng": 5.6190737,
-      "displayName": "Lunteren, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Lunteren, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Lunteren, Gelderland, the Netherlands": {
       "place": "Lunteren, Gelderland, the Netherlands",
       "lat": 52.0864617,
       "lng": 5.6190737,
-      "displayName": "Lunteren, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Lunteren, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Marion County, Iowa, USA": {
@@ -677,16 +677,16 @@
       "place": "Metel, Hannover, Germany",
       "lat": 52.5488369,
       "lng": 9.5529301,
-      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Metel, Neustadt, Hanover, Region Hannover, Lower Saxony, Germany": {
       "place": "Metel, Neustadt, Hanover, Region Hannover, Lower Saxony, Germany",
       "lat": 52.5488369,
       "lng": 9.5529301,
-      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Milwaukee, Milwaukee County, Wisconsin, United States of America": {
@@ -701,16 +701,16 @@
       "place": "Moordrecht, Moordrecht, Zuid-Holland, Netherlands",
       "lat": 51.9865065,
       "lng": 4.6698314,
-      "displayName": "Moordrecht, Zuidplas, Zuid-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Moordrecht, Zuidplas, South Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Munnekezijl, Friesland, Netherlands": {
       "place": "Munnekezijl, Friesland, Netherlands",
       "lat": 53.3036082,
       "lng": 6.2717691,
-      "displayName": "Munnekezijl, Noardeast-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Munnekezijl, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nebraska": {
@@ -725,33 +725,33 @@
       "place": "Netherlands",
       "lat": 52.2434979,
       "lng": 5.6343227,
-      "displayName": "Nederland",
-      "country": "Nederland",
+      "displayName": "Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Niedernstöcken, Niedersachsen, Germany": {
       "place": "Niedernstöcken, Niedersachsen, Germany",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Of Vuren, Gelderland, The Netherlands": {
       "place": "Of Vuren, Gelderland, The Netherlands",
-      "lat": 51.822228,
-      "lng": 5.0294868,
-      "displayName": "Sky of Hope - WO2 & Vliegeniersmuseum, Waaldijk, Vuren, West Betuwe, Gelderland, Nederland, 4213 LB, Nederland",
-      "country": "Nederland",
+      "lat": 51.8246914,
+      "lng": 5.0481559,
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Olderbrock, Gelderland, Netherlands": {
       "place": "Olderbrock, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 52.445,
+      "lng": 5.9,
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Osmond, Pierce, Nebraska, USA": {
       "place": "Osmond, Pierce, Nebraska, USA",
@@ -765,9 +765,9 @@
       "place": "Oudkerk, Fryslân | Friesland, Pays-Bas",
       "lat": 53.2642155,
       "lng": 5.8911567,
-      "displayName": "Aldtsjerk, Tytsjerksteradiel, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "displayName": "Aldtsjerk, Tytsjerksteradiel, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
     },
     "Palmer, Washington, Kansas, USA": {
       "place": "Palmer, Washington, Kansas, USA",
@@ -843,106 +843,106 @@
     },
     "Randwijk, Heteren, Gelderland, Netherlands": {
       "place": "Randwijk, Heteren, Gelderland, Netherlands",
-      "lat": 51.9664939,
-      "lng": 5.7302078,
-      "displayName": "Zilverschoon Randwijk Steenbakkerij, 5, Renkumse Veerweg, Heteren, Overbetuwe, Gelderland, Nederland, 6666 LE, Nederland",
-      "country": "Nederland",
+      "lat": 51.9533676,
+      "lng": 5.7096895,
+      "displayName": "Randwijk, Overbetuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rheden": {
       "place": "Rheden",
       "lat": 52.031367,
       "lng": 6.0605043,
-      "displayName": "Rheden, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Rheden, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rhenen": {
       "place": "Rhenen",
-      "lat": 51.9608761,
-      "lng": 5.5722196,
-      "displayName": "Rhenen, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 51.9808321,
+      "lng": 5.5558165,
+      "displayName": "Rhenen, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rhenen, Utrecht, Nederland": {
       "place": "Rhenen, Utrecht, Nederland",
-      "lat": 51.9608761,
-      "lng": 5.5722196,
-      "displayName": "Rhenen, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 51.9808321,
+      "lng": 5.5558165,
+      "displayName": "Rhenen, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rhenoy, Gelderland, Netherlands": {
       "place": "Rhenoy, Gelderland, Netherlands",
       "lat": 51.88398,
       "lng": 5.155117,
-      "displayName": "Rhenoy, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Rhenoy, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rhenoy, Geldermalsen, Gelderland, Netherlands": {
       "place": "Rhenoy, Geldermalsen, Gelderland, Netherlands",
-      "lat": 51.8825577,
-      "lng": 5.2714789,
-      "displayName": "Geldermalsen, Genteldijk, Stationswijk, Geldermalsen, West Betuwe, Gelderland, Nederland, 4191 LD, Nederland",
-      "country": "Nederland",
+      "lat": 51.88398,
+      "lng": 5.155117,
+      "displayName": "Rhenoy, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rijperkerk, Tytsjerksteradiel, Friesland, Netherlands": {
       "place": "Rijperkerk, Tytsjerksteradiel, Friesland, Netherlands",
-      "lat": 53.2222774,
-      "lng": 5.9175056,
-      "displayName": "Ryptsjerk, Tytsjerksteradiel, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.222,
+      "lng": 5.9,
+      "displayName": "Ryptsjerk, Tytsjerksteradiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Rinsumageest, Dantumadeel, Friesland, Netherlands": {
       "place": "Rinsumageest, Dantumadeel, Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.297,
+      "lng": 5.944,
+      "displayName": "Rinsumageast, Dantumadiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Rinsumageest, Friesland, Netherlands": {
       "place": "Rinsumageest, Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.297,
+      "lng": 5.944,
+      "displayName": "Rinsumageast, Dantumadiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Sachsem, Saxony, Germany": {
       "place": "Sachsem, Saxony, Germany",
       "lat": 50.9295798,
       "lng": 13.4585052,
-      "displayName": "Sachsen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "displayName": "Saxony, Germany",
+      "country": "Germany",
+      "source": "nominatim-approx"
     },
     "Saint Louis, St. Louis City, Missouri, United States of America": {
       "place": "Saint Louis, St. Louis City, Missouri, United States of America",
-      "lat": 38.6235406,
-      "lng": -90.2046592,
-      "displayName": "Saint Louis, Jack Buck Memorial Highway, Downtown West, Saint Louis, Missouri, 63155, United States",
+      "lat": 38.6481302,
+      "lng": -90.1949667,
+      "displayName": "Old North Saint Louis, Saint Louis, Missouri, United States",
       "country": "United States",
       "source": "nominatim"
     },
     "Schoonrewoerd, Leerdam, Zuid-Holland, Netherlands": {
       "place": "Schoonrewoerd, Leerdam, Zuid-Holland, Netherlands",
-      "lat": 52.0593916,
-      "lng": 4.2950991,
-      "displayName": "Bedrijventerrein Leerdam, Groente- en Fruitmarkt, Centrum, Den Haag, Zuid-Holland, Nederland, 2525 JR, Nederland",
-      "country": "Nederland",
+      "lat": 51.920458,
+      "lng": 5.1156505,
+      "displayName": "Schoonrewoerd, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Schwaigern, Heilbronn, Baden-Württemberg, Germany": {
       "place": "Schwaigern, Heilbronn, Baden-Württemberg, Germany",
       "lat": 49.1414205,
       "lng": 9.0571085,
-      "displayName": "Schwaigern, VVG der Stadt Schwaigern, Landkreis Heilbronn, Baden-Württemberg, 74193, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Schwaigern, VVG der Stadt Schwaigern, Landkreis Heilbronn, Baden-Württemberg, 74193, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "St Louis County, Missouri, USA": {
@@ -951,7 +951,7 @@
       "lng": -90.5188128,
       "displayName": "Saint Louis County, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "nominatim-approx"
     },
     "St Louis, Missouri": {
       "place": "St Louis, Missouri",
@@ -967,7 +967,7 @@
       "lng": -90.190009,
       "displayName": "Saint Louis, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "nominatim-approx"
     },
     "St Louis, St Louis, Missouri, United States": {
       "place": "St Louis, St Louis, Missouri, United States",
@@ -975,15 +975,15 @@
       "lng": -90.190009,
       "displayName": "Saint Louis, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "nominatim-approx"
     },
     "St. Louis, MO, Missouri, USA": {
       "place": "St. Louis, MO, Missouri, USA",
-      "lat": 38.6254063,
-      "lng": -90.190009,
-      "displayName": "Saint Louis, Missouri, United States",
+      "lat": 38.627,
+      "lng": -90.199,
+      "displayName": "St. Louis, Missouri, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "St. Louis, Missouri": {
       "place": "St. Louis, Missouri",
@@ -1003,34 +1003,34 @@
     },
     "Suawoude, Tytsjerksteradiel, Friesland, Netherlands": {
       "place": "Suawoude, Tytsjerksteradiel, Friesland, Netherlands",
-      "lat": 53.178501,
-      "lng": 5.9265687,
-      "displayName": "Suwâld, Tytsjerksteradiel, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.181,
+      "lng": 5.937,
+      "displayName": "Suwâld, Tytsjerksteradiel, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Tiel, Tiel, Gelderland, Netherlands": {
       "place": "Tiel, Tiel, Gelderland, Netherlands",
-      "lat": 51.8874333,
-      "lng": 5.4372681,
-      "displayName": "Tiel, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 51.8872996,
+      "lng": 5.4130696,
+      "displayName": "Tiel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Tietjerk, Fryslân | Friesland, Pays-Bas": {
       "place": "Tietjerk, Fryslân | Friesland, Pays-Bas",
       "lat": 53.2090671,
       "lng": 5.9153733,
-      "displayName": "Tytsjerk, Tytsjerksteradiel, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "displayName": "Tytsjerk, Tytsjerksteradiel, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
     },
     "Veenendaal": {
       "place": "Veenendaal",
-      "lat": 52.0259814,
-      "lng": 5.5539239,
-      "displayName": "Veenendaal, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0232042,
+      "lng": 5.5518002,
+      "displayName": "Veenendaal, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Veenendaal, Gelders Eda, the, Netherlands": {
@@ -1053,64 +1053,64 @@
       "place": "Vuren, Gelderland, Nederland",
       "lat": 51.8246914,
       "lng": 5.0481559,
-      "displayName": "Vuren, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Vuren, Gelderland, Netherlands": {
       "place": "Vuren, Gelderland, Netherlands",
       "lat": 51.8246914,
       "lng": 5.0481559,
-      "displayName": "Vuren, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Vuren, Gelderland, Pays-Bas": {
       "place": "Vuren, Gelderland, Pays-Bas",
       "lat": 51.8246914,
       "lng": 5.0481559,
-      "displayName": "Vuren, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Vuren, Gelderland, West Betuwe, Netherlands": {
       "place": "Vuren, Gelderland, West Betuwe, Netherlands",
       "lat": 51.8246914,
       "lng": 5.0481559,
-      "displayName": "Vuren, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Vuren, Lingewaal, Gelderland, Netherlands": {
       "place": "Vuren, Lingewaal, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 51.8246914,
+      "lng": 5.0481559,
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Vuren, Zaltbommel, Gelderland, Netherlands": {
       "place": "Vuren, Zaltbommel, Gelderland, Netherlands",
-      "lat": 51.782164,
-      "lng": 5.1898267,
-      "displayName": "Zaltbommel, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 51.8246914,
+      "lng": 5.0481559,
+      "displayName": "Vuren, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Wageningen": {
       "place": "Wageningen",
       "lat": 51.9685817,
       "lng": 5.6682981,
-      "displayName": "Wageningen, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Wageningen, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Wanswerd": {
       "place": "Wanswerd",
       "lat": 53.30182,
       "lng": 5.8501698,
-      "displayName": "Wânswert, Noardeast-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Wânswert, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Washington County, Kansas, USA": {
@@ -1133,17 +1133,17 @@
       "place": "Wickrathberg (D)",
       "lat": 51.1140768,
       "lng": 6.4151423,
-      "displayName": "Wickrathberg, Mönchengladbach, Nordrhein-Westfalen, 41189, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wickrathberg, Mönchengladbach, North Rhine-Westphalia, 41189, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Williow Springs, Cook County, Illinois": {
       "place": "Williow Springs, Cook County, Illinois",
-      "lat": 41.8197385,
-      "lng": -87.756525,
-      "displayName": "Cook County, Illinois, United States",
+      "lat": 41.741,
+      "lng": -87.86,
+      "displayName": "Willow Springs, Cook County, Illinois, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "Willow Springs, Cook, Illinois, USA": {
       "place": "Willow Springs, Cook, Illinois, USA",
@@ -1161,44 +1161,36 @@
       "country": "United States",
       "source": "nominatim"
     },
-    "Wonsosch, Germersheim, Rhineland-Palatinate, Germany": {
-      "place": "Wonsosch, Germersheim, Rhineland-Palatinate, Germany",
-      "lat": 49.2222749,
-      "lng": 8.36659,
-      "displayName": "Germersheim, Landkreis Germersheim, Rheinland-Pfalz, 76726, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
-    },
     "Zeddam": {
       "place": "Zeddam",
       "lat": 51.9029083,
       "lng": 6.2575837,
-      "displayName": "Zeddam, Montferland, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Zeddam, Montferland, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zeddam, the Netherlands": {
       "place": "Zeddam, the Netherlands",
       "lat": 51.9029083,
       "lng": 6.2575837,
-      "displayName": "Zeddam, Montferland, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Zeddam, Montferland, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zuilichem, Lingewaal, Gelderland, Netherlands": {
       "place": "Zuilichem, Lingewaal, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 51.8101222,
+      "lng": 5.1368031,
+      "displayName": "Zuilichem, Zaltbommel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zuilichem, Zaltbommel, Gelderland, Netherlands": {
       "place": "Zuilichem, Zaltbommel, Gelderland, Netherlands",
       "lat": 51.8101222,
       "lng": 5.1368031,
-      "displayName": "Zuilichem, Zaltbommel, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Zuilichem, Zaltbommel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Basse Kingdom of Hannover": {
@@ -1262,7 +1254,7 @@
       "lat": 39.7684,
       "lng": -86.1581,
       "displayName": "Indianapolis, Marion County, Indiana, USA",
-      "country": "USA",
+      "country": "United States",
       "source": "override"
     },
     "Kingdom of Hannover": {
@@ -1286,14 +1278,14 @@
       "lat": 41.4081,
       "lng": -92.9166,
       "displayName": "Pella, Marion County, Iowa, USA",
-      "country": "USA",
+      "country": "United States",
       "source": "override"
     },
     "Rijperkerk, Hardegarijp, Tietjerksteradiel (Friesland)": {
       "place": "Rijperkerk, Hardegarijp, Tietjerksteradiel (Friesland)",
-      "lat": 53.2092,
-      "lng": 5.9417,
-      "displayName": "Ryptsjerk (Rijperkerk), Tytsjerksteradiel, Friesland, Netherlands",
+      "lat": 53.222,
+      "lng": 5.9,
+      "displayName": "Ryptsjerk, Tytsjerksteradiel, Friesland, Netherlands",
       "country": "Netherlands",
       "source": "override"
     },
@@ -1341,376 +1333,368 @@
       "place": "'s-Heerenberg",
       "lat": 51.8779448,
       "lng": 6.2548363,
-      "displayName": "'s-Heerenberg, Montferland, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "'s-Heerenberg, Montferland, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amedorf, Hannover, Niedersachsen, Germany": {
       "place": "Amedorf, Hannover, Niedersachsen, Germany",
       "lat": 52.5949346,
       "lng": 9.5633507,
-      "displayName": "Amedorf, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Amedorf, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Amedorf, Region Hannover, Lower Saxony, Germany": {
       "place": "Amedorf, Region Hannover, Lower Saxony, Germany",
       "lat": 52.5949346,
       "lng": 9.5633507,
-      "displayName": "Amedorf, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Amedorf, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Amersfoort, Amersfoort, Utrecht, Netherlands": {
       "place": "Amersfoort, Amersfoort, Utrecht, Netherlands",
       "lat": 52.1637703,
       "lng": 5.4088845,
-      "displayName": "Amersfoort, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Amersfoort, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Ammendorf, Halle, Sachsen-Anhalt, Germany": {
       "place": "Ammendorf, Halle, Sachsen-Anhalt, Germany",
-      "lat": 51.4270233,
-      "lng": 11.9848754,
-      "displayName": "Ammendorf, Ammendorf/Beesen, Halle (Saale), Sachsen-Anhalt, 06132, Deutschland",
-      "country": "Deutschland",
+      "lat": 51.4340479,
+      "lng": 11.9861944,
+      "displayName": "Ammendorf/Beesen, Halle (Saale), Saxony-Anhalt, 06132, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Amstelveen, Noord-Holland, Pays-Bas": {
       "place": "Amstelveen, Noord-Holland, Pays-Bas",
-      "lat": 52.3028209,
-      "lng": 4.8596844,
-      "displayName": "Amstelveen, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "lat": 52.2862177,
+      "lng": 4.8526493,
+      "displayName": "Amstelveen, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amsterdam": {
       "place": "Amsterdam",
       "lat": 52.3730796,
       "lng": 4.8924534,
-      "displayName": "Amsterdam, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amsterdam, Amsterdam, Noord-Holland, Netherlands": {
       "place": "Amsterdam, Amsterdam, Noord-Holland, Netherlands",
       "lat": 52.3730796,
       "lng": 4.8924534,
-      "displayName": "Amsterdam, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amsterdam, Noord Holland, Nederland": {
       "place": "Amsterdam, Noord Holland, Nederland",
       "lat": 52.3730796,
       "lng": 4.8924534,
-      "displayName": "Amsterdam, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amsterdam, Noord-Holland, Netherlands": {
       "place": "Amsterdam, Noord-Holland, Netherlands",
       "lat": 52.3730796,
       "lng": 4.8924534,
-      "displayName": "Amsterdam, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Amsterdam, Noord-Holland, Pays-Bas": {
       "place": "Amsterdam, Noord-Holland, Pays-Bas",
       "lat": 52.3730796,
       "lng": 4.8924534,
-      "displayName": "Amsterdam, Noord-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Arum, Friesland, Netherlands": {
       "place": "Arum, Friesland, Netherlands",
       "lat": 53.1300655,
       "lng": 5.4757726,
-      "displayName": "Arum, Súdwest-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Arum, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Arum, Wunseradiel, Friesland, Netherlands": {
       "place": "Arum, Wunseradiel, Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
+      "lat": 53.1300655,
+      "lng": 5.4757726,
+      "displayName": "Arum, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Arum, Wunseradiel, Fryslân | Friesland, Pays-Bas": {
       "place": "Arum, Wunseradiel, Fryslân | Friesland, Pays-Bas",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
+      "lat": 53.1300655,
+      "lng": 5.4757726,
+      "displayName": "Arum, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld, Barneveld, Gelderland, Netherlands": {
       "place": "Barneveld, Barneveld, Gelderland, Netherlands",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld, Gelderland, Netherlands": {
       "place": "Barneveld, Gelderland, Netherlands",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Barneveld, Gelderland, Pays-Bas": {
       "place": "Barneveld, Gelderland, Pays-Bas",
       "lat": 52.1715067,
       "lng": 5.6454392,
-      "displayName": "Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Berel": {
       "place": "Berel",
       "lat": 52.1646173,
       "lng": 10.2176555,
-      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Berel, Braunschweig, Germany": {
       "place": "Berel, Braunschweig, Germany",
-      "lat": 52.2646577,
-      "lng": 10.5236066,
-      "displayName": "Braunschweig, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.1646173,
+      "lng": 10.2176555,
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Berel, Braunschweig, Niedersachsen, Deutschland": {
       "place": "Berel, Braunschweig, Niedersachsen, Deutschland",
-      "lat": 52.2646577,
-      "lng": 10.5236066,
-      "displayName": "Braunschweig, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.1646173,
+      "lng": 10.2176555,
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Berel, Wolfenbüttel, Niedersachsen, Deutschland": {
       "place": "Berel, Wolfenbüttel, Niedersachsen, Deutschland",
       "lat": 52.1646173,
       "lng": 10.2176555,
-      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Berel, Burgdorf, Samtgemeinde Baddeckenstedt, Landkreis Wolfenbüttel, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Bilgaard, Leeuwarden, Friesland, Netherlands": {
       "place": "Bilgaard, Leeuwarden, Friesland, Netherlands",
       "lat": 53.2157637,
       "lng": 5.7937593,
-      "displayName": "Bilgaard, Leeuwarden, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Bilgaard, Leeuwarden, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Birdaard, Ferwerderadeel, Friesland, Nederland": {
       "place": "Birdaard, Ferwerderadeel, Friesland, Nederland",
-      "lat": 53.3609208,
-      "lng": 5.8497951,
-      "displayName": "NAM-locatie Blija-Ferwerderadeel-1, Blije, Noardeast-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Birdaard, Ferwerderadiel, Friesland, Nederland": {
       "place": "Birdaard, Ferwerderadiel, Friesland, Nederland",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Birdaard, Ferwerderadiel, Friesland, Netherlands": {
       "place": "Birdaard, Ferwerderadiel, Friesland, Netherlands",
-      "lat": 53.3306784,
-      "lng": 5.8260129,
-      "displayName": "Grofvuil Gemeentewerf Ferwerderadiel, 41, Kleasterwei, Ferwert, Noardeast-Fryslân, Fryslân, Nederland, 9172 GN, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.296,
+      "lng": 5.878,
+      "displayName": "Burdaard, Noardeast-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Bremen": {
       "place": "Bremen",
       "lat": 53.0758196,
       "lng": 8.8071646,
-      "displayName": "Bremen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
-    },
-    "De Geer": {
-      "place": "De Geer",
-      "lat": 51.7810433,
-      "lng": 5.5568982,
-      "displayName": "De Geer, Oss, Noord-Brabant, Nederland",
-      "country": "Nederland",
+      "displayName": "Bremen, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "De Glind (Barneveld), Gelderland, Nederland": {
       "place": "De Glind (Barneveld), Gelderland, Nederland",
       "lat": 52.1197382,
       "lng": 5.5064387,
-      "displayName": "De Glind, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "De Glind, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Doornspijk, Elburg, Gelderland, Netherlands": {
       "place": "Doornspijk, Elburg, Gelderland, Netherlands",
       "lat": 52.4194984,
       "lng": 5.8208683,
-      "displayName": "Doornspijk, Elburg, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Doornspijk, Elburg, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Ede": {
       "place": "Ede",
       "lat": 52.0716826,
       "lng": 5.7455106,
-      "displayName": "Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Ede, Ede, Gelderland, Netherlands": {
       "place": "Ede, Ede, Gelderland, Netherlands",
       "lat": 52.0716826,
       "lng": 5.7455106,
-      "displayName": "Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Ede, Gelderland, Netherlands": {
       "place": "Ede, Gelderland, Netherlands",
       "lat": 52.0716826,
       "lng": 5.7455106,
-      "displayName": "Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Everdingen": {
       "place": "Everdingen",
       "lat": 51.9665685,
       "lng": 5.1551481,
-      "displayName": "Everdingen, Vijfheerenlanden, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Everdingen, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Everdingen, Vianen, Zuid-Holland, Netherlands": {
       "place": "Everdingen, Vianen, Zuid-Holland, Netherlands",
-      "lat": 51.9522679,
-      "lng": 4.8485323,
-      "displayName": "Adam van Vianenstraat, Schoonhoven, Krimpenerwaard, Zuid-Holland, Nederland, 2871 VP, Nederland",
-      "country": "Nederland",
+      "lat": 51.9665685,
+      "lng": 5.1551481,
+      "displayName": "Everdingen, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Everdingen, Zuid Holland, Netherlands": {
       "place": "Everdingen, Zuid Holland, Netherlands",
-      "lat": 52.0648022,
-      "lng": 4.5288502,
-      "displayName": "Everdingenstraat, Oosterheem, Zoetermeer, Zuid-Holland, Nederland, 2729 AM, Nederland",
-      "country": "Nederland",
+      "lat": 51.9665685,
+      "lng": 5.1551481,
+      "displayName": "Everdingen, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Everdingen, Zuid-Holland, Netherlands": {
       "place": "Everdingen, Zuid-Holland, Netherlands",
-      "lat": 52.0648022,
-      "lng": 4.5288502,
-      "displayName": "Everdingenstraat, Oosterheem, Zoetermeer, Zuid-Holland, Nederland, 2729 AM, Nederland",
-      "country": "Nederland",
+      "lat": 51.9665685,
+      "lng": 5.1551481,
+      "displayName": "Everdingen, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Flörsheim am Main, Allemagne": {
       "place": "Flörsheim am Main, Allemagne",
       "lat": 50.0296,
       "lng": 8.4265,
-      "displayName": "Flörsheim, Main-Taunus-Kreis, Hessen, 65439, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Flörsheim, Main-Taunus-Kreis, Hesse, 65439, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Flörsheim, Main-Taunus-Kreis, Hessen, Germany": {
       "place": "Flörsheim, Main-Taunus-Kreis, Hessen, Germany",
       "lat": 50.0296,
       "lng": 8.4265,
-      "displayName": "Flörsheim, Main-Taunus-Kreis, Hessen, 65439, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Flörsheim, Main-Taunus-Kreis, Hesse, 65439, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Groß Himstedt, Hildesheim, Lower Saxony, Germany": {
       "place": "Groß Himstedt, Hildesheim, Lower Saxony, Germany",
       "lat": 52.186824,
       "lng": 10.2025399,
-      "displayName": "Groß Himstedt, Söhlde, Landkreis Hildesheim, Niedersachsen, 31185, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Groß Himstedt, Söhlde, Landkreis Hildesheim, Lower Saxony, 31185, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Harderwijk, Gelderland, Nederland": {
       "place": "Harderwijk, Gelderland, Nederland",
-      "lat": 52.3490693,
-      "lng": 5.618933,
-      "displayName": "Harderwijk, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.3400606,
+      "lng": 5.6376026,
+      "displayName": "Harderwijk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Harderwijk, Gelderland, Netherlands": {
       "place": "Harderwijk, Gelderland, Netherlands",
-      "lat": 52.3490693,
-      "lng": 5.618933,
-      "displayName": "Harderwijk, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.3400606,
+      "lng": 5.6376026,
+      "displayName": "Harderwijk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Harderwijk, Gelderland, Pays-Bas": {
       "place": "Harderwijk, Gelderland, Pays-Bas",
-      "lat": 52.3490693,
-      "lng": 5.618933,
-      "displayName": "Harderwijk, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.3400606,
+      "lng": 5.6376026,
+      "displayName": "Harderwijk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Harderwijk, the Netherlands, Gelderland, Pays-Bas": {
       "place": "Harderwijk, the Netherlands, Gelderland, Pays-Bas",
-      "lat": 52.3490693,
-      "lng": 5.618933,
-      "displayName": "Harderwijk, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.3400606,
+      "lng": 5.6376026,
+      "displayName": "Harderwijk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Harskamp, Netherlands": {
       "place": "Harskamp, Netherlands",
       "lat": 52.1316634,
       "lng": 5.75085,
-      "displayName": "Harskamp, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Harskamp, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany": {
       "place": "Haßloch, Bad Durkheim, Rheinland-Pfalz, Germany",
       "lat": 49.362976,
       "lng": 8.2565755,
-      "displayName": "Haßloch, Landkreis Bad Dürkheim, Rheinland-Pfalz, 67454, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Haßloch, Landkreis Bad Dürkheim, Rhineland-Palatinate, 67454, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Herwijnen": {
       "place": "Herwijnen",
       "lat": 51.8267226,
       "lng": 5.1296799,
-      "displayName": "Herwijnen, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Herwijnen, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Hülsdonk, Moers, Germany": {
       "place": "Hülsdonk, Moers, Germany",
-      "lat": 51.4514928,
-      "lng": 6.6077904,
-      "displayName": "Hülsdonk, Moers, Kreis Wesel, Nordrhein-Westfalen, Deutschland",
-      "country": "Deutschland",
+      "lat": 51.4535987,
+      "lng": 6.6064844,
+      "displayName": "Hülsdonk, Moers, Kreis Wesel, North Rhine-Westphalia, 47441, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Jefferson, TX": {
@@ -1725,296 +1709,296 @@
       "place": "Kamerik",
       "lat": 52.1112741,
       "lng": 4.8935533,
-      "displayName": "Kamerik, Woerden, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Kamerik, Woerden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Kelberg, Daun, Rheinland-Pfalz, Germany": {
       "place": "Kelberg, Daun, Rheinland-Pfalz, Germany",
-      "lat": 50.2680652,
-      "lng": 6.8258417,
-      "displayName": "Kelberg, A 1, Brück, Dreis-Brück, Daun, Landkreis Vulkaneifel, Rheinland-Pfalz, 54552, Deutschland",
-      "country": "Deutschland",
+      "lat": 50.2865636,
+      "lng": 6.9182615,
+      "displayName": "Kelberg, Landkreis Vulkaneifel, Rhineland-Palatinate, 53539, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Kockengen, Breukelen, Utrecht, Netherlands": {
       "place": "Kockengen, Breukelen, Utrecht, Netherlands",
-      "lat": 52.171959,
-      "lng": 5.002675,
-      "displayName": "Breukelen, Stichtse Vecht, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.1485693,
+      "lng": 4.9498671,
+      "displayName": "Kockengen, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Kockengen, Utrecht, Holland": {
       "place": "Kockengen, Utrecht, Holland",
       "lat": 52.1485693,
       "lng": 4.9498671,
-      "displayName": "Kockengen, Stichtse Vecht, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Kockengen, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Kootwijk": {
       "place": "Kootwijk",
       "lat": 52.1847669,
       "lng": 5.7703284,
-      "displayName": "Kootwijk, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Kootwijk, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Kootwijk, Barneveld Municipality, Gelderland, Netherlands": {
       "place": "Kootwijk, Barneveld Municipality, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.1847669,
+      "lng": 5.7703284,
+      "displayName": "Kootwijk, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Kootwijkerbroek, Barneveld, Gelderland, Netherlands": {
       "place": "Kootwijkerbroek, Barneveld, Gelderland, Netherlands",
       "lat": 52.1513512,
       "lng": 5.6631504,
-      "displayName": "Kootwijkerbroek, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Kootwijkerbroek, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Laagnieuwkoop, Breukelen, Utrecht, Netherlands": {
       "place": "Laagnieuwkoop, Breukelen, Utrecht, Netherlands",
-      "lat": 52.171959,
-      "lng": 5.002675,
-      "displayName": "Breukelen, Stichtse Vecht, Utrecht, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Laagnieuwkoop, Utrecht, Pays-Bas": {
       "place": "Laagnieuwkoop, Utrecht, Pays-Bas",
-      "lat": 52.0907006,
-      "lng": 5.1215634,
-      "displayName": "Utrecht, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Lage ?": {
       "place": "Lage ?",
       "lat": 51.9914084,
       "lng": 8.7919583,
-      "displayName": "Lage, Kreis Lippe, Nordrhein-Westfalen, 32791, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Lage, Kreis Lippe, North Rhine-Westphalia, 32791, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Leeuwarden, Friesland, Netherlands": {
       "place": "Leeuwarden, Friesland, Netherlands",
       "lat": 53.2005936,
       "lng": 5.7918548,
-      "displayName": "Leeuwarden, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Leeuwarden, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Leeuwarden, Fryslân | Friesland, Pays-Bas": {
       "place": "Leeuwarden, Fryslân | Friesland, Pays-Bas",
       "lat": 53.2005936,
       "lng": 5.7918548,
-      "displayName": "Leeuwarden, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Leeuwarden, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Lesse, Braunschweig, Niedersachsen, Germany": {
       "place": "Lesse, Braunschweig, Niedersachsen, Germany",
-      "lat": 52.2646577,
-      "lng": 10.5236066,
-      "displayName": "Braunschweig, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.1611756,
+      "lng": 10.259719,
+      "displayName": "Lesse, Ortschaft Nordwest, Salzgitter, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Leusden, Nederland": {
       "place": "Leusden, Nederland",
-      "lat": 52.130355,
-      "lng": 5.4286989,
-      "displayName": "Leusden, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.1254596,
+      "lng": 5.4189222,
+      "displayName": "Leusden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Leusden, Utrecht, Nederland": {
       "place": "Leusden, Utrecht, Nederland",
-      "lat": 52.130355,
-      "lng": 5.4286989,
-      "displayName": "Leusden, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.1254596,
+      "lng": 5.4189222,
+      "displayName": "Leusden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Loënga, Sneek, Friesland, Netherlands": {
       "place": "Loënga, Sneek, Friesland, Netherlands",
-      "lat": 53.033548,
-      "lng": 5.6611029,
-      "displayName": "Sneek, Súdwest-Fryslân, Fryslân, Nederland",
-      "country": "Nederland",
+      "lat": 53.0482745,
+      "lng": 5.683048,
+      "displayName": "Loënga, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Lunteren": {
       "place": "Lunteren",
       "lat": 52.0864617,
       "lng": 5.6190737,
-      "displayName": "Lunteren, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Lunteren, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Lunteren (Ede)": {
       "place": "Lunteren (Ede)",
       "lat": 52.0864617,
       "lng": 5.6190737,
-      "displayName": "Lunteren, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Lunteren, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Lutjegast, Grootegast, Groningen, Pays-Bas": {
       "place": "Lutjegast, Grootegast, Groningen, Pays-Bas",
-      "lat": 53.2115071,
-      "lng": 6.2744862,
-      "displayName": "Grootegast, Westerkwartier, Groningen, Nederland, 9861 CG, Nederland",
-      "country": "Nederland",
+      "lat": 53.2348869,
+      "lng": 6.2570248,
+      "displayName": "Lutjegast, Westerkwartier, Groningen, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Maasland, Zuid-Holland, Netherlands": {
       "place": "Maasland, Zuid-Holland, Netherlands",
       "lat": 51.9367248,
       "lng": 4.2740314,
-      "displayName": "Maasland, Midden-Delfland, Zuid-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Maasland, Midden-Delfland, South Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Mandelsloh, Region Hannover, Lower Saxony, Germany": {
       "place": "Mandelsloh, Region Hannover, Lower Saxony, Germany",
       "lat": 52.6033571,
       "lng": 9.5675038,
-      "displayName": "Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Marion Cty, IA": {
       "place": "Marion Cty, IA",
-      "lat": 42.032845,
-      "lng": -91.5985858,
-      "displayName": "Marion City Park, Marion, Linn County, Iowa, United States",
+      "lat": 41.334,
+      "lng": -93.099,
+      "displayName": "Marion County, Iowa, United States",
       "country": "United States",
-      "source": "nominatim"
+      "source": "override"
     },
     "Miedum, Fryslân | Friesland, Pays-Bas": {
       "place": "Miedum, Fryslân | Friesland, Pays-Bas",
       "lat": 53.2354902,
       "lng": 5.8384675,
-      "displayName": "Miedum, Leeuwarden, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Miedum, Leeuwarden, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Munnekezijl, Kollumerland C.A., Friesland, Netherlands": {
       "place": "Munnekezijl, Kollumerland C.A., Friesland, Netherlands",
-      "lat": 53.260859,
-      "lng": 6.064934,
-      "displayName": "Kollumerland c.a., Foarwei, Kollumersweach, Noardeast-Fryslân, Fryslân, Nederland, 9298 JS, Nederland",
-      "country": "Nederland",
+      "lat": 53.3036082,
+      "lng": 6.2717691,
+      "displayName": "Munnekezijl, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Munnekezijl, Kollumerland C.a., Friesland, Netherlands": {
       "place": "Munnekezijl, Kollumerland C.a., Friesland, Netherlands",
-      "lat": 53.260859,
-      "lng": 6.064934,
-      "displayName": "Kollumerland c.a., Foarwei, Kollumersweach, Noardeast-Fryslân, Fryslân, Nederland, 9298 JS, Nederland",
-      "country": "Nederland",
+      "lat": 53.3036082,
+      "lng": 6.2717691,
+      "displayName": "Munnekezijl, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Niederstotzingen, Heidenheim, Baden-Württemberg, Germany": {
       "place": "Niederstotzingen, Heidenheim, Baden-Württemberg, Germany",
-      "lat": 48.5408791,
-      "lng": 10.2332512,
-      "displayName": "Niederstotzingen, GVV Sontheim-Niederstotzingen, Landkreis Heidenheim, Baden-Württemberg, 89168, Deutschland",
-      "country": "Deutschland",
+      "lat": 48.5464728,
+      "lng": 10.2261964,
+      "displayName": "Niederstotzingen, GVV Sontheim-Niederstotzingen, Landkreis Heidenheim, Baden-Württemberg, 89168, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Nijkerk": {
       "place": "Nijkerk",
       "lat": 52.2148536,
       "lng": 5.4781463,
-      "displayName": "Nijkerk, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nijkerk Municipality, Gelderland, Netherlands": {
       "place": "Nijkerk Municipality, Gelderland, Netherlands",
-      "lat": 52.1014041,
-      "lng": 5.9515701,
-      "displayName": "Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.2148536,
+      "lng": 5.4781463,
+      "displayName": "Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nijkerk, Gelderland, Netherlands": {
       "place": "Nijkerk, Gelderland, Netherlands",
       "lat": 52.2148536,
       "lng": 5.4781463,
-      "displayName": "Nijkerk, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nijkerk, Nederland": {
       "place": "Nijkerk, Nederland",
       "lat": 52.2148536,
       "lng": 5.4781463,
-      "displayName": "Nijkerk, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nijkerkerveen, Netherlands": {
       "place": "Nijkerkerveen, Netherlands",
       "lat": 52.195727,
       "lng": 5.4673875,
-      "displayName": "Nijkerkerveen, Nijkerk, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Nijkerkerveen, Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Nunspeet, Nunspeet, Gelderland, Netherlands": {
       "place": "Nunspeet, Nunspeet, Gelderland, Netherlands",
       "lat": 52.3372909,
       "lng": 5.7956364,
-      "displayName": "Nunspeet, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Nunspeet, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Oldebroek, , Gelderland, Netherlands": {
       "place": "Oldebroek, , Gelderland, Netherlands",
       "lat": 52.4567364,
       "lng": 5.9518644,
-      "displayName": "Oldebroek, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Oldebroek, Gelderland, NL": {
       "place": "Oldebroek, Gelderland, NL",
       "lat": 52.4567364,
       "lng": 5.9518644,
-      "displayName": "Oldebroek, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Oldebroek, Gelderland, Netherlands": {
       "place": "Oldebroek, Gelderland, Netherlands",
       "lat": 52.4567364,
       "lng": 5.9518644,
-      "displayName": "Oldebroek, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Oldebroek, Netherlands": {
       "place": "Oldebroek, Netherlands",
       "lat": 52.4567364,
       "lng": 5.9518644,
-      "displayName": "Oldebroek, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Oldebroek, Oldebroek, Gelderland, Netherlands": {
       "place": "Oldebroek, Oldebroek, Gelderland, Netherlands",
       "lat": 52.4567364,
       "lng": 5.9518644,
-      "displayName": "Oldebroek, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Onbekend or Renswoude, Utrecht, Netherlands": {
@@ -2027,19 +2011,19 @@
     },
     "Oosterend, Donia State, Littenseradiel, Fryslân | Friesland, Netherlands": {
       "place": "Oosterend, Donia State, Littenseradiel, Fryslân | Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.107,
+      "lng": 5.607,
+      "displayName": "Easterein (Oosterend), Súdwest-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Oosterend, Littenseradiel, Fryslân | Friesland, Netherlands": {
       "place": "Oosterend, Littenseradiel, Fryslân | Friesland, Netherlands",
-      "lat": 53.0923689,
-      "lng": 5.777043,
-      "displayName": "Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "lat": 53.107,
+      "lng": 5.607,
+      "displayName": "Easterein (Oosterend), Súdwest-Fryslân, Friesland, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     },
     "Pella, Marion County, Iowa": {
       "place": "Pella, Marion County, Iowa",
@@ -2051,89 +2035,89 @@
     },
     "Renswoude (Utrecht)": {
       "place": "Renswoude (Utrecht)",
-      "lat": 52.073995,
-      "lng": 5.5393463,
-      "displayName": "Renswoude, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0724219,
+      "lng": 5.5308677,
+      "displayName": "Renswoude, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Renswoude, Nederland., Utrecht, Pays-Bas": {
       "place": "Renswoude, Nederland., Utrecht, Pays-Bas",
-      "lat": 52.073995,
-      "lng": 5.5393463,
-      "displayName": "Renswoude, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0724219,
+      "lng": 5.5308677,
+      "displayName": "Renswoude, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Renswoude, Utrecht, Netherlands": {
       "place": "Renswoude, Utrecht, Netherlands",
-      "lat": 52.073995,
-      "lng": 5.5393463,
-      "displayName": "Renswoude, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0724219,
+      "lng": 5.5308677,
+      "displayName": "Renswoude, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Renswoude, Utrecht, Pays-Bas": {
       "place": "Renswoude, Utrecht, Pays-Bas",
-      "lat": 52.073995,
-      "lng": 5.5393463,
-      "displayName": "Renswoude, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0724219,
+      "lng": 5.5308677,
+      "displayName": "Renswoude, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Rumpt, Geldermalsen, Gelderland, Netherlands": {
       "place": "Rumpt, Geldermalsen, Gelderland, Netherlands",
-      "lat": 51.8825577,
-      "lng": 5.2714789,
-      "displayName": "Geldermalsen, Genteldijk, Stationswijk, Geldermalsen, West Betuwe, Gelderland, Nederland, 4191 LD, Nederland",
-      "country": "Nederland",
+      "lat": 51.885759,
+      "lng": 5.1762105,
+      "displayName": "Rumpt, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Scherpenzeel": {
       "place": "Scherpenzeel",
-      "lat": 52.0795901,
-      "lng": 5.4904134,
-      "displayName": "Scherpenzeel, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.0903689,
+      "lng": 5.5072024,
+      "displayName": "Scherpenzeel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Scherpenzeel, Gelderland, Netherlands": {
       "place": "Scherpenzeel, Gelderland, Netherlands",
       "lat": 52.0903689,
       "lng": 5.5072024,
-      "displayName": "Scherpenzeel, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Scherpenzeel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Scherpenzeel, Gelderland, Pays-Bas": {
       "place": "Scherpenzeel, Gelderland, Pays-Bas",
       "lat": 52.0903689,
       "lng": 5.5072024,
-      "displayName": "Scherpenzeel, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Scherpenzeel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Scherpenzeel, Nederland": {
       "place": "Scherpenzeel, Nederland",
-      "lat": 52.0795901,
-      "lng": 5.4904134,
-      "displayName": "Scherpenzeel, Gelderland, Nederland",
-      "country": "Nederland",
+      "lat": 52.0903689,
+      "lng": 5.5072024,
+      "displayName": "Scherpenzeel, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Schoonrewoerd, Zuid-Holland, Pays-Bas": {
       "place": "Schoonrewoerd, Zuid-Holland, Pays-Bas",
-      "lat": 51.9966792,
-      "lng": 4.5597397,
-      "displayName": "Zuid-Holland, Nederland",
-      "country": "Nederland",
+      "lat": 51.920458,
+      "lng": 5.1156505,
+      "displayName": "Schoonrewoerd, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Sioux City, Clay, Iowa, United States": {
       "place": "Sioux City, Clay, Iowa, United States",
-      "lat": 43.0809373,
-      "lng": -95.1407762,
-      "displayName": "Clay County, Iowa, United States",
+      "lat": 42.4966815,
+      "lng": -96.4058782,
+      "displayName": "Sioux City, Woodbury County, Iowa, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -2141,607 +2125,607 @@
       "place": "Ter Aar, Zuid-Holland, Netherlands",
       "lat": 52.1655725,
       "lng": 4.709364,
-      "displayName": "Ter Aar, Nieuwkoop, Zuid-Holland, Nederland",
-      "country": "Nederland",
+      "displayName": "Ter Aar, Nieuwkoop, South Holland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Tienhoven, Utrecht, Pays-Bas": {
       "place": "Tienhoven, Utrecht, Pays-Bas",
-      "lat": 52.1681803,
-      "lng": 5.081889,
-      "displayName": "Tienhoven, Stichtse Vecht, Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.1680647,
+      "lng": 5.0819023,
+      "displayName": "Tienhoven, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Tuil": {
       "place": "Tuil",
       "lat": 51.8236456,
       "lng": 5.240333,
-      "displayName": "Tuil, West Betuwe, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Tuil, West Betuwe, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Uithuizermeeden, Eemsmond, Groningen, Netherlands": {
       "place": "Uithuizermeeden, Eemsmond, Groningen, Netherlands",
-      "lat": 53.3287779,
-      "lng": 6.901214,
-      "displayName": "Tandartspraktijk Eemsmond, Gevelsteen, Biessum, Delfzijl, Eemsdelta, Groningen, Nederland, 9934 LM, Nederland",
-      "country": "Nederland",
+      "lat": 53.4159396,
+      "lng": 6.7255446,
+      "displayName": "Uithuizermeeden, Het Hogeland, Groningen, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Utrecht, Nederland": {
       "place": "Utrecht, Nederland",
-      "lat": 52.0907006,
-      "lng": 5.1215634,
-      "displayName": "Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0841923,
+      "lng": 5.0988034,
+      "displayName": "Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Utrecht, Utrecht, Pays-Bas": {
       "place": "Utrecht, Utrecht, Pays-Bas",
-      "lat": 52.0907006,
-      "lng": 5.1215634,
-      "displayName": "Utrecht, Nederland",
-      "country": "Nederland",
+      "lat": 52.0841923,
+      "lng": 5.0988034,
+      "displayName": "Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Veenendaal, Utrecht, Netherlands": {
       "place": "Veenendaal, Utrecht, Netherlands",
       "lat": 52.0232042,
       "lng": 5.5518002,
-      "displayName": "Veenendaal, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Veenendaal, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Veenendaal, Utrecht, Pays-Bas": {
       "place": "Veenendaal, Utrecht, Pays-Bas",
       "lat": 52.0232042,
       "lng": 5.5518002,
-      "displayName": "Veenendaal, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Veenendaal, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Voorthuizen, Barneveld, Gelderland, Netherlands": {
       "place": "Voorthuizen, Barneveld, Gelderland, Netherlands",
       "lat": 52.1871648,
       "lng": 5.6071994,
-      "displayName": "Voorthuizen, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Voorthuizen, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Voorthuizen, Groot, Westerveld, Netherlands": {
       "place": "Voorthuizen, Groot, Westerveld, Netherlands",
-      "lat": 52.8284699,
-      "lng": 6.3112216,
-      "displayName": "Westerveld, Drenthe, Nederland",
-      "country": "Nederland",
+      "lat": 52.1871648,
+      "lng": 5.6071994,
+      "displayName": "Voorthuizen, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Voorthuizen, Netherlands": {
       "place": "Voorthuizen, Netherlands",
       "lat": 52.1871648,
       "lng": 5.6071994,
-      "displayName": "Voorthuizen, Barneveld, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Voorthuizen, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Wickrathberg": {
       "place": "Wickrathberg",
       "lat": 51.1140768,
       "lng": 6.4151423,
-      "displayName": "Wickrathberg, Mönchengladbach, Nordrhein-Westfalen, 41189, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wickrathberg, Mönchengladbach, North Rhine-Westphalia, 41189, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Wijns, Fryslân | Friesland, Pays-Bas": {
       "place": "Wijns, Fryslân | Friesland, Pays-Bas",
       "lat": 53.2522713,
       "lng": 5.8318353,
-      "displayName": "Wyns, Tytsjerksteradiel, Fryslân, Nederland",
-      "country": "Nederland",
-      "source": "nominatim"
+      "displayName": "Wyns, Tytsjerksteradiel, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
     },
     "Wirdum, Fryslân Friesland, Pays-Bas": {
       "place": "Wirdum, Fryslân Friesland, Pays-Bas",
       "lat": 53.1502491,
       "lng": 5.8051023,
-      "displayName": "Wirdum, Leeuwarden, Fryslân, Nederland",
-      "country": "Nederland",
+      "displayName": "Wirdum, Leeuwarden, Frisia, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zijderveld": {
       "place": "Zijderveld",
       "lat": 51.9425334,
       "lng": 5.1378562,
-      "displayName": "Zijderveld, Vijfheerenlanden, Utrecht, Nederland",
-      "country": "Nederland",
+      "displayName": "Zijderveld, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zijderveld, South Holland, Netherlands": {
       "place": "Zijderveld, South Holland, Netherlands",
-      "lat": 52.0667017,
-      "lng": 4.2457773,
-      "displayName": "Carla's Van Zijderveld, 22B, De Savornin Lohmanplein, Bohemen, Loosduinen, Den Haag, Zuid-Holland, Nederland, 2566 AC, Nederland",
-      "country": "Nederland",
+      "lat": 51.9425334,
+      "lng": 5.1378562,
+      "displayName": "Zijderveld, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Zijderveld, Zuid Holland, Netherlands": {
       "place": "Zijderveld, Zuid Holland, Netherlands",
-      "lat": 52.0667017,
-      "lng": 4.2457773,
-      "displayName": "Carla's Van Zijderveld, 22B, De Savornin Lohmanplein, Bohemen, Loosduinen, Den Haag, Zuid-Holland, Nederland, 2566 AC, Nederland",
-      "country": "Nederland",
+      "lat": 51.9425334,
+      "lng": 5.1378562,
+      "displayName": "Zijderveld, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Altengronau, Main-Kinzig-Kreis, Hessen, Germany": {
       "place": "Altengronau, Main-Kinzig-Kreis, Hessen, Germany",
       "lat": 50.2504302,
       "lng": 9.616564,
-      "displayName": "Altengronau, Sinntal, Main-Kinzig-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Altengronau, Sinntal, Main-Kinzig-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Basse , Hanover, Region Hannover, Lower Saxony, Germany": {
       "place": "Basse , Hanover, Region Hannover, Lower Saxony, Germany",
-      "lat": 52.3708601,
-      "lng": 9.7637466,
-      "displayName": "Niedersächsisches Kultusministerium, 5, Hans-Böckler-Allee, Bult, Südstadt-Bult, Hannover, Region Hannover, Niedersachsen, 30173, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.5518043,
+      "lng": 9.5069161,
+      "displayName": "Basse, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Basse, Hannover, Germany": {
       "place": "Basse, Hannover, Germany",
-      "lat": 52.3708601,
-      "lng": 9.7637466,
-      "displayName": "Niedersächsisches Kultusministerium, 5, Hans-Böckler-Allee, Bult, Südstadt-Bult, Hannover, Region Hannover, Niedersachsen, 30173, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.5518043,
+      "lng": 9.5069161,
+      "displayName": "Basse, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Basse, Hannover, Lower Saxony, Germany": {
       "place": "Basse, Hannover, Lower Saxony, Germany",
-      "lat": 52.3708601,
-      "lng": 9.7637466,
-      "displayName": "Niedersächsisches Kultusministerium, 5, Hans-Böckler-Allee, Bult, Südstadt-Bult, Hannover, Region Hannover, Niedersachsen, 30173, Deutschland",
-      "country": "Deutschland",
+      "lat": 52.5518043,
+      "lng": 9.5069161,
+      "displayName": "Basse, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Deutschland": {
       "place": "Brase, Deutschland",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Hannover, Germany": {
       "place": "Brase, Hannover, Germany",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Hannover, Lower Saxony, Germany": {
       "place": "Brase, Hannover, Lower Saxony, Germany",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Neustadt am Ruebenberge, Hanover Region, Lower Saxony, Germany": {
       "place": "Brase, Neustadt am Ruebenberge, Hanover Region, Lower Saxony, Germany",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Neustadt am Ruebenberge, Hanover Region, Niedersachsen, Deutschland": {
       "place": "Brase, Neustadt am Ruebenberge, Hanover Region, Niedersachsen, Deutschland",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Region Hannover, Deutschland": {
       "place": "Brase, Region Hannover, Deutschland",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Brase, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Brase, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.624981,
       "lng": 9.5817674,
-      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Brase, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Elmshausen, Bergstrasse, Hessen, Allemagne": {
       "place": "Elmshausen, Bergstrasse, Hessen, Allemagne",
       "lat": 49.7016047,
       "lng": 8.6722226,
-      "displayName": "Elmshausen, Lautertal (Odenwald), Kreis Bergstraße, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Elmshausen, Lautertal (Odenwald), Kreis Bergstraße, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Engelbostel, Hannover, Lower Saxony, Germany": {
       "place": "Engelbostel, Hannover, Lower Saxony, Germany",
       "lat": 52.4479994,
       "lng": 9.6598794,
-      "displayName": "Engelbostel, Langenhagen, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Engelbostel, Langenhagen, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke": {
       "place": "Esperke",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Germany": {
       "place": "Esperke, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Hannover, Lower Saxony, Germany": {
       "place": "Esperke, Hannover, Lower Saxony, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Hannover, Niedersachsen, Allemagne": {
       "place": "Esperke, Hannover, Niedersachsen, Allemagne",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Neustadt am Ruebenberge, Hanover Region, Lower Saxony, Germany": {
       "place": "Esperke, Neustadt am Ruebenberge, Hanover Region, Lower Saxony, Germany",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Esperke, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Esperke, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Esperke, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6331081,
       "lng": 9.6086458,
-      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Esperke, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Florsheim am Main, Main-Taunus-Kreis, Hesse, Germany": {
       "place": "Florsheim am Main, Main-Taunus-Kreis, Hesse, Germany",
       "lat": 50.0296,
       "lng": 8.4265,
-      "displayName": "Flörsheim, Main-Taunus-Kreis, Hessen, 65439, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Flörsheim, Main-Taunus-Kreis, Hesse, 65439, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Flörsheim, Main-Taunus-Kreis, Hessen, Allemagne": {
       "place": "Flörsheim, Main-Taunus-Kreis, Hessen, Allemagne",
       "lat": 50.0296,
       "lng": 8.4265,
-      "displayName": "Flörsheim, Main-Taunus-Kreis, Hessen, 65439, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Flörsheim, Main-Taunus-Kreis, Hesse, 65439, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Germany, Allemagne": {
       "place": "Germany, Allemagne",
-      "lat": 50.0707444,
-      "lng": 8.2520476,
-      "displayName": "Statistisches Bundesamt, 11, Gustav-Stresemann-Ring, Südost, Wiesbaden, Hessen, 65189, Deutschland",
-      "country": "Deutschland",
+      "lat": 51.1638175,
+      "lng": 10.4478313,
+      "displayName": "Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Hannover, Lower Saxony, Germany": {
       "place": "Hannover, Lower Saxony, Germany",
       "lat": 52.3744779,
       "lng": 9.7385532,
-      "displayName": "Hannover, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "displayName": "Hanover, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "nominatim-approx"
     },
     "Hannover, Stadt Hannover, Niedersachsen, Germany": {
       "place": "Hannover, Stadt Hannover, Niedersachsen, Germany",
-      "lat": 52.3536708,
-      "lng": 9.7227312,
-      "displayName": "Bibliothek der Hochschule Hannover, Zentralbibliothek, 118, Ricklinger Stadtweg, Linden-Süd, Linden-Limmer, Hannover, Region Hannover, Niedersachsen, 30459, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 52.374,
+      "lng": 9.738,
+      "displayName": "Hanover, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Helstorf, Hannover, Lower Saxony, Germany": {
       "place": "Helstorf, Hannover, Lower Saxony, Germany",
       "lat": 52.584655,
       "lng": 9.5865839,
-      "displayName": "Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Hessen-Darmstadt, Elmshausen, Bergstraße, Hesse, Germany": {
       "place": "Hessen-Darmstadt, Elmshausen, Bergstraße, Hesse, Germany",
-      "lat": 49.7016047,
-      "lng": 8.6722226,
-      "displayName": "Elmshausen, Lautertal (Odenwald), Kreis Bergstraße, Hessen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 49.717,
+      "lng": 8.668,
+      "displayName": "Elmshausen, Lautertal, Kreis Bergstraße, Hesse, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Hofheim am Taunus, Allemagne": {
       "place": "Hofheim am Taunus, Allemagne",
-      "lat": 50.09494,
-      "lng": 8.42285,
-      "displayName": "Hofheim am Taunus, Main-Taunus-Kreis, Hessen, 65719, Deutschland",
-      "country": "Deutschland",
+      "lat": 50.0866316,
+      "lng": 8.4470525,
+      "displayName": "Hofheim am Taunus, Main-Taunus-Kreis, Hesse, 65719, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Hofheim, Bergstraße, Hesse, Germany": {
       "place": "Hofheim, Bergstraße, Hesse, Germany",
       "lat": 49.6578754,
       "lng": 8.4087311,
-      "displayName": "Hofheim, Lampertheim, Kreis Bergstraße, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Hofheim, Lampertheim, Kreis Bergstraße, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Klein Gumpen, Erbach, Grand Duchy of Hesse, Hessen, Allemagne": {
       "place": "Klein Gumpen, Erbach, Grand Duchy of Hesse, Hessen, Allemagne",
-      "lat": 50.6080651,
-      "lng": 9.0284647,
-      "displayName": "Hessen, Deutschland",
-      "country": "Deutschland",
+      "lat": 49.7015084,
+      "lng": 8.820909,
+      "displayName": "Klein-Gumpen, Reichelsheim (Odenwald), Odenwaldkreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Lutter, Hannover, Lower Saxony, Germany": {
       "place": "Lutter, Hannover, Lower Saxony, Germany",
       "lat": 52.6139794,
       "lng": 9.5093277,
-      "displayName": "Lutter, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Lutter, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Luttmersen, Hannover, Lower Saxony, Germany": {
       "place": "Luttmersen, Hannover, Lower Saxony, Germany",
       "lat": 52.5744402,
       "lng": 9.5619785,
-      "displayName": "Luttmersen, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Luttmersen, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Marxheim, Donau-Ries, Bayern, Germany": {
       "place": "Marxheim, Donau-Ries, Bayern, Germany",
       "lat": 48.7405104,
       "lng": 10.9444427,
-      "displayName": "Marxheim, Landkreis Donau-Ries, Bayern, 86688, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Marxheim, Landkreis Donau-Ries, Bavaria, 86688, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Metel, Hannover, Niedersachsen, Germany": {
       "place": "Metel, Hannover, Niedersachsen, Germany",
       "lat": 52.5488369,
       "lng": 9.5529301,
-      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Metel, Otternhagen, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Neustadt am Rübenberge, Niedersachsen, Germany": {
       "place": "Neustadt am Rübenberge, Niedersachsen, Germany",
       "lat": 52.5045772,
       "lng": 9.4616921,
-      "displayName": "Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Niedernstöcken , Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Niedernstöcken , Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Niedernstöcken, Hannover, Lower Saxony, Germany": {
       "place": "Niedernstöcken, Hannover, Lower Saxony, Germany",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Niedernstöcken, Hannover, Niedersachsen, Germany": {
       "place": "Niedernstöcken, Hannover, Niedersachsen, Germany",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Niedernstöcken, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Niedernstöcken, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Niederstöcken, Kreis, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Niederstöcken, Kreis, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "lat": 52.5045772,
-      "lng": 9.4616921,
-      "displayName": "Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 52.645,
+      "lng": 9.574,
+      "displayName": "Niedernstöcken, Neustadt am Rübenberge, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Niederstöcken, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany": {
       "place": "Niederstöcken, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
-      "lat": 52.6431776,
-      "lng": 9.57263,
-      "displayName": "Freiwillige Feuerwehr Niederstöcken, In der Twacht, Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, 31535, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 52.645,
+      "lng": 9.574,
+      "displayName": "Niedernstöcken, Neustadt am Rübenberge, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Rheinland-Pfalz, Germany": {
       "place": "Rheinland-Pfalz, Germany",
       "lat": 49.9531599,
       "lng": 7.310646,
-      "displayName": "Rheinland-Pfalz, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Rhineland-Palatinate, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Rodewald, Nienburg, Niedersachsen, Deutschland": {
       "place": "Rodewald, Nienburg, Niedersachsen, Deutschland",
       "lat": 52.6627327,
       "lng": 9.4830162,
-      "displayName": "Rodewald, Samtgemeinde Steimbke, Landkreis Nienburg/Weser, Niedersachsen, 31637, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Rodewald, Samtgemeinde Steimbke, Landkreis Nienburg/Weser, Lower Saxony, 31637, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Stöcken, Hannover, Germany": {
       "place": "Stöcken, Hannover, Germany",
       "lat": 52.411446,
       "lng": 9.6615601,
-      "displayName": "Stöcken, Herrenhausen-Stöcken, Hannover, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Stöcken, Herrenhausen, Hanover, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Vesbeck, Hannover, Lower Saxony, Germany": {
       "place": "Vesbeck, Hannover, Lower Saxony, Germany",
       "lat": 52.6032894,
       "lng": 9.6111573,
-      "displayName": "Vesbeck, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Vesbeck, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Vesbeck, Hannover, Niedersachsen, Germany": {
       "place": "Vesbeck, Hannover, Niedersachsen, Germany",
       "lat": 52.6032894,
       "lng": 9.6111573,
-      "displayName": "Vesbeck, Helstorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Vesbeck, Helstorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach Hessen Deutschland": {
       "place": "Weilbach Hessen Deutschland",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach jetzt OT von Flörsheim am Main, Main-Taunus-Kreis, Hessen, Allemagne": {
       "place": "Weilbach jetzt OT von Flörsheim am Main, Main-Taunus-Kreis, Hessen, Allemagne",
-      "lat": 50.0995751,
-      "lng": 8.4264122,
-      "displayName": "Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
-      "source": "nominatim"
+      "lat": 50.045,
+      "lng": 8.431,
+      "displayName": "Weilbach, Flörsheim am Main, Hesse, Germany",
+      "country": "Germany",
+      "source": "override"
     },
     "Weilbach, Flörsheim am Main, Main-Taunus-Kreis, Hessen, Allemagne": {
       "place": "Weilbach, Flörsheim am Main, Main-Taunus-Kreis, Hessen, Allemagne",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach, Main-Taunus-Kreis, Hesse, Germany": {
       "place": "Weilbach, Main-Taunus-Kreis, Hesse, Germany",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach, Main-Taunus-Kreis, Hessen, Allemagne": {
       "place": "Weilbach, Main-Taunus-Kreis, Hessen, Allemagne",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach, Main-Taunus-Kreis, Hessen, Deutschland": {
       "place": "Weilbach, Main-Taunus-Kreis, Hessen, Deutschland",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Weilbach, Main-Taunus-Kreis, Hessen, Germany": {
       "place": "Weilbach, Main-Taunus-Kreis, Hessen, Germany",
       "lat": 50.0452845,
       "lng": 8.4357448,
-      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Weilbach, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Wicker, Hessen, Allemagne": {
       "place": "Wicker, Hessen, Allemagne",
       "lat": 50.0288637,
       "lng": 8.4061469,
-      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Wicker, Main-Taunus-Kreis, Hesse, Germany": {
       "place": "Wicker, Main-Taunus-Kreis, Hesse, Germany",
       "lat": 50.0288637,
       "lng": 8.4061469,
-      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Wicker, Main-Taunus-Kreis, Hessen, Allemagne": {
       "place": "Wicker, Main-Taunus-Kreis, Hessen, Allemagne",
       "lat": 50.0288637,
       "lng": 8.4061469,
-      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Wicker, Main-Taunus-Kreis, Hessen, Germany": {
       "place": "Wicker, Main-Taunus-Kreis, Hessen, Germany",
       "lat": 50.0288637,
       "lng": 8.4061469,
-      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Wicker, Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Zeilsheim, Frankfurt am Main, Hesse, Germany": {
       "place": "Zeilsheim, Frankfurt am Main, Hesse, Germany",
       "lat": 50.0955649,
       "lng": 8.4947834,
-      "displayName": "Zeilsheim, West, Frankfurt am Main, Hessen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Zeilsheim, West, Frankfurt, Hesse, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Ankeny, Polk, Iowa, USA": {
       "place": "Ankeny, Polk, Iowa, USA",
       "lat": 41.7320796,
       "lng": -93.605092,
-      "displayName": "Ankeny, Polk County, Iowa, United States",
+      "displayName": "Ankeny, Crocker Township, Polk County, Iowa, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -2749,23 +2733,23 @@
       "place": "Bennekom, Ede, Gelderland, Netherlands",
       "lat": 51.9980005,
       "lng": 5.6759233,
-      "displayName": "Bennekom, Ede, Gelderland, Nederland",
-      "country": "Nederland",
+      "displayName": "Bennekom, Ede, Gelderland, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "Flörsheim, Main-Taunus-Kreis, Hesse, Germany": {
       "place": "Flörsheim, Main-Taunus-Kreis, Hesse, Germany",
       "lat": 50.0296,
       "lng": 8.4265,
-      "displayName": "Flörsheim, Main-Taunus-Kreis, Hessen, 65439, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Flörsheim, Main-Taunus-Kreis, Hesse, 65439, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Leighton, Mahaska, Iowa, USA": {
       "place": "Leighton, Mahaska, Iowa, USA",
       "lat": 41.3372219,
       "lng": -92.7871158,
-      "displayName": "Leighton, Mahaska County, Iowa, United States",
+      "displayName": "Leighton, Black Oak Township, Mahaska County, Iowa, United States",
       "country": "United States",
       "source": "nominatim"
     },
@@ -2773,49 +2757,201 @@
       "place": "Niedernstöcken, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Suttorf, Germany": {
       "place": "Suttorf, Germany",
       "lat": 52.52955,
       "lng": 9.4830824,
-      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, 31535, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, 31535, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Suttorf, Hannover, Germany": {
       "place": "Suttorf, Hannover, Germany",
       "lat": 52.52955,
       "lng": 9.4830824,
-      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, 31535, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, 31535, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Suttorf, Region Hannover, Niedersachsen, Deutschland": {
       "place": "Suttorf, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.52955,
       "lng": 9.4830824,
-      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Niedersachsen, 31535, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Suttorf, Neustadt am Rübenberge, Region Hannover, Lower Saxony, 31535, Germany",
+      "country": "Germany",
       "source": "nominatim"
     },
     "Zoutkamp, De Marne Municipality, Groningen, Netherlands": {
       "place": "Zoutkamp, De Marne Municipality, Groningen, Netherlands",
-      "lat": 53.2190652,
-      "lng": 6.5680077,
-      "displayName": "Groningen, Nederland",
-      "country": "Nederland",
+      "lat": 53.3369602,
+      "lng": 6.3011339,
+      "displayName": "Zoutkamp, Het Hogeland, Groningen, Netherlands",
+      "country": "Netherlands",
       "source": "nominatim"
     },
     "niedernstöcken , Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland": {
       "place": "niedernstöcken , Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
       "lat": 52.6449794,
       "lng": 9.5742323,
-      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Niedersachsen, Deutschland",
-      "country": "Deutschland",
+      "displayName": "Niedernstöcken, Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
       "source": "nominatim"
+    },
+    "Amsterdam (gedoopt 03-01-1702)": {
+      "place": "Amsterdam (gedoopt 03-01-1702)",
+      "lat": 52.3730796,
+      "lng": 4.8924534,
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Amsterdam (gedoopt 05-09-1742)": {
+      "place": "Amsterdam (gedoopt 05-09-1742)",
+      "lat": 52.3730796,
+      "lng": 4.8924534,
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Amsterdam (gedoopt 06-09-1741)": {
+      "place": "Amsterdam (gedoopt 06-09-1741)",
+      "lat": 52.3730796,
+      "lng": 4.8924534,
+      "displayName": "Amsterdam, North Holland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Dienstorf/Mandelsloh/Hannover,Germany": {
+      "place": "Dienstorf/Mandelsloh/Hannover,Germany",
+      "lat": 52.6033571,
+      "lng": 9.5675038,
+      "displayName": "Mandelsloh, Neustadt am Rübenberge, Region Hannover, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "nominatim-approx"
+    },
+    "Epe,gemeente Epe (Gelderland)": {
+      "place": "Epe,gemeente Epe (Gelderland)",
+      "lat": 52.3270371,
+      "lng": 5.9631945,
+      "displayName": "Epe, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Garderen (gedoopt 29-05-1768)": {
+      "place": "Garderen (gedoopt 29-05-1768)",
+      "lat": 52.2331839,
+      "lng": 5.714073,
+      "displayName": "Garderen, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Kockengen Utr": {
+      "place": "Kockengen Utr",
+      "lat": 52.1485693,
+      "lng": 4.9498671,
+      "displayName": "Kockengen, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Kootwijk (gedoopt 12-10-1727)": {
+      "place": "Kootwijk (gedoopt 12-10-1727)",
+      "lat": 52.1847669,
+      "lng": 5.7703284,
+      "displayName": "Kootwijk, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Kootwijk (gedoopt 27-06-1734)": {
+      "place": "Kootwijk (gedoopt 27-06-1734)",
+      "lat": 52.1847669,
+      "lng": 5.7703284,
+      "displayName": "Kootwijk, Barneveld, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Munnekezijl, Burum, Kollumerland (Friesland)": {
+      "place": "Munnekezijl, Burum, Kollumerland (Friesland)",
+      "lat": 53.3036082,
+      "lng": 6.2717691,
+      "displayName": "Munnekezijl, Noardeast-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Niehove, Oldehove, Zuidhorn (Groningen)": {
+      "place": "Niehove, Oldehove, Zuidhorn (Groningen)",
+      "lat": 53.2910273,
+      "lng": 6.3678673,
+      "displayName": "Niehove, Westerkwartier, Groningen, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Oldebroek,gemeente Oldebroek (Gelderland)": {
+      "place": "Oldebroek,gemeente Oldebroek (Gelderland)",
+      "lat": 52.4567364,
+      "lng": 5.9518644,
+      "displayName": "Oldebroek, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Scherpenzeel, Gelderse Vallei (Gelderland)": {
+      "place": "Scherpenzeel, Gelderse Vallei (Gelderland)",
+      "lat": 52.0903689,
+      "lng": 5.5072024,
+      "displayName": "Scherpenzeel, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Brase, Keuken Hof": {
+      "place": "Brase, Keuken Hof",
+      "lat": 52.59,
+      "lng": 9.51,
+      "displayName": "Brase, Neustadt am Rübenberge, Lower Saxony, Germany",
+      "country": "Germany",
+      "source": "override"
+    },
+    "Buurtschap Dasselaar, Nijkerk (gedoopt 24-10-1779)": {
+      "place": "Buurtschap Dasselaar, Nijkerk (gedoopt 24-10-1779)",
+      "lat": 52.2148536,
+      "lng": 5.4781463,
+      "displayName": "Nijkerk, Gelderland, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
+    },
+    "IJlst, Wymbritseradeel, Zuidwest-Friesland (Friesland)": {
+      "place": "IJlst, Wymbritseradeel, Zuidwest-Friesland (Friesland)",
+      "lat": 53.0101372,
+      "lng": 5.6233237,
+      "displayName": "IJlst, Súdwest-Fryslân, Frisia, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim"
+    },
+    "Laagnieuwkoop Utr": {
+      "place": "Laagnieuwkoop Utr",
+      "lat": 52.146,
+      "lng": 4.985,
+      "displayName": "Laagnieuwkoop, Stichtse Vecht, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
+    },
+    "Zijderveld, Vianen": {
+      "place": "Zijderveld, Vianen",
+      "lat": 51.9889916,
+      "lng": 5.0939178,
+      "displayName": "Vianen, Vijfheerenlanden, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "nominatim-approx"
+    },
+    "Achteveld (Nu Leusden)": {
+      "place": "Achteveld (Nu Leusden)",
+      "lat": 52.136,
+      "lng": 5.497,
+      "displayName": "Achterveld, Leusden, Utrecht, Netherlands",
+      "country": "Netherlands",
+      "source": "override"
     }
   }
 }

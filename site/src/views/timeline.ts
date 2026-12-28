@@ -17,9 +17,9 @@ interface Row {
 }
 
 /** Estimated birth year for ordering when none is recorded. */
-function estBirth(p: Person): number {
+function estBirth(p: Person, rootBirth: number): number {
 	if (p.birthYear) return p.birthYear;
-	if (p.generation != null) return 1988 - p.generation * 30;
+	if (p.generation != null) return rootBirth - p.generation * 30;
 	return 1900;
 }
 
@@ -34,7 +34,7 @@ export function createTimelineView(ctx: AppContext): ViewController {
 	const allRows: Row[] = data.people.map((p) => {
 		const branch = data.branchOf.get(p.id) ?? 'root';
 		const estStart = !p.birthYear;
-		const start = estBirth(p);
+		const start = estBirth(p, data.root.birthYear ?? 1990);
 		let end: number;
 		let estEnd = false;
 		if (p.deathYear) {

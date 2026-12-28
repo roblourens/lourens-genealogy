@@ -1,54 +1,7 @@
-import type { Person, GeoPoint } from '../../../shared/types';
+import type { Person } from '../../../shared/types';
 import type { AppContext, ViewController } from '../main';
 import { BRANCHES, type BranchKey } from '../data';
-import { escapeHtml, lifespanLabel, shortPlace } from '../util';
-
-const COUNTRY_ALIASES: Record<string, string> = {
-	nederland: 'Netherlands',
-	'pays-bas': 'Netherlands',
-	holland: 'Netherlands',
-	deutschland: 'Germany',
-	allemagne: 'Germany',
-	'united states of america': 'United States',
-	usa: 'United States',
-	'u.s.a.': 'United States',
-	'verenigde staten van amerika': 'United States',
-	'états-unis': 'United States',
-	polska: 'Poland',
-	pruisen: 'Germany',
-	'pruisen (d)': 'Germany',
-	preussen: 'Germany',
-	prussia: 'Germany',
-};
-
-function normalizeCountry(name: string): string {
-	const key = name.trim().toLowerCase();
-	return COUNTRY_ALIASES[key] ?? name.trim();
-}
-
-function countryFromString(place: string): string | null {
-	const seg = place
-		.split(',')
-		.map((s) => s.trim())
-		.filter(Boolean)
-		.pop();
-	if (!seg) return null;
-	const s = seg.toLowerCase();
-	if (/(usa|united states|u\.s|america|iowa|nebraska|missouri|kansas|illinois|indiana)/.test(s)) return 'United States';
-	if (/(netherlands|nederland|pays-bas|holland|friesland|frysl|gelderland|wageningen|hallum|hannum)/.test(s)) return 'Netherlands';
-	if (/(germany|deutschland|allemagne|prussia|pruisen|preussen|preußen|hannover|hanover|braunschweig|hildesheim|saxony|niedersachsen|schlesien|lippe|baden|bavaria|rhineland|germersheim)/.test(s)) return 'Germany';
-	if (/(poland|posen|polska)/.test(s)) return 'Poland';
-	return seg;
-}
-
-function makeCountryOf(places: Record<string, GeoPoint>): (place?: string) => string | null {
-	return (place?: string): string | null => {
-		if (!place) return null;
-		const geo = places[place];
-		if (geo?.country) return normalizeCountry(geo.country);
-		return countryFromString(place);
-	};
-}
+import { countryOfPlace, escapeHtml, lifespanLabel, shortPlace } from '../util';
 
 interface Crosser {
 	id: string;
@@ -143,10 +96,10 @@ export function createStatsView(ctx: AppContext): ViewController {
 		: 0;
 	const birthYears = people.map((p) => p.birthYear).filter((y): y is number => !!y);
 	const earliest = birthYears.length ? Math.min(...birthYears) : 0;
-	const generations = Math.max(...people.map((p) => p.generation ?? 0)) + 1;
+	const generations = Math.max(0, ...people.map((p) => p.generation ?? 0)) + 1;
 
 	// Countries.
-	const countryOf = makeCountryOf(data.places);
+	const countryOf = (place?: string): string | null => countryOfPlace(data, place);
 	const countryCounts = tally(people.map((p) => countryOf(p.birth?.place)).filter(Boolean) as string[]);
 	const countriesSpanned = Object.keys(countryCounts).length;
 
@@ -171,7 +124,6 @@ export function createStatsView(ctx: AppContext): ViewController {
 	const longest = [...withAge].sort((a, b) => (b.ageAtDeath ?? 0) - (a.ageAtDeath ?? 0)).slice(0, 1)[0];
 	const mostChildren = [...people].sort((a, b) => b.childIds.length - a.childIds.length)[0];
 	const earliestPerson = [...people].filter((p) => p.birthYear).sort((a, b) => (a.birthYear ?? 0) - (b.birthYear ?? 0))[0];
-	const oldestImmigrantOriginCountries = countryCounts;
 
 	// Parent's age at a child's birth (any child), from trusted birth years.
 	const parentAges = parentChildAges(people, data.personById);
@@ -237,7 +189,7 @@ export function createStatsView(ctx: AppContext): ViewController {
 			${kpi(String(people.length), 'People in the tree')}
 			${kpi(String(generations), 'Generations', `back to ${earliest || '?'}`)}
 			${kpi(`${avgAge}`, 'Average lifespan', `from ${withAge.length} known lives`)}
-			${kpi(String(countriesSpanned), 'Countries of origin', Object.keys(oldestImmigrantOriginCountries).slice(0, 3).join(', '))}
+			${kpi(String(countriesSpanned), 'Countries of birth', Object.entries(countryCounts).sort((a, b) => b[1] - a[1]).map(([c]) => c).join(', '))}
 			${kpi(longest?.ageAtDeath ? `${longest.ageAtDeath}` : '—', 'Longest life', longest ? longest.name : '')}
 			${kpi(String(peopleWithOcc), 'With a known trade', topOccupation ? `${topOccupation[0].toLowerCase()} most common` : '')}
 			${kpi(`${avgParentAge}`, 'Avg. age at parenthood', `fathers ${avgFather} \u00b7 mothers ${avgMother}`)}
@@ -255,13 +207,13 @@ export function createStatsView(ctx: AppContext): ViewController {
 			<div class="chart-card wide">
 				<h3>Lifespans Over the Centuries</h3>
 				<p class="chart-sub">Each half-century's full spread of age at death — the box spans the middle 50% (Q1–Q3), the line inside is the median, the whiskers reach the youngest and oldest, and the dotted gold line tracks the mean as life grew longer. <span class="chart-hint">Hover a column for the min, max, median and mean.</span></p>
-				${distChart(lifeDist, { unit: ' yrs' })}
+				${distChart(lifeDist, { unit: ' yrs', label: 'Age at death by half-century of birth' })}
 			</div>
 
 			<div class="chart-card wide">
 				<h3>The Age of Becoming a Parent</h3>
 				<p class="chart-sub">The spread of how old each parent was at a child's birth (${parentAges.length} parent\u2013child pairs), grouped by the child's half-century — box is the middle 50%, the line inside is the median, whiskers reach the youngest and oldest, and the dotted gold line tracks the mean. Note: the "child" here is the descendant who continues our line in this tree \u2014 not necessarily the parent's firstborn. <span class="chart-hint">Hover a column for the min, max, median and mean.</span></p>
-				${distChart(parentAgeDist, { unit: ' yrs' })}
+				${distChart(parentAgeDist, { unit: ' yrs', label: 'Parent age at a child\u2019s birth by half-century' })}
 			</div>
 
 			<div class="chart-card">
@@ -495,10 +447,10 @@ function tally(items: string[]): Record<string, number> {
 
 // Light canonicalization so historical / bilingual occupation strings collapse into common trades.
 const OCCUPATION_RULES: [RegExp, string][] = [
-	[/farmhand|farm ?servant|farm ?hand|farm laborer/i, 'Farmhand'],
+	[/farmhand|farm ?servant|farm ?hand|farm laborer|boerenknecht|dienstknecht/i, 'Farmhand'],
 	[/farmer|^boer$|colona|colon\b|husbandman|meiermann|vollmeier|hoferb|meier /i, 'Farmer'],
 	[/day ?labou?rer|^labou?rer$|workman|arbeider/i, 'Laborer'],
-	[/pastor|minister|missionary|reverend|predikant|clergy/i, 'Lutheran pastor / minister'],
+	[/pastor|minister|missionary|reverend|predikant|clergy/i, 'Pastor / minister'],
 	[/housewife|hausfrau|homemaker/i, 'Housewife / homemaker'],
 	[/domestic servant|housekeeper|housemaid|^maid$|dienst/i, 'Domestic servant'],
 	[/nurse/i, 'Nurse'],
@@ -756,7 +708,7 @@ function crossCountryCount(
 }
 
 /** Box-and-whisker distribution chart over time: min/max whiskers, IQR box, median, mean trend. */
-function distChart(points: DistPoint[], opts: { unit?: string } = {}): string {
+function distChart(points: DistPoint[], opts: { unit?: string; label?: string } = {}): string {
 	if (points.length < 2) return '<p class="chart-empty">Not enough data to chart.</p>';
 	const unit = opts.unit ?? '';
 	const W = 1000;
@@ -844,7 +796,7 @@ function distChart(points: DistPoint[], opts: { unit?: string } = {}): string {
 		.join('');
 
 	return (
-		`<svg class="trend dist" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lifespan distribution over time">` +
+		`<svg class="trend dist" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeHtml(opts.label ?? 'Distribution over time')}">` +
 		grid +
 		`<path class="dist-mean-line" d="${meanLine}"/>` +
 		boxes +

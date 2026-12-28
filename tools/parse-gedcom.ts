@@ -97,6 +97,44 @@ function parseYear(date?: string): number | null {
 	return year >= 100 && year <= 2100 ? year : null;
 }
 
+const MONTHS: Record<string, number> = {
+	jan: 1, feb: 2, mar: 3, mrt: 3, mär: 3, apr: 4, may: 5, mei: 5, mai: 5, jun: 6, jul: 7,
+	aug: 8, sep: 9, oct: 10, okt: 10, nov: 11, dec: 12, dez: 12,
+};
+
+/**
+ * Parse an exact calendar date from the many free-text shapes Ancestry exports
+ * ("23 Jan 1919", "7Apr.1585", "23 December, 1834", "December 23, 1834"). Returns null
+ * for approximate/ranged dates (abt, bef, aft, bet…) and for ambiguous all-numeric dates.
+ */
+function parseExactDate(date?: string): { y: number; m: number; d: number } | null {
+	if (!date) return null;
+	if (/\b(abt|about|bef|before|aft|after|bet|between|cal|est|circa|ca|ungef|um|vor|nach|voor|na)\b\.?/i.test(date)) return null;
+	const month = (name: string): number | undefined => MONTHS[name.slice(0, 3).toLowerCase()];
+	let m = date.match(/^\s*(\d{1,2})\.?\s*([A-Za-zä]{3,})\.?,?\s*(\d{4})\s*$/);
+	if (m && month(m[2])) return { d: Number(m[1]), m: month(m[2])!, y: Number(m[3]) };
+	m = date.match(/^\s*([A-Za-zä]{3,})\.?\s+(\d{1,2}),?\s+(\d{4})\s*$/);
+	if (m && month(m[1])) return { d: Number(m[2]), m: month(m[1])!, y: Number(m[3]) };
+	return null;
+}
+
+/**
+ * Age at death in completed years. Uses the exact dates when both are known (so someone
+ * born in November and dying in March isn't credited an extra year); otherwise falls
+ * back to the difference in years, which can be off by one.
+ */
+function computeAge(birth?: LifeEvent, death?: LifeEvent): number | null {
+	if (birth?.year == null || death?.year == null) return null;
+	let age = death.year - birth.year;
+	const b = parseExactDate(birth.date);
+	const d = parseExactDate(death.date);
+	if (b && d && (d.m < b.m || (d.m === b.m && d.d < b.d))) age -= 1;
+	// Nobody in a pre-modern parish register verifiably lived past 110; a longer span
+	// almost always means two same-named people were merged. Treat it as unknown.
+	return age >= 0 && age <= MAX_PLAUSIBLE_AGE ? age : null;
+}
+const MAX_PLAUSIBLE_AGE = 110;
+
 function readEvent(node: GNode | undefined, type: LifeEvent['type']): LifeEvent | undefined {
 	if (!node) return undefined;
 	const dateNode = child(node, 'DATE');
@@ -295,20 +333,16 @@ function main(): void {
 
 	// Derived: age, events timeline, hash.
 	for (const p of people) {
-		if (p.birthYear != null && p.deathYear != null) {
-			const age = p.deathYear - p.birthYear;
-			p.ageAtDeath = age >= 0 && age <= 120 ? age : null;
-		}
-		const evs: LifeEvent[] = [];
-		if (p.birth) evs.push(p.birth);
-		evs.push(...p.residences);
+		p.ageAtDeath = computeAge(p.birth, p.death);
+		// Life timeline: birth always first, death always last; everything in between is
+		// ordered by year, with undated events keeping their GEDCOM order at the end.
+		const middle: LifeEvent[] = [...p.residences];
 		for (const fid of p.fams) {
 			const fam = familyById.get(fid);
-			if (fam?.marriage) evs.push(fam.marriage);
+			if (fam?.marriage) middle.push(fam.marriage);
 		}
-		if (p.death) evs.push(p.death);
-		evs.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
-		p.events = evs;
+		middle.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
+		p.events = [...(p.birth ? [p.birth] : []), ...middle, ...(p.death ? [p.death] : [])];
 		p.hash = contentHash(p);
 	}
 

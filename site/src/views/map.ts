@@ -1,4 +1,5 @@
 import mapboxgl from 'mapbox-gl';
+import 'mapbox-gl/dist/mapbox-gl.css';
 import type { Person } from '../../../shared/types';
 import type { AppContext, ViewController } from '../main';
 import type { BranchKey } from '../data';
@@ -6,7 +7,6 @@ import { BRANCHES } from '../data';
 import { branchColor, escapeHtml, firstPlacePoint, isVaguePlace, lifespanLabel, refinedVaguePlace, shortPlace } from '../util';
 
 const TOKEN = import.meta.env.VITE_MAPBOX_TOKEN as string | undefined;
-const ROOT_BIRTH = 1988;
 
 interface Anchor {
 	lng: number;
@@ -15,10 +15,10 @@ interface Anchor {
 }
 
 /** Estimated year for timeline ordering when an exact birth year is unknown. */
-function estYear(p: Person): number {
+function estYear(p: Person, rootBirth: number): number {
 	if (p.birthYear) return p.birthYear;
-	if (p.generation != null) return ROOT_BIRTH - p.generation * 30;
-	return ROOT_BIRTH;
+	if (p.generation != null) return rootBirth - p.generation * 30;
+	return rootBirth;
 }
 
 export function createMapView(ctx: AppContext): ViewController {
@@ -94,6 +94,7 @@ export function createMapView(ctx: AppContext): ViewController {
 	map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), 'bottom-right');
 	if (import.meta.env.DEV) (window as unknown as { __genMap: mapboxgl.Map }).__genMap = map;
 
+	const ROOT_BIRTH = data.root.birthYear ?? 1990;
 	const activeBranches = new Set<BranchKey>(['lourens', 'roorda', 'stuenkel', 'brueggemann', 'root']);
 	let sliderYear = 2000;
 
@@ -112,7 +113,7 @@ export function createMapView(ctx: AppContext): ViewController {
 		{ lng: number; lat: number; place: string; arrivals: Map<string, number> }
 	>();
 	for (const p of data.people) {
-		const est = estYear(p);
+		const est = estYear(p, ROOT_BIRTH);
 		for (const ev of p.events) {
 			if (!ev.place) continue;
 			const gp = data.places[ev.place];
@@ -187,7 +188,7 @@ export function createMapView(ctx: AppContext): ViewController {
 				properties: {
 					branch,
 					color: branchColor(branch),
-					year: estYear(child),
+					year: estYear(child, ROOT_BIRTH),
 					childId: child.id,
 					parentId,
 					from: parent.name,

@@ -12,6 +12,8 @@ import {
 	shortPlace,
 } from '../util';
 
+let panelKeyCleanup: (() => void) | undefined;
+
 export function openPersonPanel(data: AppData, id: string, ctx: AppContext): void {
 	const person = data.personById.get(id);
 	if (!person) return;
@@ -25,7 +27,16 @@ export function openPersonPanel(data: AppData, id: string, ctx: AppContext): voi
 	const close = (): void => {
 		panel.hidden = true;
 		scrim.hidden = true;
+		document.removeEventListener('keydown', onKey);
 	};
+	const onKey = (e: KeyboardEvent): void => {
+		if (e.key === 'Escape') close();
+	};
+	// Re-opening for another person replaces the panel, so drop any earlier listener first.
+	panelKeyCleanup?.();
+	document.addEventListener('keydown', onKey);
+	panelKeyCleanup = () => document.removeEventListener('keydown', onKey);
+	panel.scrollTop = 0;
 	panel.querySelector('.pp-close')?.addEventListener('click', close);
 	scrim.onclick = close;
 
@@ -59,7 +70,7 @@ function renderPanel(data: AppData, person: Person): string {
 	const facts: Array<[string, string]> = [];
 	if (person.sex !== 'U') facts.push(['Sex', person.sex === 'M' ? 'Male' : 'Female']);
 	if (person.generation != null && person.directLine) {
-		facts.push(['Generation', person.generation === 0 ? 'You' : `${person.generation} back`]);
+		facts.push(['Generation', person.generation === 0 ? 'Root of this tree' : `${person.generation} back`]);
 	}
 	if (ageLabel(person)) facts.push(['Lifespan', ageLabel(person)!]);
 	facts.push(['Lineage', BRANCHES[branch].label]);

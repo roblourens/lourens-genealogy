@@ -15,9 +15,12 @@ const NAME_MAX_W = CARD_W - NAME_PAD_L - 12; // usable width for the name text
 // being laid out in the DOM yet). Font must match the .node-name CSS.
 const nameMeasureCanvas = document.createElement('canvas');
 const nameMeasureCtx = nameMeasureCanvas.getContext('2d')!;
-nameMeasureCtx.font = "600 13px 'Fraunces', Georgia, 'Times New Roman', serif";
+// Use the active theme's serif stack (the same one .node-name resolves to). Themes differ a
+// little in width and web fonts may still be loading, so pad the measurement slightly.
+const themeSerif = getComputedStyle(document.documentElement).getPropertyValue('--serif').trim();
+nameMeasureCtx.font = `600 13px ${themeSerif || "Georgia, 'Times New Roman', serif"}`;
 function nameWidth(s: string): number {
-	return nameMeasureCtx.measureText(s).width;
+	return nameMeasureCtx.measureText(s).width * 1.06;
 }
 
 export function createTreeView(ctx: AppContext): ViewController & { focus(id: string): void } {
@@ -25,7 +28,7 @@ export function createTreeView(ctx: AppContext): ViewController & { focus(id: st
 	const el = document.createElement('div');
 	el.className = 'tree-view';
 	el.innerHTML = `
-		<div class="view-intro-pill">Ancestor pedigree from you back to the 1400s. Drag to pan, scroll to zoom, click anyone for their story.</div>
+		<div class="view-intro-pill">Ancestor pedigree from the present day back to the 1400s. Drag to pan, scroll to zoom, click anyone for their story.</div>
 		<div class="legend panel-card is-collapsed" id="tree-legend"></div>
 		<div class="controls bottom-left">
 			<button class="ctrl-btn" data-z="in" title="Zoom in">+</button>

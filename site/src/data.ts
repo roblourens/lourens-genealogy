@@ -11,6 +11,7 @@ import type {
 	ImagesData,
 	ResearchImage,
 } from '../../shared/types';
+import { normalizeCountry } from './util';
 
 export type BranchKey = 'lourens' | 'roorda' | 'stuenkel' | 'brueggemann' | 'root';
 
@@ -108,14 +109,22 @@ export async function loadAppData(): Promise<AppData> {
 	const personById = new Map(tree.people.map((p) => [p.id, p]));
 	const familyById = new Map(tree.families.map((f) => [f.id, f]));
 	const branchOf = computeBranches(tree, personById);
-	const root = personById.get(tree.rootId)!;
+	const root = personById.get(tree.rootId);
+	if (!root) throw new Error('tree.json has no root person — re-run `npm run parse`.');
+
+	// Geocoder countries arrive in mixed languages; canonicalize once so every
+	// same-country comparison downstream (map anchoring, stats, history) agrees.
+	const places = placesData.places;
+	for (const pt of Object.values(places)) {
+		if (pt.country) pt.country = normalizeCountry(pt.country);
+	}
 
 	return {
 		tree,
 		people: tree.people,
 		personById,
 		familyById,
-		places: placesData.places,
+		places,
 		enrichmentById: enrichment.entries,
 		connections: connectionsData.connections,
 		imagesById: imagesData.images,

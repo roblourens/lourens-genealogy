@@ -24,7 +24,7 @@
   {
     "personId": "I272780753962",
     "personName": "Edmund Henry Stuenkel Sr",
-    "bio": "Edmund Henry Stuenkel Sr. was born in Sterling, Nebraska, and spent his later life in Washington County, Kansas. His Find A Grave memorial places his burial in Washington Cemetery, Washington County, Kansas, tying this branch to the north-central Kansas Lutheran/German-settler community.",
+    "bio": "Edmund Henry Stuenkel Sr. was born in Sterling, Nebraska, and spent his later life in Washington County, Kansas. According to his Find A Grave memorial, he is buried in Washington Cemetery, Washington County, Kansas.",
     "records": [
       "Find A Grave memorial #98758297 for Edmund Henry Stuenkel Sr.",
       "FamilySearch Ancestors profile LR32-964 for Christine M. Stuenkel, naming Edmund and siblings in August and Christine's family."
@@ -46,7 +46,7 @@
   {
     "personId": "I272780753948",
     "personName": "Bertha A Gabbert",
-    "bio": "Bertha A. Gabbert married Edmund H. Stuenkel and is recorded in the Palmer, Washington County, Kansas area. Her burial is recorded at Saint Johns Lutheran Cemetery in Palmer, reflecting the family’s continued connection to German Lutheran communities in Kansas.",
+    "bio": "Bertha A. Gabbert married Edmund H. Stuenkel and is recorded in the Palmer, Washington County, Kansas area. Her Find A Grave memorial records her burial at Saint Johns Lutheran Cemetery in Palmer, reflecting the family’s continued connection to German Lutheran communities in Kansas.",
     "records": [
       "Find A Grave memorial #98329539 for Bertha A. Gabbert Stuenkel."
     ],
@@ -63,14 +63,15 @@
   {
     "personId": "I272780754322",
     "personName": "Dietrich Louis August Stuenkel",
-    "bio": "Dietrich Louis August Stuenkel appears in later records as August Louis “Gus” Stuenkel of Linn, Washington County, Kansas. A genealogy summary says he died suddenly at the family home in Linn and was a well-known local figure.",
+    "bio": "Dietrich Louis August Stuenkel appears in later records as August Louis “Gus” Stuenkel of Linn, Washington County, Kansas. The Frerking Family History and WikiTree name him as a son of Heinrich F. Stuenkel (1820–1880) and Louise Scharnhorst (the family tree currently lists his father as Heinrich Dietrich Stuenkel, 1808–1876, who was a different brother); he married his first cousin Christine Stuenkel in 1878 at Concordia, Lafayette County, Missouri. His birth year varies by source: the family tree has 29 November 1856, the Zion Lutheran cemetery transcription at Linn has 1857, and the Frerking Family History has 29 November 1859. According to an obituary summary on his Find A Grave memorial, he died suddenly at the family home in Linn and was a well-known local figure.",
     "funFacts": [
       "He and Christine M. Stuenkel were reported to have at least 6 sons and 3 daughters.",
-      "An obituary summary says that on the evening he died, he had been helping Emil Schwerdtfeger wire a recently remodeled property."
+      "The obituary summary on his Find A Grave memorial says that on the evening he died, he had been helping Emil Schwerdtfeger wire a recently remodeled property."
     ],
     "records": [
-      "Find A Grave memorial #113231341 for August Louis Stuenkel.",
-      "Find A Grave memorial/obituary summary describing August L. Stuenkel's sudden death after an evening of wiring work."
+      "Find A Grave memorial #113231341 for August Louis Stuenkel, with an obituary summary describing his sudden death after an evening of wiring work.",
+      "Zion Lutheran Church Cemetery (Linn, Kansas) transcription listing August L. Stuenkel, born 1857, died 5 December 1930.",
+      "Frerking Family History entry for Christine Stuenkel, naming her husband August as a son of Heinrich F. Stuenkel and Louise Scharnhorst."
     ],
     "citations": [
       {
@@ -80,20 +81,34 @@
       {
         "label": "FamilySearch Ancestors: Christine M. Stuenkel",
         "url": "https://ancestors.familysearch.org/en/LR32-964/christine-m-stuenkel-1860-1938"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 16: Christine Stuenkel and August Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/16"
+      },
+      {
+        "label": "WikiTree: Heinrich F. Stuenkel (1820–1880)",
+        "url": "https://www.wikitree.com/wiki/Stuenkel-51"
+      },
+      {
+        "label": "Genealogy Trails: Zion Lutheran Church Cemetery, Linn, Kansas (M–Z transcription)",
+        "url": "http://genealogytrails.com/kan/washington/zionlutherancemeterymz.html"
       }
     ]
   },
   {
     "personId": "I272780754337",
     "personName": "Maria Dorothea Christine Stuenkel",
-    "bio": "Maria Dorothea Christine Stuenkel appears in FamilySearch/Find A Grave-indexed material as Christine M. Stuenkel. Those records identify her parents as Friedrich Heinrich Konrad Stuenkel and Sophie Charlotte Frerking, and say she married August L. Stuenkel on 25 July 1878 in Lafayette County, Missouri.",
+    "bio": "Maria Dorothea Christine Stuenkel appears in FamilySearch/Find A Grave-indexed material as Christine M. Stuenkel. Those records identify her parents as Friedrich Heinrich Konrad Stuenkel and Sophie Charlotte Frerking, and say she married August L. Stuenkel on 25 July 1878 in Lafayette County, Missouri; the Frerking Family History likewise names her as a daughter of “Fritz” Stuenkel and Charlotte Frerking and places the 1878 marriage at Concordia. The family tree currently lists her father as Heinrich Dietrich “Henry” Stuenkel (1808–1876), but the records show he was Friedrich Heinrich Konrad “Fritz” Stuenkel (1818–1874). Her husband August was her first cousin: their fathers, Fritz and Heinrich F. Stuenkel, were brothers from Metel.",
     "funFacts": [
       "The FamilySearch summary reports that Christine and August L. Stuenkel had at least 6 sons and 3 daughters.",
       "FamilySearch's child list shows the family preserving German names while also using American nicknames such as Frederick “Fritz” Stuenkel."
     ],
     "records": [
       "FamilySearch ancestor profile LR32-964.",
-      "Find A Grave memorial #113231470 for Christine M. Stuenkel."
+      "Find A Grave memorial #113231470 for Christine M. Stuenkel.",
+      "Frerking Family History entries for Sophie Charlotte Frerking and for Marie Dorothea “Christine” Stuenkel.",
+      "Zion Lutheran Church Cemetery (Linn, Kansas) transcription listing Marie Dorothea Christine Stuenkel, 26 December 1860 – 7 April 1938."
     ],
     "citations": [
       {
@@ -103,6 +118,18 @@
       {
         "label": "Find A Grave: Christine M. Stuenkel",
         "url": "https://www.findagrave.com/memorial/113231470/christine-m-stuenkel"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 6: Charlotte Frerking and Fritz Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/6"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 16: Christine Stuenkel and August Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/16"
+      },
+      {
+        "label": "Genealogy Trails: Zion Lutheran Church Cemetery, Linn, Kansas (M–Z transcription)",
+        "url": "http://genealogytrails.com/kan/washington/zionlutherancemeterymz.html"
       }
     ]
   },
@@ -112,15 +139,16 @@
     "occupations": [
       "Farmer"
     ],
-    "bio": "Heinrich Emil “Henry” Gabbert was a German-born settler who lived in Linn, Washington County, Kansas. Search-indexed cemetery and genealogy records identify him as a farmer, husband of Caroline Schmidt, and father of several children including Bertha A. Stuenkel.",
+    "bio": "Heinrich Emil “Henry” Gabbert was a German-born settler who lived in Linn, Washington County, Kansas. Search-indexed genealogy summaries describe him as a farmer (no census or other primary record of his occupation was confirmed), husband of Caroline Schmidt, and father of several children including Bertha A. Stuenkel.",
     "funFacts": [
-      "Find A Grave places him in Zion Lutheran Cemetery at Linn, Kansas; search snippets report a death-date discrepancy of 21 July 1917 versus the roster’s 23 July 1917.",
-      "Search-indexed cemetery and genealogy summaries say Henry and Caroline married in 1876, anchoring Bertha Gabbert's family in Linn before Bertha's 1881 birth."
+      "Find A Grave places him in Zion Lutheran Cemetery at Linn, Kansas; the cemetery transcription gives his dates as 20 April 1849 – 21 July 1917, whereas the family tree has his death on 23 July 1917.",
+      "Indexed family summaries give an 1876 marriage to Caroline Schmidt (place not confirmed); their first known child was born in 1878."
     ],
     "immigration": "Born in Prussia/Germany and settled in Washington County, Kansas; no ship or arrival year was confirmed in the sources found.",
     "records": [
       "Find A Grave memorial #113812084 for Heinrich Emil “Henry” Gabbert.",
-      "Find A Grave/MyHeritage-indexed summary for Heinrich Emil Gabbert reporting his 1876 marriage to Caroline Schmidt."
+      "Find A Grave/MyHeritage-indexed summary for Heinrich Emil Gabbert reporting his 1876 marriage to Caroline Schmidt.",
+      "Zion Lutheran Church Cemetery (Linn, Kansas) transcription listing Heinrich Emil “Henry” Gabbert, 20 April 1849 – 21 July 1917."
     ],
     "citations": [
       {
@@ -128,8 +156,8 @@
         "url": "https://www.findagrave.com/memorial/113812084/heinrich_emil-gabbert"
       },
       {
-        "label": "Gabbert surname page on WikiTree",
-        "url": "https://www.wikitree.com/genealogy/GABBERT"
+        "label": "Genealogy Trails: Zion Lutheran Church Cemetery, Linn, Kansas (A–L transcription)",
+        "url": "http://genealogytrails.com/kan/washington/zionlutherancemeteryal.html"
       }
     ]
   },
@@ -138,30 +166,50 @@
     "personName": "Caroline Schmidt",
     "bio": "Caroline Schmidt was the wife of Heinrich Emil “Henry” Gabbert in the German Lutheran community around Linn, Washington County, Kansas. Find A Grave-indexed records place her burial with the Gabbert family at Zion Lutheran Cemetery in Linn.",
     "funFacts": [
-      "The Gabbert family search result names children including Bertha A. Stuenkel, Emilie O. Timme, Heinrich Henry Peter T. Gabbert, and Emil William Gabbert.",
-      "Find A Grave gives her full birth date as 11 December 1848, narrowing the roster's month-only December 1848 birth entry."
+      "The family links on her Find A Grave memorial name children including Bertha A. Stuenkel, Emilie O. Timme, Henry Peter Gabbert, and Emil William Gabbert.",
+      "Find A Grave and the Zion Lutheran cemetery transcription give her full birth date as 11 December 1848, narrowing the family tree's month-only December 1848 birth entry."
     ],
     "records": [
-      "Find A Grave memorial #113812127 for Caroline Gabbert."
+      "Find A Grave memorial #113812127 for Caroline Gabbert.",
+      "Zion Lutheran Church Cemetery (Linn, Kansas) transcription listing Caroline Gabbert, 11 December 1848 – 26 January 1925."
     ],
     "citations": [
       {
         "label": "Find A Grave: Caroline Gabbert",
         "url": "https://www.findagrave.com/memorial/113812127/caroline-gabbert"
+      },
+      {
+        "label": "Genealogy Trails: Zion Lutheran Church Cemetery, Linn, Kansas (A–L transcription)",
+        "url": "http://genealogytrails.com/kan/washington/zionlutherancemeteryal.html"
       }
     ]
   },
   {
     "personId": "I272780754421",
     "personName": "Heinrich Dietrich \"Henry\" Stuenkel",
-    "bio": "A search-indexed Find A Grave memorial matches Heinrich Dietrich Stuenkel with the 1808-1876 dates in the roster and a Lafayette County, Missouri connection. Because the roster has an apparent duplicate for the same name and dates, this same cautious record note is attached to both IDs.",
+    "bio": "Caution: the family tree records this ancestor under the wrong name and dates. The records show that the husband of Louise Scharnhorst and father of August L. Stuenkel was Heinrich F. Stuenkel, born 14 February 1820 at Metel, Hannover, who died 14 June 1880 at Concordia, Lafayette County, Missouri. The name and dates in the tree (Heinrich Dietrich Stuenkel, 13 May 1808 – 5 December 1876) belong to a different man, an older brother who married Rebecka Pauling in 1844 and is buried in Zoar Methodist Cemetery at Concordia. Heinrich F. Stuenkel was one of several sons of Johann Ludwig Stuenkel of Metel who settled near Concordia. He married Louise Scharnhorst; their children included August L. Stuenkel (1857–1930). According to WikiTree, he is buried in Saint Pauls Lutheran Cemetery, Concordia (Find a Grave memorial 23357723).",
     "records": [
-      "Find A Grave memorial #27728629 for Heinrich Dietrich Stuenkel."
+      "WikiTree profile Stuenkel-51 for Heinrich F. Stuenkel (1820–1880), father of August L. Stuenkel.",
+      "Find A Grave memorial #23357723 for Heinrich Stuenkel, Saint Pauls Lutheran Cemetery, Concordia, cited by WikiTree.",
+      "Frerking Family History entry naming August Stuenkel as “son of Heinrich F. Stuenkel and Louise nee Scharnhorst”.",
+      "Zoar Methodist Cemetery inscriptions (Lafayette County tombstone inscriptions, vol. 7) showing Henry D. Stuenkel as the husband of Rebecka Pauling, married 1 January 1844."
     ],
     "citations": [
       {
-        "label": "Find A Grave: Heinrich Dietrich Stuenkel",
-        "url": "https://www.findagrave.com/memorial/27728629/heinrich_dietrich-stuenkel"
+        "label": "WikiTree: Heinrich F. Stuenkel (1820–1880)",
+        "url": "https://www.wikitree.com/wiki/Stuenkel-51"
+      },
+      {
+        "label": "Find A Grave: Heinrich Stuenkel (1820–1880), Saint Pauls Lutheran Cemetery",
+        "url": "https://www.findagrave.com/memorial/23357723/heinrich-stuenkel"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 16: Christine Stuenkel and August Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/16"
+      },
+      {
+        "label": "MOGenWeb: Lafayette County tombstone inscriptions, vol. 7 (Zoar Methodist Cemetery)",
+        "url": "https://www.mogenweb.org/lafayette/cemetery_tombstone_inscriptions_vol_07.pdf"
       },
       {
         "label": "Wikipedia: Lafayette County, Missouri",
@@ -175,14 +223,30 @@
   {
     "personId": "I272780754467",
     "personName": "Heinrich Dietrich \"Henry\" Stuenkel",
-    "bio": "A search-indexed Find A Grave memorial matches Heinrich Dietrich Stuenkel with the 1808-1876 dates in the roster and a Lafayette County, Missouri connection. Because the roster has an apparent duplicate for the same name and dates, this same cautious record note is attached to both IDs.",
+    "bio": "Caution: the family tree records this ancestor under the wrong name and dates. The records show that the husband of Sophie Charlotte Frerking and father of Maria Dorothea Christine Stuenkel was Friedrich Heinrich Konrad “Fritz” Stuenkel, born 26 April 1818 at Metel, Hannover, who died 19 April 1874 at Concordia, Lafayette County, Missouri. The name and dates in the tree (Heinrich Dietrich Stuenkel, 13 May 1808 – 5 December 1876) belong to a different man, an older brother who married Rebecka Pauling in 1844 and is buried in Zoar Methodist Cemetery at Concordia. Fritz Stuenkel, a son of Johann Ludwig Stuenkel of Metel, married Sophie Charlotte Frerking in 1846. The 1850 census shows him as “Frederic Stuenkle”, age 32, in District 46, Lafayette County, Missouri, with Charlotte, two children and his mother-in-law. According to WikiTree, he is buried in Saint Pauls Lutheran Cemetery, Concordia (Find a Grave memorial 35135650).",
     "records": [
-      "Find A Grave memorial #27728629 for Heinrich Dietrich Stuenkel."
+      "WikiTree profile Stuenkel-32 for Friedrich Heinrich Konrad Stuenkel (1818–1874).",
+      "1850 U.S. census household of Frederic and Charlotte Stuenkle, District 46, Lafayette County, Missouri, cited on WikiTree.",
+      "Frerking Family History entry for Sophie Charlotte Frerking, giving her 1846 marriage at Concordia to Heinrich Konrad “Fritz” Stuenkel, born 26 April 1818 at Metel.",
+      "Find A Grave memorial #35135650, cited by WikiTree.",
+      "Zoar Methodist Cemetery inscriptions (Lafayette County tombstone inscriptions, vol. 7) showing Henry D. Stuenkel as the husband of Rebecka Pauling, married 1 January 1844."
     ],
     "citations": [
       {
-        "label": "Find A Grave: Heinrich Dietrich Stuenkel",
-        "url": "https://www.findagrave.com/memorial/27728629/heinrich_dietrich-stuenkel"
+        "label": "WikiTree: Friedrich Heinrich Konrad Stuenkel (1818–1874)",
+        "url": "https://www.wikitree.com/wiki/Stuenkel-32"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 6: Charlotte Frerking and Fritz Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/6"
+      },
+      {
+        "label": "WikiTree: Dorothea Maria Sprengel Frerking (1850 census household)",
+        "url": "https://www.wikitree.com/wiki/Sprengel-14"
+      },
+      {
+        "label": "MOGenWeb: Lafayette County tombstone inscriptions, vol. 7 (Zoar Methodist Cemetery)",
+        "url": "https://www.mogenweb.org/lafayette/cemetery_tombstone_inscriptions_vol_07.pdf"
       },
       {
         "label": "Wikipedia: Lafayette County, Missouri",
@@ -196,7 +260,7 @@
   {
     "personId": "I272780754448",
     "personName": "Sophia Louise Elizabeth Scharnhorst",
-    "bio": "WikiTree lists Louisa Elizabeth Scharnhorst Stuenkel as a daughter of Louis Scharnhorst and Louise Gasdorff. The same profile records her death in 1869 and burial in Saint Pauls Lutheran Cemetery, Concordia, Lafayette County, Missouri.",
+    "bio": "WikiTree lists Louisa Elizabeth Scharnhorst Stuenkel as a daughter of Louis Scharnhorst and Louise Gasdorff, born in 1827 in Germany (the family tree currently gives her birthplace as Schwaigern in Württemberg, which WikiTree does not support). The same profile records her death in 1869 and burial in Saint Pauls Lutheran Cemetery, Concordia, Lafayette County, Missouri. Her husband was Heinrich F. Stuenkel (1820–1880); the family tree currently records him under the name and dates of his older brother Heinrich Dietrich Stuenkel (1808–1876).",
     "records": [
       "WikiTree profile Scharnhorst-117.",
       "Find A Grave memorial #35135471, cited by WikiTree."
@@ -205,6 +269,10 @@
       {
         "label": "WikiTree: Louisa Elizabeth Scharnhorst Stuenkel",
         "url": "https://www.wikitree.com/wiki/Scharnhorst-117"
+      },
+      {
+        "label": "WikiTree: Heinrich F. Stuenkel (1820–1880)",
+        "url": "https://www.wikitree.com/wiki/Stuenkel-51"
       },
       {
         "label": "Wikipedia: Concordia, Missouri",
@@ -218,17 +286,22 @@
   {
     "personId": "I272780754477",
     "personName": "Sophie Charlotte Frerking",
-    "bio": "Sophie Charlotte Frerking appears in her mother Dorothea Sprengel Frerking’s 1850 census discussion as Charlotte Stuenkle, age 27, born in Germany. She was living in District 46, Lafayette County, Missouri with husband Frederic Stuenkle, two Missouri-born children, and her mother Mary/Dorothea Frerking on the Stuenkel farm.",
+    "bio": "Sophie Charlotte Frerking appears in her mother Dorothea Sprengel Frerking’s 1850 census discussion as Charlotte Stuenkle, age 27, born in Germany. She was living in District 46, Lafayette County, Missouri with husband Frederic Stuenkle, two Missouri-born children, and her mother Mary/Dorothea Frerking on the Stuenkel farm. Her husband was Friedrich Heinrich Konrad “Fritz” Stuenkel (1818–1874), whom she married in 1846; the family tree currently records him under the name and dates of his older brother Heinrich Dietrich Stuenkel (1808–1876).",
     "immigration": "Her widowed mother Dorothea emigrated to America with her children in 1845 aboard the ship General Washington from Bremen to New Orleans; Sophie Charlotte is documented in Missouri by the 1850 census.",
     "records": [
       "1850 U.S. census entry cited on WikiTree for Frederic and Charlotte Stinkle/Stuenkle in Lafayette County, Missouri.",
       "Frerking family immigration record via the ship General Washington, cited on WikiTree.",
+      "Frerking Family History entry for Sophie “Charlotte” Frerking and her 1846 marriage to Heinrich Konrad “Fritz” Stuenkel.",
       "Esperke village history and chapel context for Sophie Charlotte Frerking's birthplace."
     ],
     "citations": [
       {
         "label": "WikiTree: Dorothea Maria Sprengel Frerking",
         "url": "https://www.wikitree.com/wiki/Sprengel-14"
+      },
+      {
+        "label": "Frerking Family History (Runge/Frerking), p. 6: Charlotte Frerking and Fritz Stuenkel family",
+        "url": "https://www.yumpu.com/en/document/view/28392947/frerking-family-history-hay-genealogy/6"
       },
       {
         "label": "Wikipedia (de): Esperke",
@@ -264,7 +337,7 @@
   {
     "personId": "I272780754558",
     "personName": "Dorothee Marie \"Doretha\" Sprengel",
-    "bio": "Dorothea Maria Sprengel was baptized in Esperke in April 1792 and married Johann Dietrich Frerking there in 1811. After Johann’s death, she emigrated with her children to America and was living in Lafayette County, Missouri by the 1850 census, in the household of daughter Sophie Charlotte and son-in-law Frederic Stuenkle. She died in 1868 and was buried in Saint Pauls Lutheran Cemetery in Concordia.",
+    "bio": "Dorothea Maria Sprengel was born on 9 April 1792 and baptized in Esperke on 13 April 1792 (the family tree currently gives 13 April as her birth date), and married Johann Dietrich Frerking there in 1811. After Johann’s death, she emigrated with her children to America and was living in Lafayette County, Missouri by the 1850 census, in the household of daughter Sophie Charlotte and son-in-law Frederic Stuenkle. She died on 7 August 1868 (the family tree currently lists 7 July 1868) and was buried in Saint Pauls Lutheran Cemetery in Concordia.",
     "immigration": "Dorothea emigrated in 1845 aboard the ship General Washington, departing Bremen and arriving at New Orleans on 24 November 1845.",
     "records": [
       "FamilySearch passenger-list record QKNP-MJZR cited by WikiTree.",
@@ -275,6 +348,10 @@
       {
         "label": "WikiTree: Dorothea Maria Sprengel Frerking",
         "url": "https://www.wikitree.com/wiki/Sprengel-14"
+      },
+      {
+        "label": "Frerking.net: Anna Margareta Raben family page (daughter Dorothee Marie Sprengel, d. 7 Aug 1868)",
+        "url": "https://www.frerking.net/geneology/getperson.php?personID=I500043&tree=tree1"
       }
     ],
     "funFacts": [
@@ -328,15 +405,15 @@
   {
     "personId": "I272780754564",
     "personName": "Johann Frederick Ludwig Stuenkel",
-    "bio": "WikiTree’s Stuenkel surname page lists Johann Ludwig Stuenkel with a 5 March 1776 birth in Metel, Neustadt, Hanover, and an 18 April 1853 death in the Neustadt/Hannover area. The same surname page places him immediately among the Metel-to-Missouri Stuenkel profiles, including Fredrich Heinrich Konrad Stuenkel and Conrad Dietrich Friedrich Stuenkel.",
+    "bio": "WikiTree’s profile for Johann Ludwig Stuenkel gives a 5 March 1776 birth in Metel, Neustadt, Hanover, and an 18 April 1853 death at Metel. The profile lists among his children the Metel-to-Missouri Stuenkels, including Friedrich Heinrich Konrad Stuenkel and Conrad Dietrich Friedrich Stuenkel.",
     "records": [
-      "WikiTree Stuenkel surname index entry for Johann Ludwig Stuenkel (profile Stuenkel-50).",
+      "WikiTree profile Stuenkel-50 for Johann Ludwig Stuenkel.",
       "Search-indexed Ancestry profile for Johann Friedrick Ludwig Stuenkel, Margarete Katharina Dorothea Mahler, and their children."
     ],
     "citations": [
       {
-        "label": "WikiTree Stuenkel surname page",
-        "url": "https://www.wikitree.com/genealogy/STUENKEL"
+        "label": "WikiTree: Johann Ludwig Stuenkel",
+        "url": "https://www.wikitree.com/wiki/Stuenkel-50"
       },
       {
         "label": "Ancestry index: Johann Friedrick Ludwig Stuenkel",
@@ -344,15 +421,15 @@
       }
     ],
     "funFacts": [
-      "Search-indexed genealogy records report that he and Margarete Katharina Dorothea Mahler had at least nine children, making the Metel Stuenkels a large sibling network before later Missouri migration."
+      "A search-indexed Ancestry profile reports that he and Margarete Katharina Dorothea Mahler had at least nine children; WikiTree names six who went to Missouri, making the Metel Stuenkels a large sibling network before the later migration."
     ]
   },
   {
     "personId": "I272780755805",
     "personName": "Margaret Katherine Dorothea \"Mary\" Mahler",
-    "bio": "Search-indexed genealogy material identifies Margaret Katherine Dorothea Mahler as the wife of Johann Friedrick Ludwig Stuenkel and mother of a large Metel-area Stuenkel family; the public indexes vary slightly from the roster by giving a 1783 birth and Brase/Basse-area wording, so the exact village/date should be checked against original church records.",
+    "bio": "Caution: the records suggest the parents the tree attaches to this person may be in error — the tree makes her a daughter of “Philipp Mahler \\ Muller” of the Roman Catholic Müller family of Flörsheim am Main, a link that no source found supports and that looks like a Müller/Mahler surname mix-up. Search-indexed genealogy material identifies Margaret Katherine Dorothea Mahler as the wife of Johann Friedrick Ludwig Stuenkel and mother of a large Metel-area Stuenkel family. Public indexes give a 13 September 1783 birth at Brase (a village near Mandelsloh), whereas the family tree has 1784 at Basse (the parish next to Metel); these are two different places, and the original church records should decide.",
     "funFacts": [
-      "Her Basse-area origin sits in an old Leine village landscape where Basse's church was founded around 1100 and the Reformation was ordered in 1543."
+      "If the family tree's Basse is right, her origin sits in an old Leine village landscape where Basse's church was founded around 1100 and the Reformation was ordered in 1543."
     ],
     "records": [
       "Search-indexed Ancestry profile for Margaret Katherine Dorothea Mahler and Johann Friedrick Ludwig Stuenkel.",
@@ -366,15 +443,23 @@
       {
         "label": "Wikipedia (de): Basse (Neustadt am Rübenberge)",
         "url": "https://de.wikipedia.org/wiki/Basse_(Neustadt_am_R%C3%BCbenberge)"
+      },
+      {
+        "label": "Wikipedia (de): Esperke (lists Brase under Mandelsloh and Basse under Otternhagen)",
+        "url": "https://de.wikipedia.org/wiki/Esperke"
+      },
+      {
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   },
   {
     "personId": "I272780755897",
     "personName": "Johann Heinrich Sprengel",
-    "bio": "Dorothea Maria Sprengel Frerking's WikiTree profile names Johann Heinrich Sprengel and Anna Margareta Raben as her parents, but it gives Johann Heinrich's birth year as 1754 rather than the roster's 1765, so his exact dates need original Esperke church-record confirmation.",
+    "bio": "Dorothea Maria Sprengel Frerking's WikiTree profile names Johann Heinrich Sprengel and Anna Margareta Raben as her parents, but it gives Johann Heinrich's birth year as 1754 rather than the family tree's 1765, so his exact dates need original Esperke church-record confirmation.",
     "funFacts": [
-      "This branch has a useful source conflict: public WikiTree links him to Dorothea but disagrees with the roster's birth year, a clue for future church-book checking rather than a fact to smooth over."
+      "This branch has a useful source conflict: public WikiTree links him to Dorothea but disagrees with the family tree's birth year, a clue for future church-book checking rather than a fact to smooth over."
     ],
     "records": [
       "WikiTree profile for Dorothea Maria Sprengel Frerking naming Johann Heinrich Sprengel as her father."
@@ -420,7 +505,7 @@
   {
     "personId": "I272780755919",
     "personName": "Johann Diederich Sprengel",
-    "bio": "Frerking.net gives a sparse but useful public listing for Johann Diederich Sprengel with 1726–1787 dates; no fuller open record was found during this pass.",
+    "bio": "Frerking.net gives a sparse but useful public listing for Johann Diederich Sprengel with 1726–1787 dates; no fuller open record was found.",
     "records": [
       "Frerking.net person page for Johann Diederich Sprengel."
     ],
@@ -456,7 +541,7 @@
   {
     "personId": "I272780761447",
     "personName": "Ilse Catharine BÜHRIG",
-    "bio": "A public OFB/Genealogy.net listing surfaces an Ilse Catharine Bühring in Groß Himstedt with a 12 January 1723 birth, close to but not identical with this GEDCOM person’s 1720 estimate. Because the date differs, this should be treated as a candidate Bührig/Bühring lead rather than a confirmed identity.",
+    "bio": "A public OFB/Genealogy.net listing surfaces an Ilse Catharine Bühring in Groß Himstedt with a 12 January 1723 birth, close to but not identical with the family tree’s 1720 estimate. Because the date differs, this should be treated as a candidate Bührig/Bühring lead rather than a confirmed identity.",
     "funFacts": [
       "Groß Himstedt is now part of Söhlde in Landkreis Hildesheim and lies near Berel, matching the broader geography of this branch."
     ],
@@ -519,7 +604,7 @@
   {
     "personId": "I272780763904",
     "personName": "J. Catrina Gerdrut Degener",
-    "bio": "A public Ancestry index for her son Johann Philipp von Gilten names J. Catrina Gerdrut Degener as Johann Philipp’s mother. No independent open record for her exact 1659-1709 dates was confirmed in this pass, so this entry relies on that secondary indexed family-tree connection and should be checked against Mandelsloh/Amedorf parish registers.",
+    "bio": "A public Ancestry index for her son Johann Philipp von Gilten names J. Catrina Gerdrut Degener as Johann Philipp’s mother. No independent open record for her exact 1659-1709 dates was confirmed, so this entry relies on that secondary indexed family-tree connection and should be checked against Mandelsloh/Amedorf parish registers.",
     "records": [
       "Ancestry public genealogy index for Johann Philipp von Gilten naming J. Catrina Gerdrut Degener as mother.",
       "Familiendatenbank Kirchspiel Mandelsloh for parish-record context and cautions."
@@ -557,9 +642,9 @@
   {
     "personId": "I272780763982",
     "personName": "Anna Maria Breckheimer",
-    "bio": "WikiTree and Geneal-Tree indexed material identify Anna Maria Katharina Breckheimer as born on 25 February 1677 in Flörsheim am Main and dying there on 3 December 1748. The same records place her as daughter of Christian Georg Breckheimer and Juliana Hart and wife of Johann Kaspar Müller, with a 3 May 1696 marriage in Flörsheim.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. WikiTree gives the birth of Anna Maria Katharina Breckheimer as 25 February 1677 in Flörsheim am Main; the Geneal-Tree transcription records her baptism at Flörsheim on 28 February 1677 and her death there on 3 December 1748. Geneal-Tree names her parents as Christian Georg Breckheimer and Juliane Hart and her husband as Johannes Caspar Müller, married 3 May 1696.",
     "funFacts": [
-      "The indexed family summaries list a large Müller household; one summary says Anna Maria and Johann Kaspar had thirteen children."
+      "WikiTree says she was the mother of thirteen children; the Geneal-Tree register transcription names nine, baptised 1697–1709."
     ],
     "records": [
       "WikiTree profile Breckheimer-6 for Anna Maria Katharina Breckheimer.",
@@ -573,13 +658,17 @@
       {
         "label": "Geneal-Tree: Anna Maria Breckheimer",
         "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I12530&tree=haraldthomas72"
+      },
+      {
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   },
   {
     "personId": "I272780763988",
     "personName": "Juliana Hart",
-    "bio": "Geneal-Tree and related indexed sources list Juliana Hart as born on 15 October 1645 in Flörsheim am Main and dying there on 16 September 1720. The same search-indexed material connects her as the wife of Christian Georg Breckheimer and mother of Anna Maria Breckheimer.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. Geneal-Tree and related indexed sources list Juliana Hart as born on 15 October 1645 in Flörsheim am Main and dying there on 16 September 1720. The same search-indexed material connects her as the wife of Christian Georg Breckheimer and mother of Anna Maria Breckheimer.",
     "records": [
       "Geneal-Tree entry for Juliane Hart of Flörsheim.",
       "Search-indexed Ancestry/Geneal-Tree material for the Hart-Breckheimer family."
@@ -592,13 +681,17 @@
       {
         "label": "datenpool.bvff.de: Juliane Hart",
         "url": "https://datenpool.bvff.de/tree/Baumann.ged/individual/I17848/Juliane-HART"
+      },
+      {
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   },
   {
     "personId": "I272780763996",
     "personName": "Christian Georg Breckheimer",
-    "bio": "Geneal-Tree and search-indexed Ancestry material identify Christian Georg Breckheimer as born about 1635 in Wicker/Flörsheim-area records and dying on 22 July 1696 in Flörsheim am Main. The indexed summaries connect him to wife Juliana Hart and daughter Anna Maria Katharina Breckheimer.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. Geneal-Tree and search-indexed Ancestry material identify Christian Georg Breckheimer as born about 1635 in Wicker/Flörsheim-area records and dying on 22 July 1696 in Flörsheim am Main. The indexed summaries connect him to wife Juliana Hart and daughter Anna Maria Katharina Breckheimer.",
     "records": [
       "Geneal-Tree entry for Christian Georg Breckheimer.",
       "Ancestry public genealogy index for Christian Georg Breckheimer."
@@ -611,6 +704,10 @@
       {
         "label": "Ancestry index: Christian Georg Breckheimer",
         "url": "https://www.ancestry.com/genealogy/records/christian-georg-breckheimer-24-12gnz6z"
+      },
+      {
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   },
@@ -620,37 +717,42 @@
     "occupations": [
       "Zöllner / customs officer"
     ],
-    "bio": "GEDBAS indexes Johann Kaspar Müller of Flörsheim am Main with birth on 3 August 1673 and death on 15 January 1729. Search-indexed summaries identify him as a Zöllner, or customs officer, and as the husband of Anna Maria Breckheimer, whom he married in Flörsheim on 3 May 1696.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. The Geneal-Tree transcription of the Flörsheim am Main registers records Johannes Caspar Müller’s baptism on 3 August 1673 and his death on 15 January 1729; GEDBAS is also reported to index him as Johann Kaspar Müller. Geneal-Tree identifies him as a Roman Catholic Zöllner, or customs officer, and as the husband of Anna Maria Breckheimer, whom he married on 3 May 1696.",
     "funFacts": [
       "His occupation, Zöllner, points to a toll/customs role rather than farming, adding an occupational detail to the Flörsheim Müller line."
     ],
     "records": [
-      "GEDBAS entry for Johann Kaspar Müller.",
-      "Search-indexed family summaries for the Johann Kaspar Müller-Anna Maria Breckheimer household."
+      "Geneal-Tree entry for Johannes Caspar Müller of Flörsheim am Main.",
+      "GEDBAS entry for Johann Kaspar Müller."
     ],
     "citations": [
+      {
+        "label": "Geneal-Tree: Johannes Caspar Müller",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16940&tree=haraldthomas72"
+      },
       {
         "label": "GEDBAS: Johann Kaspar Müller",
         "url": "https://gedbas.genealogy.net/person/show/1275620342"
       },
       {
-        "label": "WikiTree: Anna Maria Katharina Breckheimer",
-        "url": "https://www.wikitree.com/wiki/Breckheimer-6"
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   },
   {
     "personId": "I272780763503",
     "personName": "Johannes Petrus Müller",
-    "bio": "The online summaries for Anna Maria Breckheimer and Johann Kaspar Müller list a son Johann Peter/Petrus Müller baptized or born on 19 April 1700 in Flörsheim and dying on 28 October 1763. Because German and Latin church records often interchange Peter/Petrus, this is a credible match to the GEDCOM’s Johannes Petrus Müller, but the exact parish entry should still be checked.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. The Geneal-Tree transcription for Anna Maria Breckheimer and Johannes Caspar Müller lists a son Johann Peter Müller, baptized on 19 April 1700 in Flörsheim, who died on 28 October 1763. His own Geneal-Tree page adds that he married Anna Margaretha Minicus on 29 June 1722 (the family tree spells her surname Mimici) and had twelve children baptised between 1723 and 1745, among them a Philipp Müller baptised at Flörsheim on 20 October 1724, for whom the register transcription shows no later life. Because German and Latin church records often interchange Peter/Petrus, this is a credible match to the family tree’s Johannes Petrus Müller, but the exact parish entry should still be checked.",
     "records": [
-      "WikiTree/Geneal-Tree indexed summaries for the children of Anna Maria Breckheimer and Johann Kaspar Müller.",
+      "Geneal-Tree entry for Johann Peter Müller of Flörsheim am Main.",
+      "Geneal-Tree entry for his mother Anna Maria Breckheimer, listing him among the children of Johannes Caspar Müller.",
       "GEDBAS entry for Johann Kaspar Müller, father in the same Flörsheim family group."
     ],
     "citations": [
       {
-        "label": "WikiTree: Anna Maria Katharina Breckheimer",
-        "url": "https://www.wikitree.com/wiki/Breckheimer-6"
+        "label": "Geneal-Tree: Johann Peter Müller",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       },
       {
         "label": "Geneal-Tree: Anna Maria Breckheimer",
@@ -665,17 +767,21 @@
   {
     "personId": "I272780764019",
     "personName": "Johann Nicol Muller",
-    "bio": "A Geneal-Tree search result for Johann Heinrich Müller gives the same Flörsheim dates found in this GEDCOM person—6 July 1636 and 9 November 1694—but the given name differs from Johann Nicol. Treat this as a useful same-place/same-date Müller lead, not as proof that the records are for the same man, until the Flörsheim parish entry is reviewed.",
+    "bio": "Caution: the records suggest this person may be attached to the tree in error — the tree's only link from this Roman Catholic family of Flörsheim am Main to the Mahler family of the Neustadt am Rübenberge area in Hannover is not supported by any source found and looks like a Müller/Mahler surname mix-up. The Geneal-Tree transcription of the Flörsheim registers names the father of Johannes Caspar Müller as Johann Heinrich Müller, baptised 6 July 1636 and buried 9 November 1694 — the same dates the family tree gives for “Johann Nicol”. The parish source therefore supports the man but not the name Nicol; it gives his wife as Margarethe Müller (married 17 February 1670).",
     "funFacts": [
       "This is a good example of why early German research needs spelling and given-name reconciliation rather than automatic merging."
     ],
     "records": [
-      "Geneal-Tree entry/search result for Johann Heinrich Müller with matching 1636-1694 Flörsheim dates; candidate lead only."
+      "Geneal-Tree entry for Johann Heinrich Müller of Flörsheim (baptised 1636, buried 1694), father of Johannes Caspar Müller."
     ],
     "citations": [
       {
         "label": "Geneal-Tree: Johann Heinrich Müller",
         "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16949&tree=haraldthomas72"
+      },
+      {
+        "label": "Geneal-Tree: Johann Peter Müller (with son Philipp, baptised 1724)",
+        "url": "https://www.geneal-forum.com/tng/getperson.php?personID=I16927&tree=haraldthomas72"
       }
     ]
   }

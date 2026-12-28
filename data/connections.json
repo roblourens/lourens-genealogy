@@ -10,15 +10,11 @@
         "I272780757103"
       ],
       "confidence": "plausible",
-      "reasoning": "The digest has Rinse Johan Roorda born about 1600, and the broader tree context places the Roorda line in Friesland. Roorda is a distinctive Frisian surname. Stinsen in Friesland describes the Roordas of Genum as an important noble family, documented in records from 1397, with branches at Genum, Tzummarum, and Cubaard. This makes a shared-family-origin possibility plausible, but no source found here proves that this specific 1600 Rinse Johan Roorda descends from, or connects into, the noble Genum/Tzummarum/Cubaard lines.",
+      "reasoning": "The tree has Rinse Johan Roorda, born about 1600, with no birthplace and no father recorded, only a mother, Dorothea Van Wytsma of Birdaard; his descendants appear at Rinsumageest. Both villages lie within about 6 km of Genum, the site of Roorda State, and that closeness is what makes this worth investigating. Stinsen in Friesland describes three old noble Roorda families, at Genum (recorded from 1397), Tzummarum and Cubaard, whose common origin is hard to show; the Genum line died out, and a later farmer on the site was also called Roorda. The surname alone therefore proves little, and because the tree names no father for Rinse, the origin of his Roorda name is undocumented. The label is plausible on place and period only: no source connects him to any of the noble lines.",
       "citations": [
         {
           "label": "Stinsen in Friesland: Roorda State at Genum",
           "url": "http://www.stinseninfriesland.nl/RoordaStateGenum.htm"
-        },
-        {
-          "label": "Wikipedia: Van Eysinga family",
-          "url": "https://nl.wikipedia.org/wiki/Van_Eysinga"
         }
       ]
     },
@@ -31,7 +27,7 @@
         "I272780755818"
       ],
       "confidence": "plausible",
-      "reasoning": "The digest's Ludwig Scharnhorst was born in 1792 in Empede, Hannover. Gerhard von Scharnhorst was born in 1755 at Bordenau, now part of Neustadt am Rübenberge near Hanover. Empede and Bordenau are in the same small Hanover/Neustadt area, and Scharnhorst is a relatively distinctive surname. A collateral relationship is therefore geographically and temporally plausible. What is not proven: no fetched source links Ludwig to Gerhard's documented family, and Gerhard received his nobility by patent after entering Prussian service rather than inheriting a von line.",
+      "reasoning": "The tree's Ludwig Scharnhorst was born in 1792 in Empede, Hannover. Gerhard von Scharnhorst was born in 1755 at Bordenau, about 8 km away; both villages are now part of Neustadt am Rübenberge near Hanover. Scharnhorst is a relatively distinctive surname, and Gerhard's parents were ordinary country people at Bordenau, so a collateral relationship is plausible in both place and time. It is not proven: no source links Ludwig to Gerhard's documented family. The \"von\" is no guide either, because Gerhard was ennobled in 1802 after entering Prussian service rather than born into a noble line.",
       "citations": [
         {
           "label": "Wikipedia: Gerhard von Scharnhorst",
@@ -47,12 +43,12 @@
       "id": "sipma-frisian-linguist",
       "surname": "Sipma",
       "famousPerson": "Pieter Sipma",
-      "famousDescription": "Frisian teacher, philologist, and one of the founders of modern Frisian language studies; first chair of the Fryske Akademy.",
+      "famousDescription": "Frisian teacher and philologist (1872–1961), one of the founders of modern Frisian language studies; first chair of the Fryske Akademy.",
       "relatedPersonIds": [
         "I272780757011"
       ],
-      "confidence": "plausible",
-      "reasoning": "The digest's Claes Gosses Sipma was born in 1638 in Suawoude, Tytsjerksteradiel, Friesland. Pieter Sipma was born in 1872 at Dronryp and worked in Friesland as a major Frisian-language scholar. Sipma is a distinctive Frisian surname and both people belong to the same province, though separated by more than two centuries. This is plausible as a shared Frisian family-name connection, but no direct genealogical chain between Claes and Pieter was found.",
+      "confidence": "speculative",
+      "reasoning": "The tree's Claes Gosses Sipma was born in 1638 in Suawoude, Tytsjerksteradiel, Friesland. Pieter Sipma was born in 1872 at Dronryp, about 19 km away, and became a leading scholar of the Frisian language. The overlap ends there. The two men lived more than two centuries apart; Sipma is a patronymic-type name that unrelated Frisian families adopted independently at the 1811 name registration (a Jelmer Sipkes Sipma took it at Bergum, in Claes's own district); and the tree does not show the surname passing to Claes's own child, who is recorded as Romke Claesen. No genealogical chain between Claes and Pieter is known, so this is a shared-surname curiosity and is labelled speculative.",
       "citations": [
         {
           "label": "DBNL: Pieter Sipma biography",
@@ -61,6 +57,10 @@
         {
           "label": "Wikipedy: Pieter Sipma",
           "url": "https://fy.wikipedia.org/wiki/Pieter_Sipma"
+        },
+        {
+          "label": "Dutch Genealogy: 1811 name-taking record, Bergum (Jelmer Sipkes Sipma)",
+          "url": "https://www.dutchgenealogy.nl/name-taking-records/29_27_bergum_0038/"
         }
       ]
     },
@@ -73,17 +73,17 @@
         "I272780755919",
         "I272780754558",
         "I272780755897",
-        "I272780755926",
         "I272780765742",
+        "I272780765774",
+        "I272780766023",
         "I272780766037",
-        "I272780766072",
+        "I272780766052",
+        "I272780766062",
         "I272780766079",
-        "I272780766328",
-        "I272780818115",
-        "I272780818142"
+        "I272780766328"
       ],
       "confidence": "speculative",
-      "reasoning": "The digest's Johann Diederich Sprengel was born in 1726 in Esperke, Hannover. Christian Konrad Sprengel was born in 1750 in Brandenburg an der Havel, with a clerical/teaching family background. The surname is distinctive and both men belong to 18th-century northern German Protestant regions, so it is a fun lead. It remains speculative because Brandenburg and Hannover are different regions and no source found here connects the families.",
+      "reasoning": "The tree's Johann Diederich Sprengel was born in 1726 in Esperke, Hannover. Christian Konrad Sprengel was born in 1750 in Brandenburg an der Havel, the son of a preacher and teacher. The surname is distinctive and both men belong to 18th-century Protestant northern Germany, so it is a fun lead. It remains speculative because Esperke and Brandenburg an der Havel are roughly 200 km apart, in different territories, and no source connects the two families.",
       "citations": [
         {
           "label": "Wikipedia: Christian Konrad Sprengel",
@@ -99,12 +99,13 @@
       "id": "brueggemann-theologian",
       "surname": "Brueggemann",
       "famousPerson": "Walter Brueggemann",
-      "famousDescription": "Influential American Protestant Old Testament scholar and theologian known for The Prophetic Imagination and many biblical commentaries.",
+      "famousDescription": "Influential American Protestant Old Testament scholar and theologian (1933–2025), known for The Prophetic Imagination and many biblical commentaries.",
       "relatedPersonIds": [
-        "I272780754178"
+        "I272780754178",
+        "I272780690866"
       ],
       "confidence": "speculative",
-      "reasoning": "The digest's Fredrick Wilhelm Gottlieb Bruggemann was born in 1820 in Nordholz, Schaumburg-Lippe/Germany, and the family includes later Brueggemanns in Indiana. Walter Brueggemann was born in Nebraska in 1933 and came from a German Evangelical pastor's family in the American Midwest. The shared uncommon surname plus German-American Protestant-minister context is interesting, but the fetched sources do not identify Walter's German ancestral village or connect him to Nordholz/Schaumburg-Lippe. Treat as a long-shot surname-and-community echo, not a documented link.",
+      "reasoning": "The tree's Fredrick Wilhelm Gottlieb Bruggemann was born in 1820 at Nordholz in Schaumburg-Lippe and died in Indianapolis; his descendants moved on to Illinois and Nebraska. His grandson, Rev. Anton Wilhelm \"William\" Brueggemann, was a Lutheran minister whose family lived at Osmond, Tilden and Fremont, Nebraska, between 1919 and 1925. Walter Brueggemann was born at Tilden in 1933, the son of a pastor of the separate German Evangelical Synod. That is a striking coincidence of name, calling and place. But Brüggemann is a fairly common North-German surname, the two pastors belonged to different church bodies, and no source connects their families or names Walter's German ancestral village, so this stays speculative.",
       "citations": [
         {
           "label": "Walter Brueggemann official biography",
@@ -113,6 +114,10 @@
         {
           "label": "Wikipedia: Walter Brueggemann",
           "url": "https://en.wikipedia.org/wiki/Walter_Brueggemann"
+        },
+        {
+          "label": "Geneanet: origin of the surname Brueggemann",
+          "url": "https://en.geneanet.org/surnames/Brueggemann"
         }
       ]
     },
@@ -125,7 +130,7 @@
         "I272780753495"
       ],
       "confidence": "speculative",
-      "reasoning": "The digest's Gerhardus Gerhard Schnitzler was born in 1740 at Wickrathberg, with another Schnitzler later at Zeddam in the Netherlands. Arthur Schnitzler was born in Vienna in 1862; his father Johann came from Nagykanizsa in Hungary and a Jewish family that had changed its name from Zimmermann to Schnitzler. The surname match is fun but weak: different region, later era, and Arthur's paternal surname history points to Hungary/Vienna rather than the lower Rhine/Dutch border area. No genealogical link is established.",
+      "reasoning": "The tree's Gerhardus Gerhard Schnitzler was born in 1740 at Wickrathberg on the lower Rhine and later moved to Zeddam in the Netherlands, where he died in 1811. Arthur Schnitzler was born in Vienna in 1862; his father Johann, a carpenter's son, came from Nagykanizsa in Hungary, from a Jewish family that, according to Arthur's own memoir Jugend in Wien, was originally called Zimmermann and only took (or was assigned) the name Schnitzler in his grandfather's time. The surname match is fun but weak: different region, later era, and a surname history that points to Hungary and Vienna rather than the lower Rhine and the Dutch border. No genealogical link is established.",
       "citations": [
         {
           "label": "Arthur Schnitzler Portal: biographical sketch",
@@ -138,6 +143,10 @@
         {
           "label": "Wikipedia: Johann Schnitzler",
           "url": "https://en.wikipedia.org/wiki/Johann_Schnitzler"
+        },
+        {
+          "label": "Arthur Schnitzler, Jugend in Wien (memoir, opening chapter)",
+          "url": "https://litres.com/book/arthur-schnitzler/jugend-in-wien-50280119/read/"
         }
       ]
     },
@@ -150,7 +159,7 @@
         "I272780755805"
       ],
       "confidence": "speculative",
-      "reasoning": "The digest's Margaret Katherine Dorothea Mahler was born in 1784 in Basse, Kingdom of Hannover. Gustav Mahler's family came from Jewish communities in Bohemia, with the Mahler surname appearing in a Jewish register at Chmelná near Vlašim in 1793. The surname is famous but occupational and not very rare; the geography and religious/community context do not overlap with the known Hannover ancestor. This is a clearly speculative shared-surname connection only.",
+      "reasoning": "The tree's Margaret Katherine Dorothea Mahler was born in 1784 at Basse near Neustadt am Rübenberge, then in the Electorate of Hanover, and the tree is itself unsure whether her family name was Mahler or Müller. Gustav Mahler's family came from Jewish communities in Bohemia, where the surname first appears in 1793 in the Jewish register of Chmelná near Vlašim. The surname is famous but occupational and not very rare, and neither the geography nor the religious community overlaps with the Hanover ancestor. This is a shared-surname connection only, and clearly speculative.",
       "citations": [
         {
           "label": "Mahler.cz: Gustav Mahler's family",
@@ -166,12 +175,12 @@
       "id": "harnisch-educator",
       "surname": "Harnisch",
       "famousPerson": "Christian Wilhelm Harnisch",
-      "famousDescription": "German Protestant theologian, pedagogue, and educational writer associated with Pestalozzian reform and Heimatkunde in Prussian education.",
+      "famousDescription": "German Protestant theologian, pedagogue, and educational writer (1787–1864), associated with Pestalozzian reform and Heimatkunde in Prussian education.",
       "relatedPersonIds": [
         "I272780754522"
       ],
       "confidence": "speculative",
-      "reasoning": "The digest's Gottfried Daniel Harnisch was born about 1791 in Prussia. Christian Wilhelm Harnisch was born in 1787 at Wilsnack in the Prignitz and became a notable Prussian educator and theologian. The surname is not common and the birth years are close in broad Prussian territory, so the overlap is worth noting. However, the ancestor's place is too vague and no fetched source links Gottfried Daniel to Christian Wilhelm's Wilsnack family, so this remains speculative.",
+      "reasoning": "The tree's Gottfried Daniel Harnisch was born about 1791 in Prussia. Christian Wilhelm Harnisch was born in 1787 at Wilsnack in the Prignitz and became a notable Prussian educator and theologian. The surname is not very common and the two birth years are close, within the broad territory of Prussia, so the overlap is worth noting. However, \"Prussia\" is far too vague a birthplace to compare with Wilsnack, and no source links Gottfried Daniel to Christian Wilhelm's family, so this remains speculative.",
       "citations": [
         {
           "label": "Magdeburger Biographisches Lexikon: Wilhelm Christian Harnisch",
@@ -187,13 +196,13 @@
       "id": "donia-grutte-pier",
       "surname": "Donia",
       "famousPerson": "Grutte Pier (Pier Gerlofs Donia)",
-      "famousDescription": "Legendary Frisian rebel leader, privateer, and folk hero of the early 16th century.",
+      "famousDescription": "Frisian farmer turned rebel leader and pirate (c. 1480–1520), a legendary folk hero of the early 16th century.",
       "relatedPersonIds": [
         "I272780757791",
         "I272780757783"
       ],
-      "confidence": "plausible",
-      "reasoning": "Sierck Siercksz Donia is listed in the tree at Donia State, Oosterend, in the same early-16th-century Frisian world as Pier Gerlofs Donia of Kimswerd. Pier is documented as a Frisian rebel leader and folk hero born about 1480, with Donia as his family name. The Harinxma material also describes a Donia branch among Frisian hoofdeling families, so the surname was not a random modern coincidence. What is not proven: the consulted sources do not name Sierck Siercksz Donia or Doedt Siercksdr Donia as relatives of Pier, and Pier's published family details point to Gerlof Piers and Fokel Sybrants Bonga rather than to this tree line.",
+      "confidence": "speculative",
+      "reasoning": "The tree's Sierck Siercksz Donia (born 1515, died 1569, Donia State at Oosterend) matches the Sierk van Donia whom Van der Aa's biographical dictionary records as living at Donia State in Oosterend, serving as grietman of Hennaarderadeel in 1550 and dying in 1569. He belonged to the noble Van Donia family, a branch of the Harinxmas. Grutte Pier (Pier Gerlofs Donia) was a farmer at Kimswerd, about 13 km away, the son of Gerlof Piers and Fokel Sybrants Bonga; he died in 1520, a generation before Sierck's adult life, and no source links him to the house at Oosterend. The shared name is the only connection, so this is speculative. The tree's own parentage for Sierck also needs checking: it gives him a father who died in 1513, two years before his birth.",
       "citations": [
         {
           "label": "Wikipedia: Pier Gerlofs Donia",
@@ -204,8 +213,16 @@
           "url": "https://nl.wikipedia.org/wiki/Harinxma"
         },
         {
-          "label": "Stinsen in Friesland: Donia State at Burgwerd",
-          "url": "http://www.stinseninfriesland.nl/DoniaStateBurgwerd.htm"
+          "label": "Van der Aa, Biographisch woordenboek der Nederlanden: Sierk van Donia (d. 1569)",
+          "url": "https://www.dbnl.org/tekst/aa__001biog05_01/aa__001biog05_01_0565.php"
+        },
+        {
+          "label": "Van der Aa, Biographisch woordenboek der Nederlanden: Sierk van Donia (grietman 1522)",
+          "url": "https://www.dbnl.org/tekst/aa__001biog05_01/aa__001biog05_01_0564.php"
+        },
+        {
+          "label": "Wikipedia (NL): Van Donia",
+          "url": "https://nl.wikipedia.org/wiki/Van_Donia"
         }
       ]
     },
@@ -213,12 +230,12 @@
       "id": "harinxma-frisian-nobility",
       "surname": "van Harinxma",
       "famousPerson": "The Harinxma Frisian noble family",
-      "famousDescription": "A leading Frisian hoofdeling family whose Van Harinxma thoe Slooten branch entered the Dutch nobility as barons.",
+      "famousDescription": "A leading medieval Frisian hoofdeling family with branches at Heeg, IJlst, Sloten and Donia. The present-day barons Van Harinxma thoe Slooten carry the name through a female line; in the male line they descend from the Hettinga family.",
       "relatedPersonIds": [
         "I272780757799"
       ],
       "confidence": "plausible",
-      "reasoning": "The tree has Sierck Siercks van Harinxma born about 1465 at IJlst and dying at Loënga, both places that sit squarely in the Harinxma family geography. Published summaries describe Van Harinxma as a Frisian hoofdeling family, with thoe Heeg, thoe IJlst, thoe Slooten, and Donia branches. The Van Harinxma thoe Slooten branch is documented as an originally Frisian noble family later recognized in the Dutch nobility with the title baron. This makes family membership or a close collateral connection plausible, but the consulted sources do not provide a documented chain from this specific Sierck Siercks van Harinxma into the proven noble stamreeks.",
+      "reasoning": "The tree has Sierck Siercks van Harinxma born about 1465 at IJlst and dying in 1513 at Loënga, two documented Harinxma seats about 6 km apart; Stinsen in Friesland names a Sirick Harinxma among the owners of the stins at Loënga, though without dates. Published summaries describe the Harinxmas as a Frisian hoofdeling family with thoe Heeg, thoe IJlst, thoe Slooten and Donia branches. Membership of that family is therefore plausible, but no source gives a documented chain placing this particular Sierck in it. The later barons Van Harinxma thoe Slooten descend in the male line from the Hettingas and are not the link here. Caution: the tree's death date for him (1513) does not fit his listed son (born 1515), and published accounts put the origin of the Donia branch earlier in the 15th century, so the entry needs checking against the Stamboek van den Frieschen adel.",
       "citations": [
         {
           "label": "Wikipedia (NL): Van Harinxma",
@@ -235,6 +252,10 @@
         {
           "label": "Stinsen in Friesland: Harinxmastins in Loënga",
           "url": "http://www.stinseninfriesland.nl/HarinxmastinsLoenga.htm"
+        },
+        {
+          "label": "Van der Aa, Biographisch woordenboek der Nederlanden: Tjerk/Sierk van Donia (captured 1462)",
+          "url": "https://www.dbnl.org/tekst/aa__001biog05_01/aa__001biog05_01_0563.php"
         }
       ]
     },
@@ -247,7 +268,7 @@
         "I272780757931"
       ],
       "confidence": "plausible",
-      "reasoning": "Dorothea Lieuwesdr van Albada appears in the tree in the same 16th-century Frisian network as the Wytsma and Donia/Harinxma lines. Stinsen in Friesland records Sicke Albada at Goënga as early as 1374 and later Ids van Albada building the prominent Albadahuis in Sneek in 1618/1619. The surname, region, and elite Frisian context line up well enough to make a shared-family connection plausible. What is not proven: the consulted stins pages do not identify Dorothea Lieuwesdr van Albada or connect her to Sicke, Ids, or a documented Albada pedigree.",
+      "reasoning": "Dorothea Lieuwesdr van Albada appears in the tree as the 16th-century wife of Gerrit Oenes Wytsma of Birdaard. Stinsen in Friesland records a Sicke Albada at Goënga as early as 1374 and, later, Ids van Albada building the prominent Albadahuis in Sneek in 1618/1619. The surname and the elite Frisian context fit, which is why a shared-family connection is rated plausible; but the tree records no place for Dorothea herself, and her husband's Birdaard is about 30 km from the Albada seat at Goënga near Sneek. What is not proven: the stins pages do not mention Dorothea or connect her to Sicke, Ids, or any documented Albada pedigree.",
       "citations": [
         {
           "label": "Stinsen in Friesland: Albadastins at Goënga",
@@ -270,15 +291,15 @@
         "I272780757747"
       ],
       "confidence": "plausible",
-      "reasoning": "This is one of the strongest new surname-place overlaps: the tree has Gerrit Oenes Wytsma, Oene Gerrits Wytsma, and Dorothea Van Wytsma at Birdaard from roughly 1510 to 1633. Stinsen in Friesland says Wytsma State at Birdaard is first encountered around 1500 and names a Dorothe Wytsma as owner of Wytsma state and sathe in 1640. That combination of rare surname, exact village, and matching period is highly suggestive. It is still not confirmed, because the tree's Dorothea is recorded as dying in 1633 and the consulted page does not provide a full genealogy proving she is the Dorothe named in 1640 or tying Gerrit and Oene to ownership of the state.",
+      "reasoning": "Here the surname and the village coincide exactly: the tree has Gerrit Oenes Wytsma, Oene Gerrits Wytsma, and Dorothea Van Wytsma at Birdaard from roughly 1510 to 1633. Stinsen in Friesland says Wytsma State at Birdaard is first encountered around 1500 and names a Dorothe Wytsma as owner of Wytsma state and sathe in 1640; a 1588 Hof van Friesland entry also records confiscated goods of an Oene and Lyeuwe van Wytsma. That combination of rare surname, exact village, and matching period is highly suggestive. It is still not confirmed: the tree's Dorothea is recorded as dying in 1633, seven years before the 1640 mention, and no source gives a genealogy proving that she is that Dorothe, that the tree's Oene is the Oene of 1588, or that Gerrit and Oene owned the state.",
       "citations": [
         {
           "label": "Stinsen in Friesland: Wytsma State at Birdaard",
           "url": "http://www.stinseninfriesland.nl/WytsmaStateBirdaard.htm"
         },
         {
-          "label": "Stinsen in Friesland: Wytsma State at Grouw",
-          "url": "http://www.stinseninfriesland.nl/WytsmaStateGrouw.htm"
+          "label": "Open Archieven: Hof van Friesland, 1588, goods of Oene and Lyeuwe van Wytsma",
+          "url": "https://www.openarchieven.nl/frl:5849187f-7e8a-473d-ae87-c8f1a91f6ca5"
         }
       ]
     },
@@ -286,12 +307,12 @@
       "id": "fokker-aviation-family",
       "surname": "Fokker",
       "famousPerson": "Anthony Fokker",
-      "famousDescription": "Dutch aviation pioneer, aircraft designer, and founder of the Fokker aircraft company.",
+      "famousDescription": "Dutch aviation pioneer and aircraft designer (1890–1939), founder of the Fokker aircraft company.",
       "relatedPersonIds": [
         "I272780761854"
       ],
       "confidence": "speculative",
-      "reasoning": "Willemijntje Jansz Fokker is a tempting surname match to Anthony Fokker, the Dutch aviation pioneer. Anthony belonged to the Dutch patrician Fokker family, whose published stamreeks begins with Adriaen Dirksz. Fokker around 1648 and whose later branch became prominent in Middelburg and Zeeland. The tree's Willemijntje belongs to an 18th-century Utrecht-area context around Laagnieuwkoop/Kamerik, not the documented Middelburg/Zeeland patrician line. No consulted source connects Willemijntje to Anthony's family, so this should be treated as a shared-surname curiosity only.",
+      "reasoning": "Willemijntje Jansz Fokker is a tempting surname match to Anthony Fokker, the Dutch aviation pioneer. Anthony belonged to the Dutch patrician Fokker family, whose published stamreeks begins with Adriaen Dirksz. Fokker, who married about 1648, and whose grandson Joris settled at Middelburg in Zeeland. The tree knows Willemijntje only from her death in 1827 at Laagnieuwkoop in the province of Utrecht, with no birthplace or parents, far from the documented Middelburg line. No source connects her to Anthony's family, so this is a shared-surname curiosity only.",
       "citations": [
         {
           "label": "Wikipedia (NL): Fokker family",
